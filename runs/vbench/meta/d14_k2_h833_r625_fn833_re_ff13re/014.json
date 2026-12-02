@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 14,
+  "src_line": 140,
+  "prompt_en": "broccoli and a backpack",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A close-up view of a single broccoli head placed next to a colorful children's backpack. The broccoli is fresh and vibrant green, with tightly packed florets. The backpack is bright and cheerful, featuring cartoon characters and equipped with adjustable straps and a zipper pocket. The broccoli sits on the ground while the backpack leans against it slightly. The background is a neutral kitchen countertop, adding a domestic and inviting atmosphere. The broccoli gently sways as if moved by a slight breeze, while the backpack remains still. Medium shot."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27680453658103943,
+   "mean_abs": 0.16191227734088898,
+   "cos": 0.9616196751594543
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.25445371866226196,
+   "mean_abs": 0.1865491271018982,
+   "cos": 0.9673954844474792
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2428707480430603,
+   "mean_abs": 0.179121196269989,
+   "cos": 0.97029048204422
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.22750289738178253,
+   "mean_abs": 0.17011094093322754,
+   "cos": 0.9740225672721863
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21881332993507385,
+   "mean_abs": 0.16481351852416992,
+   "cos": 0.9758976697921753
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21376074850559235,
+   "mean_abs": 0.16266268491744995,
+   "cos": 0.9770345091819763
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21436360478401184,
+   "mean_abs": 0.1654750257730484,
+   "cos": 0.9769808650016785
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

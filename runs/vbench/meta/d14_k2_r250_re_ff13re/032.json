@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 32,
+  "src_line": 331,
+  "prompt_en": "a car",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A sleek, modern sedan driving down a quiet suburban street at sunset. The car has a metallic silver finish with subtle curves and a streamlined design. It glides smoothly along the road, reflecting the warm golden hues of the setting sun. The street is lined with tall trees casting long shadows and there are a few houses visible in the distance. The scene is peaceful and serene, capturing the tranquility of an evening drive. Wide shot, focusing on the car as it moves steadily forward."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.17882095277309418,
+   "mean_abs": 0.10123243927955627,
+   "cos": 0.9840446710586548
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.15327686071395874,
+   "mean_abs": 0.10790645331144333,
+   "cos": 0.9882640242576599
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.14566057920455933,
+   "mean_abs": 0.10595951974391937,
+   "cos": 0.9894176125526428
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.13885386288166046,
+   "mean_abs": 0.10248654335737228,
+   "cos": 0.9903641939163208
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.13603590428829193,
+   "mean_abs": 0.1015658751130104,
+   "cos": 0.9907563328742981
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.11878583580255508,
+   "mean_abs": 0.09394815564155579,
+   "cos": 0.9929367303848267
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.12188643962144852,
+   "mean_abs": 0.0948965772986412,
+   "cos": 0.9925813674926758
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 67,
+  "src_line": 694,
+  "prompt_en": "An animated painting of fluffy white clouds moving in sky.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "Animated watercolor painting, soft and fluffy white clouds drifting across a bright blue sky. The clouds move gracefully, changing shape as they float, creating a serene and tranquil atmosphere. The sky is clear with gentle sunlight filtering through, casting a warm glow over the scene. The clouds are rendered with delicate brush strokes, giving them a dreamy, almost ethereal quality. Close-up view focusing on the movement and transformation of the clouds."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.21120785176753998,
+   "mean_abs": 0.13610418140888214,
+   "cos": 0.9776353240013123
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.19880713522434235,
+   "mean_abs": 0.1682007759809494,
+   "cos": 0.9801058769226074
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1923501342535019,
+   "mean_abs": 0.1608768254518509,
+   "cos": 0.9816439151763916
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.19343659281730652,
+   "mean_abs": 0.1565365195274353,
+   "cos": 0.9814518094062805
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.19693180918693542,
+   "mean_abs": 0.15414437651634216,
+   "cos": 0.9807552099227905
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.19488869607448578,
+   "mean_abs": 0.1514127105474472,
+   "cos": 0.981041669845581
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2000577747821808,
+   "mean_abs": 0.15442541241645813,
+   "cos": 0.9800862669944763
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

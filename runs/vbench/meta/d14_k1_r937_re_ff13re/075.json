@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 75,
+  "src_line": 816,
+  "prompt_en": "highway",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A serene highway scene during sunset, featuring multiple lanes of cars moving smoothly in opposite directions. The road stretches far into the distance, merging with the horizon. The sky is painted with vibrant hues of orange and pink, casting warm shadows on the asphalt. Tall trees line the sides of the highway, their silhouettes standing against the colorful backdrop. The camera captures the vastness of the scene from a high angle, focusing on the continuous flow of vehicles. The overall atmosphere is calm and reflective, with a soft glow illuminating the surroundings. Wide shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.48051998019218445,
+   "mean_abs": 0.30569347739219666,
+   "cos": 0.8823530673980713
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.4668787717819214,
+   "mean_abs": 0.39401352405548096,
+   "cos": 0.8870333433151245
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.46981415152549744,
+   "mean_abs": 0.40591293573379517,
+   "cos": 0.8855572938919067
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.4801611304283142,
+   "mean_abs": 0.42380309104919434,
+   "cos": 0.8807514309883118
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.4998165965080261,
+   "mean_abs": 0.4447329342365265,
+   "cos": 0.8717020750045776
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.514771580696106,
+   "mean_abs": 0.4602459669113159,
+   "cos": 0.8642839193344116
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.5376166105270386,
+   "mean_abs": 0.47414007782936096,
+   "cos": 0.8531312346458435
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.2,
+ "n_slices": 7,
+ "seed": 0
+}

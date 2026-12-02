@@ -1,0 +1,91 @@
+diff -ruN -x '*.patch' v5/dr/sim.py v6/dr/sim.py
+--- v5/dr/sim.py	2026-11-17 18:05:02.657579298 -0600
++++ v6/dr/sim.py	2026-11-17 19:18:22.439534004 -0600
+@@ -54,6 +54,8 @@
+     polish: bool = True       # 14B adds Krea's final t=0 step (num_denoising_steps=5 default)
+     k14: int = 0              # rv / d14: number of steps done by the 14B (1 or 2)
+     cache_t: int = 0          # d14: timestep at which the 14B writes its context K/V (0 = clean, as trained)
++    dec_draft: bool = False   # d14: also VAE-decode the draft stream so the 14B's own context gets Krea's
++                              #      first-frame re-encode (otherwise that context frame is used raw)
+     exact_test: bool = False  # refine13 only: reuse init noise/step noise -> must equal base13 at t*=1000
+ 
+     def to_json(self):
+@@ -305,6 +307,8 @@
+                     pos += c.shape[1]
+                 S = e14.denoise(self._noise(d14, "init", P, i), sch14, pos, ("step14", P, i))
+                 store["D"][i] = S
++                if v.dec_draft:
++                    streams["D"].push(S)
+                 if sch13:
+                     x = e13.add_noise(S.to(d13), self._noise(d13, "renoise", P, i), sch13[0])
+                     R = step13(i, x, sch13, [("R", i - 1)] if i >= 1 else [], step_key=("step13r", P, i))
+diff -ruN -x '*.patch' v5/dr/variants.py v6/dr/variants.py
+--- v5/dr/variants.py	2026-11-17 18:05:02.657662363 -0600
++++ v6/dr/variants.py	2026-11-17 19:18:22.439610280 -0600
+@@ -13,7 +13,8 @@
+     d14_k<1|2>[_r<625|833>][_cn<625|833>][_A]
+                         14B drafts a full slice in k steps (own cache), 1.3B refines from t*
+                         (_r, none = no refine); _cn = 14B context written re-noised to that
+-                        timestep; _A = 14B context is the refined R_{i-1} (serial reference)
++                        timestep; _A = 14B context is the refined R_{i-1} (serial reference);
++                        _re = decode the draft stream so the 14B context first frame is re-encoded
+ """
+ from .sim import Variant
+ 
+@@ -56,7 +57,7 @@
+     if parts[0] == "d14":
+         k = parts[1]
+         assert k in ("k1", "k2"), name
+-        ts, cn, ctx = 0, 0, "C"
++        ts, cn, ctx, re = 0, 0, "C", False
+         for f in parts[2:]:
+             if f.startswith("r") and f[1:].isdigit():
+                 ts = int(f[1:])
+@@ -64,10 +65,12 @@
+                 cn = int(f[2:])
+             elif f == "A":
+                 ctx = "A"
++            elif f == "re":
++                re = True
+             else:
+                 raise ValueError(f"unknown flag {f!r} in {name}")
+         assert ts in (0, 625, 833, 937) and cn in (0, 625, 833, 937), name
+-        return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False)
++        return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False, dec_draft=re)
+     raise ValueError(f"cannot parse variant name {name!r}")
+ 
+ 
+diff -ruN -x '*.patch' v5/scripts/s3_timing.py v6/scripts/s3_timing.py
+--- v5/scripts/s3_timing.py	2026-11-17 18:05:02.657800612 -0600
++++ v6/scripts/s3_timing.py	2026-11-17 19:18:22.439767343 -0600
+@@ -89,7 +89,8 @@
+     """14B drafts in k steps with its own 1-slice context; 1.3B refines (1-2 steps) with its own.
+     Writing the context at a non-zero timestep costs the same forward as a clean write."""
+     m13 = {0: 0, 625: 1, 833: 2, 937: 3}[v.t_star]
+-    reenc = (med["vae"] + med["enc"]) if v.ctx == "A" else 0.0   # decoded R context -> Krea re-encode
++    # Krea first-frame re-encode: ctx A uses the decoded R stream; ctx C needs the draft decoded (_re)
++    reenc = (med["vae"] + med["enc"]) if (v.ctx == "A" or v.dec_draft) else 0.0
+     gpu1 = v.k14 * med["c_l[3]"] + med["write[anc=0]"] + reenc
+     gpu0 = (m13 * med["c_s[3]"] + med["sync[1sl,anc=0]"] if m13 else 0.0) + med["vae"]
+     serial = v.ctx == "A"
+@@ -240,7 +241,7 @@
+             names += [n, n + "_anc", n + "_anc_skip", n + "_raw", n + "_raw_skip", n + "_nopol", n + "_raw_skip_nopol"]
+     names += [f"rv_{c}_k{k}" for c in ("A", "B", "C") for k in (1, 2)]
+     from dr.variants import d14_set
+-    names += [n for n in d14_set() if n.startswith("d14_")]
++    names += [n for n in d14_set() if n.startswith("d14_")] + ["d14_k2_re", "d14_k2_r625_re"]
+     rows = [model(parse(n)) for n in names]
+     hl = set(a.variants or [])
+     lines = ["# Step 3: measured per-op times (median, s)\n", "| op | median | p90 |", "|---|---|---|"]
+diff -ruN -x '*.patch' v5/tests/test_cpu_tiny.py v6/tests/test_cpu_tiny.py
+--- v5/tests/test_cpu_tiny.py	2026-11-17 18:05:02.657834383 -0600
++++ v6/tests/test_cpu_tiny.py	2026-11-17 19:18:22.439806161 -0600
+@@ -170,6 +170,8 @@
+     res, f = counts("d14_k1_r833_A")
+     check(f["e13"] == {"denoise": 2 * n, "prefill": n - 1} and res["n_reencode"] == n - 2,
+           f"d14 A: 14B context = refined R, re-encoded from slice 2 ({res['n_reencode']})")
++    res, f = counts("d14_k2_r625_re")
++    check(res["n_reencode"] == n - 2, f"d14 _re: 14B own-draft context re-encoded from slice 2 ({res['n_reencode']})")
+     try:
+         parse("dr_B_t625_skip")
+         check(False, "skip without anchor/raw should be rejected")

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 84,
+  "src_line": 906,
+  "prompt_en": "a bed on the left of a tv, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A cozy bedroom featuring a neatly made bed positioned to the left of a television. The bed is covered with a soft quilt and pillows, giving it a welcoming look. The sheets and pillows have a calming pastel color scheme. The television is placed on a stand in the foreground, with the bed in the background, creating a harmonious living space. The room is softly lit, with a warm ambiance. The camera focuses on a front view of the setup, showcasing the arrangement and details of both the bed and the television. Medium shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3949868977069855,
+   "mean_abs": 0.21631042659282684,
+   "cos": 0.9216436147689819
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3789714276790619,
+   "mean_abs": 0.27165520191192627,
+   "cos": 0.9264412522315979
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.3658609688282013,
+   "mean_abs": 0.26826024055480957,
+   "cos": 0.9326128959655762
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.36074694991111755,
+   "mean_abs": 0.2706589698791504,
+   "cos": 0.9346989989280701
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.36401528120040894,
+   "mean_abs": 0.2781335711479187,
+   "cos": 0.9331178069114685
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.3659250736236572,
+   "mean_abs": 0.2836863398551941,
+   "cos": 0.9329443573951721
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3613697290420532,
+   "mean_abs": 0.2848881781101227,
+   "cos": 0.9341380000114441
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.2,
+ "n_slices": 7,
+ "seed": 0
+}

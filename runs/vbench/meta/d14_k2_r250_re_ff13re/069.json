@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 69,
+  "src_line": 727,
+  "prompt_en": "Pacific coast, carmel by the sea ocean and waves.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A serene Pacific coast scene featuring the picturesque town of Carmel-by-the-Sea. The video opens with a wide shot of the vast ocean, showcasing rolling waves crashing against the rocky shoreline. The camera then pans right, revealing the sandy beach dotted with seagulls and a few lone figures walking along the water's edge. In the background, the charming coastal architecture of Carmel-by-the-Sea can be seen, with quaint houses and colorful cottages lining the streets. The sky is a mix of soft pastel hues, reflecting the tranquility of the scene. The overall atmosphere is calm and peaceful, with a gentle breeze blowing over the waves."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.20210394263267517,
+   "mean_abs": 0.09973867237567902,
+   "cos": 0.9796087145805359
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.1703890562057495,
+   "mean_abs": 0.10624571144580841,
+   "cos": 0.9854233264923096
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1624515950679779,
+   "mean_abs": 0.1032109335064888,
+   "cos": 0.9867914915084839
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.1586567908525467,
+   "mean_abs": 0.10147925466299057,
+   "cos": 0.9873920679092407
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.1574750393629074,
+   "mean_abs": 0.10023202002048492,
+   "cos": 0.9875858426094055
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1583835929632187,
+   "mean_abs": 0.0996013879776001,
+   "cos": 0.9874778389930725
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.15972304344177246,
+   "mean_abs": 0.09957314282655716,
+   "cos": 0.9872369766235352
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

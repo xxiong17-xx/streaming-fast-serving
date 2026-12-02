@@ -1,0 +1,364 @@
+diff -ruN v3/dr/sim.py v4/dr/sim.py
+--- v3/dr/sim.py	2026-11-03 16:58:54.964342213 -0600
++++ v4/dr/sim.py	2026-11-04 04:31:56.434192205 -0600
+@@ -14,6 +14,12 @@
+     C  : D_{i-1}                 (never wait; simplest)
+     A2 : R_{i-2} + R_{i-1}       (same length as B, all refined)  [optional]
+     C2 : D_{i-2} + D_{i-1}       (same length as B, all drafts)   [optional]
++
++Reverse split ("rv"): the 14B does the first k high-noise steps (composition and
++motion), the 1.3B finishes the remaining low-noise steps (detail).  D_i is then the
++14B's x0 prediction after k steps (S_i), R_i the 1.3B's final output.
++Pipeline at time t:  GPU1: S_t <- 14B, ctx per mode;  GPU0: R_{t-1} <- 1.3B(noise(S_{t-1}), ctx R_{t-2})
++14B context modes:   A: R_{i-1} (serial)   B: R_{i-2} + S_{i-1}   C: S_{i-1}
+ """
+ import json
+ import time
+@@ -38,6 +44,7 @@
+     ff14: str = "reencode"    # first context frame on the 14B side: reencode (Krea) | raw
+     ff13: str = "raw"         # first context frame on the 1.3B side
+     polish: bool = True       # 14B adds Krea's final t=0 step (num_denoising_steps=5 default)
++    k14: int = 0              # rv only: number of high-noise steps done by the 14B (1 or 2)
+     exact_test: bool = False  # refine13 only: reuse init noise/step noise -> must equal base13 at t*=1000
+ 
+     def to_json(self):
+@@ -91,7 +98,8 @@
+     def _ctx(self, refs, ff, anchor, store, streams, dev):
+         """refs: [(stream, slice)] in temporal order (anchor excluded)."""
+         lats = [store[s][i].to(dev) for s, i in refs]
+-        if ff == "reencode" and not anchor and refs and refs[0][1] != 0:
++        if ff == "reencode" and not anchor and refs and refs[0][1] != 0 \
++                and streams[refs[0][0]].n_slices > refs[0][1]:  # only streams that are decoded (not S/D in rv)
+             s, i = refs[0]
+             px = streams[s].pixel(12 * i)  # last pixel frame of latent 3i (Krea frame_context_cache[0])
+             f0 = self.vae.encode_image(px).to(dev, lats[0].dtype)
+@@ -245,6 +253,30 @@
+                 if decode:
+                     streams["R"].push(R)
+                 stats.append(self._diff(D, R, i))
++        # ------------------------------------------------- reverse split
++        elif v.kind == "rv":
++            k = v.k14
++            assert k in (1, 2, 3), k
++            hi, lo = self.full[:k], self.full[k:]
++            for i in range(n_slices):
++                if i == 0:
++                    refs14 = []
++                elif v.ctx == "A":
++                    refs14 = [("R", i - 1)]
++                elif v.ctx == "C":
++                    refs14 = [("D", i - 1)]
++                elif v.ctx == "B":
++                    refs14 = [("R", i - 2), ("D", i - 1)] if i >= 2 else [("D", 0)]
++                else:
++                    raise ValueError(v.ctx)
++                S = step14(i, self._noise(d14, "init", P, i), hi, refs14)
++                store["D"][i] = S
++                x = e13.add_noise(S.to(d13), self._noise(d13, "renoise", P, i), lo[0])
++                R = step13(i, x, lo, [("R", i - 1)] if i >= 1 else [], step_key=("step13r", P, i))
++                store["R"][i] = R
++                if decode:
++                    streams["R"].push(R)
++                stats.append(self._diff(S, R, i))
+         else:
+             raise ValueError(v.kind)
+ 
+diff -ruN v3/dr/variants.py v4/dr/variants.py
+--- v3/dr/variants.py	2026-11-03 16:58:54.964925539 -0600
++++ v4/dr/variants.py	2026-11-04 04:31:56.434334644 -0600
+@@ -9,6 +9,7 @@
+       _raw    14B context first frame used as-is (default: Krea re-encode)
+       _nopol  no extra t=0 step on the 14B (default: Krea's 5-entry schedule)
+       _ff13re 1.3B context first frame re-encoded too (default raw)
++    rv_<A|B|C>_k<1|2>   reverse split: 14B does the first k steps, 1.3B finishes
+ """
+ from .sim import Variant
+ 
+@@ -44,6 +45,10 @@
+         if v.cache == "skip" and not (v.anchor or v.ff14 == "raw"):
+             raise ValueError(f"{name}: skip needs _anc or _raw (a re-encoded first frame has no reusable K/V)")
+         return v
++    if parts[0] == "rv":
++        ctx, k = parts[1], parts[2]
++        assert ctx in ("A", "B", "C") and k.startswith("k") and not parts[3:], name
++        return Variant(name, "rv", ctx=ctx, k14=int(k[1:]), polish=False)
+     raise ValueError(f"cannot parse variant name {name!r}")
+ 
+ 
+@@ -63,3 +68,7 @@
+ 
+ def long_set(best):
+     return ["base13", "base14"] + list(best)
++
++
++def rv_set():
++    return ["base13", "base14", "base14_nopol"] + [f"rv_{c}_k{k}" for c in ("A", "B", "C") for k in (1, 2)]
+diff -ruN v3/scripts/s2_decode_drafts.py v4/scripts/s2_decode_drafts.py
+--- v3/scripts/s2_decode_drafts.py	1969-12-31 18:00:00.000000000 -0600
++++ v4/scripts/s2_decode_drafts.py	2026-11-04 04:31:56.434532725 -0600
+@@ -0,0 +1,60 @@
++"""Decode the saved draft latents (D) of finished runs and write
++  <root>/videos_draft/<variant>/<pid>.mp4      the draft stream alone
++  <root>/videos_sbs/<variant>/<pid>.mp4        side by side: draft | final | base14
++No generation, only the VAE (~1 GB GPU memory, about a minute per variant).
++For dr_* variants D is the 1.3B draft; for rv_* it is the 14B's x0 after k steps.
++
++  python scripts/s2_decode_drafts.py --root runs/step2 --variants dr_B_t625 dr_A_t833
++"""
++import argparse
++import sys
++from pathlib import Path
++
++import torch
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
++from dr import env  # noqa: E402
++from dr.loaders import VAE  # noqa: E402
++from dr.sim import PixelStream  # noqa: E402
++from dr.videoio import save_mp4, read_mp4  # noqa: E402
++
++
++def decode(vae, lat):
++    ps = PixelStream(vae)
++    for i in range(lat.shape[1] // 3):
++        ps.push(lat[:, 3 * i:3 * i + 3].to(vae.device))
++    return ps.video()  # [T,3,H,W] in [-1,1]
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--root", default="runs/step2")
++    ap.add_argument("--variants", nargs="+", required=True)
++    ap.add_argument("--device", default="cuda:0")
++    a = ap.parse_args()
++    env.setup()
++    root = Path(a.root)
++    vae = VAE(torch.device(a.device), need_encoder=False)
++    for v in a.variants:
++        files = sorted((root / "latents" / v).glob("*.pt"))
++        if not files:
++            print(f"[drafts] {v}: no latents under {root/'latents'/v}")
++            continue
++        for f in files:
++            d = torch.load(f, map_location="cpu")
++            if d.get("D") is None:
++                print(f"[drafts] {v}/{f.stem}: no draft stored")
++                continue
++            D = decode(vae, d["D"])
++            save_mp4(D, root / "videos_draft" / v / f"{f.stem}.mp4")
++            R = read_mp4(root / "videos" / v / f"{f.stem}.mp4") * 2 - 1
++            b = root / "videos" / "base14" / f"{f.stem}.mp4"
++            B = read_mp4(b) * 2 - 1 if b.exists() else torch.zeros_like(R)
++            T = min(D.shape[0], R.shape[0], B.shape[0])
++            sbs = torch.cat([D[:T].float(), R[:T], B[:T]], dim=3)  # draft | final | base14
++            save_mp4(sbs, root / "videos_sbs" / v / f"{f.stem}.mp4")
++            print(f"[drafts] {v}/{f.stem}: draft + side-by-side written")
++
++
++if __name__ == "__main__":
++    main()
+diff -ruN v3/scripts/s2_grid.py v4/scripts/s2_grid.py
+--- v3/scripts/s2_grid.py	2026-11-03 16:58:54.965000137 -0600
++++ v4/scripts/s2_grid.py	2026-11-04 04:31:56.434431281 -0600
+@@ -25,13 +25,13 @@
+ from dr import env  # noqa: E402
+ from dr.sim import Runner  # noqa: E402
+ from dr.stack import build, load_embeds, load_prompts, mem_report  # noqa: E402
+-from dr.variants import parse, main_set, ablation_set, long_set  # noqa: E402
++from dr.variants import parse, main_set, ablation_set, long_set, rv_set  # noqa: E402
+ from dr.videoio import save_mp4, save_json  # noqa: E402
+ 
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--set", choices=["main", "ablate", "long", "none"], default="main")
++    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "none"], default="main")
+     ap.add_argument("--best", nargs="*", default=[])
+     ap.add_argument("--variants", nargs="*", default=[])
+     ap.add_argument("--prompts", default="runs/prompts.json")
+@@ -52,6 +52,8 @@
+     elif a.set == "ablate":
+         assert a.best, "--set ablate needs --best"
+         names = ablation_set(a.best) + names
++    elif a.set == "rv":
++        names = rv_set() + names
+     elif a.set == "long":
+         assert a.best, "--set long needs --best"
+         names = long_set(a.best) + names
+@@ -96,7 +98,7 @@
+         save_mp4(res["video"], out / "videos" / v.name / f"{pid:03d}.mp4")
+         (out / "latents" / v.name).mkdir(parents=True, exist_ok=True)
+         torch.save({"R": res["R"], "D": res["D"]}, out / "latents" / v.name / f"{pid:03d}.pt")
+-        if a.save_drafts and res["D"] is not None and v.kind == "dr":
++        if a.save_drafts and res["D"] is not None and v.kind in ("dr", "rv"):
+             from dr.sim import PixelStream
+             ps = PixelStream(vae)
+             for i in range(a.n_slices):
+diff -ruN v3/scripts/s2_summarize.py v4/scripts/s2_summarize.py
+--- v3/scripts/s2_summarize.py	2026-11-03 16:58:54.965955141 -0600
++++ v4/scripts/s2_summarize.py	2026-11-04 04:31:56.434601953 -0600
+@@ -113,8 +113,9 @@
+         dd, dd14 = vmean(v, "dynamic_degree", ps), vmean("base14", "dynamic_degree", ps) if "base14" in by_v else None
+         fm, fm14 = vmean(v, "flow_mag", ps), vmean("base14", "flow_mag", ps) if "base14" in by_v else None
+         ok = None
+-        serial = v.split("_")[1] in ("A", "A2") if v.startswith("dr_") else False
+-        if v.startswith("dr_") and not serial and None not in (ret, brr):
++        is_dr = v.startswith(("dr_", "rv_"))
++        serial = v.split("_")[1] in ("A", "A2") if is_dr else False
++        if is_dr and not serial and None not in (ret, brr):
+             ok = ret >= a.ret and brr <= a.bnd and (dd is None or dd14 is None or dd >= dd14 - a.dd_tol)
+         results[v] = dict(ret=ret, brr=brr, dd=dd, ok=ok, q=q)
+         lines.append("| " + " | ".join([
+diff -ruN v3/scripts/s3_timing.py v4/scripts/s3_timing.py
+--- v3/scripts/s3_timing.py	2026-11-03 16:58:54.966179910 -0600
++++ v4/scripts/s3_timing.py	2026-11-04 04:31:56.434626186 -0600
+@@ -21,6 +21,7 @@
+   python scripts/s3_timing.py --dev13 cuda:0 --dev14 cuda:1 [--variants dr_B_t625 ...]
+ """
+ import argparse
++import os
+ import json
+ import statistics
+ import sys
+@@ -32,6 +33,9 @@
+ from dr import env  # noqa: E402
+ from dr.stack import build, mem_report  # noqa: E402
+ from dr.variants import parse, main_set  # noqa: E402
++
++# re-render the tables from an existing timing.json without touching the GPUs:
++#   python scripts/s3_timing.py --from_json runs/step3/timing.json
+ from dr.videoio import save_json  # noqa: E402
+ 
+ LAT = (16, 60, 104)
+@@ -61,8 +65,30 @@
+ CTX_SLICES = {"A": 1, "C": 1, "B": 2, "A2": 2, "C2": 2}
+ 
+ 
++def cost_model_rv(v, med):
++    """Reverse split: GPU1 = 14B first k steps + its context prefill; GPU0 = 1.3B rest."""
++    k = v.k14
++    n14 = {"A": 1, "C": 1, "B": 2}[v.ctx]
++    prefill = med["write[anc=0]"] + (med["write[anc=3]"] if n14 == 2 else 0.0)
++    reenc = (med["vae"] + med["enc"]) if v.ctx in ("A", "B") else 0.0  # first ctx frame is a decoded R slice
++    gpu1 = k * med[f"c_l[{3 * n14}]"] + prefill + reenc
++    gpu0 = (4 - k) * med["c_s[3]"] + med["sync[1sl,anc=0]"] + med["vae"]
++    serial = v.ctx == "A"
++    ours = (gpu0 + gpu1 + 2 * med["x"]) if serial else max(gpu0, gpu1) + med["x"]
++    base = (med["write[anc=0]"] + 4 * med["c_l[3]"] + med["vae"] + med["enc"]) / 2   # 14B no polish, 2 GPUs ideal
++    krea = (med["write[anc=0]"] + 5 * med["c_l[3]"] + med["vae"] + med["enc"]) / 2
++    first_ours = k * med["c_l[0]"] + 2 * med["x"] + (4 - k) * med["c_s[0]"] + med["vae"]
++    first_base = 5 * med["c_l[0]"] + med["vae"]
++    return dict(variant=v.name, serial=serial, gpu0=gpu0, gpu1=gpu1,
++                bottleneck="GPU1" if gpu1 >= gpu0 else "GPU0", ours=ours, base=base, krea=krea,
++                speedup=base / ours, speedup_vs_krea=krea / ours, rt_ratio=ours / SLICE_SEC,
++                first_ours=first_ours, first_base=first_base)
++
++
+ def cost_model(v, med):
+     """Per steady-state slice times (s) for variant v from measured medians."""
++    if v.kind == "rv":
++        return cost_model_rv(v, med)
+     anc = 3 if v.anchor else 0
+     m = {625: 1, 833: 2, 937: 3}[v.t_star]
+     pol = 1 if v.polish else 0
+@@ -90,17 +116,12 @@
+                 first_ours=first_ours, first_base=first_base)
+ 
+ 
+-def main():
+-    ap = argparse.ArgumentParser()
+-    ap.add_argument("--dev13", default="cuda:0")
+-    ap.add_argument("--dev14", default="cuda:1")
+-    ap.add_argument("--iters", type=int, default=50)
+-    ap.add_argument("--iters14", type=int, default=20, help="14B forwards are ~1-2 s each on A6000")
+-    ap.add_argument("--warmup", type=int, default=3)
+-    ap.add_argument("--embeds", default="runs/embeds")
+-    ap.add_argument("--variants", nargs="*", default=None, help="rows to highlight (e.g. step-2 passing groups)")
+-    ap.add_argument("--out", default="runs/step3")
+-    a = ap.parse_args()
++def measure(a):
++    """Time every op on the GPUs.  1.3B forwards are CPU-launch-bound, so run this on an
++    otherwise idle machine (no pip installs / other jobs), or c_s comes out inflated."""
++    load1 = os.getloadavg()[0]
++    if load1 > 0.25 * (os.cpu_count() or 1):
++        print(f"[timing] WARNING: load average {load1:.1f} on {os.cpu_count()} CPUs -- 1.3B timings will be inflated")
+     env.setup()
+     d13, d14 = torch.device(a.dev13), torch.device(a.dev14)
+     e13, e14, vae = build(dev13=a.dev13, dev14=a.dev14, max13=12, max14=9, dev_vae=a.dev13)
+@@ -166,6 +187,26 @@
+         T["x"] = dict(med=statistics.median(ts), p90=ts[int(0.9 * (len(ts) - 1))], min=ts[0])
+     else:
+         T["x"] = dict(med=0.0, p90=0.0, min=0.0)
++    return T, dict(mem13=mem_report(d13), mem14=mem_report(d14), loadavg=load1)
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--dev13", default="cuda:0")
++    ap.add_argument("--dev14", default="cuda:1")
++    ap.add_argument("--iters", type=int, default=50)
++    ap.add_argument("--iters14", type=int, default=20, help="14B forwards are ~1-2 s each on A6000")
++    ap.add_argument("--warmup", type=int, default=3)
++    ap.add_argument("--embeds", default="runs/embeds")
++    ap.add_argument("--variants", nargs="*", default=None, help="rows to highlight (e.g. step-2 passing groups)")
++    ap.add_argument("--out", default="runs/step3")
++    ap.add_argument("--from_json", default=None, help="re-render tables from a saved timing.json (no GPU)")
++    a = ap.parse_args()
++    if a.from_json:
++        T = json.load(open(a.from_json))["times"]
++        mem = {}
++    else:
++        T, mem = measure(a)
+     med = {k: v["med"] for k, v in T.items()}
+     print(json.dumps({k: round(v, 4) for k, v in med.items()}, indent=1))
+ 
+@@ -176,6 +217,7 @@
+     for n in main_set():
+         if n.startswith("dr_"):
+             names += [n, n + "_anc", n + "_anc_skip", n + "_raw", n + "_raw_skip", n + "_nopol", n + "_raw_skip_nopol"]
++    names += [f"rv_{c}_k{k}" for c in ("A", "B", "C") for k in (1, 2)]
+     rows = [model(parse(n)) for n in names]
+     hl = set(a.variants or [])
+     lines = ["# Step 3: measured per-op times (median, s)\n", "| op | median | p90 |", "|---|---|---|"]
+@@ -194,7 +236,7 @@
+                      f"{r['first_ours']:.1f} / {r['first_base']:.1f} |")
+     out = Path(a.out)
+     out.mkdir(parents=True, exist_ok=True)
+-    save_json(dict(times=T, rows=rows, mem13=mem_report(d13), mem14=mem_report(d14)), out / "timing.json")
++    save_json(dict(times=T, rows=rows, **mem), out / "timing.json")
+     (out / "timing.md").write_text("\n".join(lines) + "\n")
+     print("\n".join(lines))
+     print(f"\nwrote {out/'timing.md'}")
+diff -ruN v3/setup/install_eval.sh v4/setup/install_eval.sh
+--- v3/setup/install_eval.sh	2026-11-03 16:58:54.963640144 -0600
++++ v4/setup/install_eval.sh	2026-11-04 04:31:56.433191056 -0600
+@@ -14,6 +14,7 @@
+   conda activate dreval
+   pip install torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu121
+   pip install vbench pyiqa imageio imageio-ffmpeg "numpy<2"
++  pip install "setuptools<70"   # OpenAI CLIP (used by VBench/pyiqa) still imports pkg_resources.packaging
+   # VBench downloads its own weights (DINO, CLIP, AMT, RAFT, LAION aesthetic, MUSIQ) on first use
+   python -c "import vbench, pyiqa, torchvision; print('dreval OK')"
+   conda deactivate
+diff -ruN v3/tests/test_cpu_tiny.py v4/tests/test_cpu_tiny.py
+--- v3/tests/test_cpu_tiny.py	2026-11-03 16:58:54.966405217 -0600
++++ v4/tests/test_cpu_tiny.py	2026-11-04 04:31:56.435080309 -0600
+@@ -142,6 +142,18 @@
+     _, f = counts("base14_anc_nopol")
+     _, f = counts("base13_native", n=4)
+     check(f["e13"] == {"denoise": 16, "prefill": 4}, f"base13_native forwards {f['e13']}")
++    # reverse split: 14B does k high-noise steps, 1.3B finishes (4-k); no polish
++    _, f = counts("rv_C_k1")
++    check(f["e14"] == {"denoise": n, "prefill": n - 1} and f["e13"] == {"denoise": 3 * n, "prefill": n - 1},
++          f"rv_C_k1 forwards {f}")
++    res, f = counts("rv_B_k2")
++    check(f["e14"] == {"denoise": 2 * n, "prefill": 1 + 2 * (n - 2)} and f["e13"] == {"denoise": 2 * n, "prefill": n - 1},
++          f"rv_B_k2 forwards {f}")
++    check(res["n_reencode"] == n - 3, f"rv_B re-encodes from slice 3 on (first ctx R_{{i-2}}): {res['n_reencode']}")
++    res, f = counts("rv_C_k1")
++    check(res["n_reencode"] == 0, "rv_C never re-encodes (context is the undecoded 14B x0)")
++    _, f = counts("rv_A_k2")
++    check(f["e14"] == {"denoise": 2 * n, "prefill": n - 1}, f"rv_A_k2 forwards {f}")
+     try:
+         parse("dr_B_t625_skip")
+         check(False, "skip without anchor/raw should be rejected")

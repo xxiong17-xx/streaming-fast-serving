@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 2,
+  "src_line": 89,
+  "cat": "camera",
+  "keywords": "camera moves,drone",
+  "text": "An FPV drone shot capturing a majestic castle perched on a rocky cliff. The camera moves swiftly, revealing intricate stone walls, towering towers, and detailed gargoyles. The castle is partially shrouded in mist, adding a sense of mystery and grandeur. The cliff backdrop features jagged rocks and lush greenery, with patches of sunlight breaking through the clouds. The overall scene has a vivid and dynamic feel, with the camera angle emphasizing the height and imposing presence of the castle."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s400_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   400
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3565923571586609,
+   "mean_abs": 0.1825294941663742,
+   "cos": 0.9366092681884766
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.30580267310142517,
+   "mean_abs": 0.2095673680305481,
+   "cos": 0.952923059463501
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2909370958805084,
+   "mean_abs": 0.19990544021129608,
+   "cos": 0.9575052261352539
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.28650423884391785,
+   "mean_abs": 0.19508443772792816,
+   "cos": 0.9588266611099243
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.28658613562583923,
+   "mean_abs": 0.19014081358909607,
+   "cos": 0.9589018821716309
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2943502366542816,
+   "mean_abs": 0.19180317223072052,
+   "cos": 0.9567253589630127
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2990216910839081,
+   "mean_abs": 0.19003896415233612,
+   "cos": 0.9552611112594604
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

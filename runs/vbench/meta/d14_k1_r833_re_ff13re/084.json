@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 84,
+  "src_line": 906,
+  "prompt_en": "a bed on the left of a tv, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A cozy bedroom featuring a neatly made bed positioned to the left of a television. The bed is covered with a soft quilt and pillows, giving it a welcoming look. The sheets and pillows have a calming pastel color scheme. The television is placed on a stand in the foreground, with the bed in the background, creating a harmonious living space. The room is softly lit, with a warm ambiance. The camera focuses on a front view of the setup, showcasing the arrangement and details of both the bed and the television. Medium shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.4181307852268219,
+   "mean_abs": 0.24063707888126373,
+   "cos": 0.9109285473823547
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.38583046197891235,
+   "mean_abs": 0.2823595404624939,
+   "cos": 0.9239301085472107
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.38319477438926697,
+   "mean_abs": 0.2800174653530121,
+   "cos": 0.9264835119247437
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.38254112005233765,
+   "mean_abs": 0.280185341835022,
+   "cos": 0.9266847372055054
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.3852170407772064,
+   "mean_abs": 0.2830585539340973,
+   "cos": 0.9253233671188354
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.3808649778366089,
+   "mean_abs": 0.2814251482486725,
+   "cos": 0.9265925288200378
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.38835206627845764,
+   "mean_abs": 0.2849574089050293,
+   "cos": 0.9241644740104675
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.2,
+ "n_slices": 7,
+ "seed": 0
+}

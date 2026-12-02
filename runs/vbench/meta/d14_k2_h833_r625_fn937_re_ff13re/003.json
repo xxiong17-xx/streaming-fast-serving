@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 3,
+  "src_line": 28,
+  "prompt_en": "A tranquil tableau of a bunch of grapes",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene and peaceful close-up scene of a bunch of ripe, purple grapes hanging from a vine. The grapes are plump and glistening with dew, creating a vibrant contrast against the green, waxy leaves surrounding them. Soft sunlight filters through, casting gentle shadows and highlighting the intricate textures of each grape. The background is a blurred, lush vineyard, adding depth and tranquility to the composition. The camera remains static, capturing the stillness and beauty of the moment."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.28050175309181213,
+   "mean_abs": 0.1754714548587799,
+   "cos": 0.9604447484016418
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.25075629353523254,
+   "mean_abs": 0.21028703451156616,
+   "cos": 0.9682385325431824
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23602591454982758,
+   "mean_abs": 0.20235511660575867,
+   "cos": 0.9720204472541809
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.23033303022384644,
+   "mean_abs": 0.2003338485956192,
+   "cos": 0.9735429286956787
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.22339756786823273,
+   "mean_abs": 0.19707956910133362,
+   "cos": 0.975364089012146
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.22072680294513702,
+   "mean_abs": 0.1957467794418335,
+   "cos": 0.9756295084953308
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21932625770568848,
+   "mean_abs": 0.19212962687015533,
+   "cos": 0.97609543800354
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

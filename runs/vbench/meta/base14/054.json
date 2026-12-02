@@ -1,0 +1,42 @@
+{
+ "prompt": {
+  "id": 54,
+  "src_line": 578,
+  "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, pixel art",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "Pixel art style, snow-covered rocky mountain peaks surround deep, twisting canyons. The mountains are covered in a blanket of snow, their rugged surfaces casting shadows over the winding canyons below. The canyons snake through the elevated terrain, creating a dramatic landscape with steep cliffs and narrow valleys. The scene is a high-elevation view, capturing the vast expanse of nature in a detailed yet stylized manner. Wide shot, static scene."
+ },
+ "variant": {
+  "name": "base14",
+  "kind": "base14",
+  "ctx": "B",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": true,
+  "k14": 0,
+  "cache_t": 0,
+  "dec_draft": false,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 35,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 75.9,
+ "n_slices": 7,
+ "seed": 0
+}

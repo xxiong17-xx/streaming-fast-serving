@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 72,
+  "src_line": 779,
+  "prompt_en": "arch",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A grand architectural structure, showcasing intricate Gothic elements. The building features towering spires, detailed stone carvings, and large stained-glass windows depicting religious scenes. The exterior is bathed in warm evening sunlight, casting long shadows across the cobblestone street below. A gentle breeze causes the windows to sway slightly. The scene is captured from a mid-shot perspective, emphasizing the vertical lines and height of the structure."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.24447500705718994,
+   "mean_abs": 0.13919572532176971,
+   "cos": 0.9701071977615356
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2233477532863617,
+   "mean_abs": 0.16104479134082794,
+   "cos": 0.9747563004493713
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2109796553850174,
+   "mean_abs": 0.1545037031173706,
+   "cos": 0.9775134921073914
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2117656171321869,
+   "mean_abs": 0.15551882982254028,
+   "cos": 0.9773281216621399
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21296915411949158,
+   "mean_abs": 0.15637752413749695,
+   "cos": 0.9770812392234802
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21707068383693695,
+   "mean_abs": 0.15797901153564453,
+   "cos": 0.9762552976608276
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21965868771076202,
+   "mean_abs": 0.15990033745765686,
+   "cos": 0.9756937026977539
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

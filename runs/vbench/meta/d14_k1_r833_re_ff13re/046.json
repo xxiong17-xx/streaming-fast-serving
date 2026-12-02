@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 46,
+  "src_line": 474,
+  "prompt_en": "a white chair",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up view of a sleek, modern white chair in a minimalist room. The chair has clean lines and a simple design, with smooth, glossy surfaces reflecting ambient light. The chair is positioned in the center of the frame, with a neutral backdrop that emphasizes its simplicity and elegance. The camera remains static, focusing solely on the chair, highlighting its form and texture."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.29046013951301575,
+   "mean_abs": 0.17920085787773132,
+   "cos": 0.9568830728530884
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27232834696769714,
+   "mean_abs": 0.22399628162384033,
+   "cos": 0.9621816873550415
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.27860042452812195,
+   "mean_abs": 0.22483950853347778,
+   "cos": 0.9607272148132324
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.26894015073776245,
+   "mean_abs": 0.21677446365356445,
+   "cos": 0.9633911848068237
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.26982760429382324,
+   "mean_abs": 0.2142447680234909,
+   "cos": 0.9633504152297974
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2764938175678253,
+   "mean_abs": 0.2185664176940918,
+   "cos": 0.961621880531311
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2846822440624237,
+   "mean_abs": 0.22554795444011688,
+   "cos": 0.9594614505767822
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.1,
+ "n_slices": 7,
+ "seed": 0
+}

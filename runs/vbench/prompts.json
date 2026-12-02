@@ -1,0 +1,840 @@
+{
+ "source": "VBench all_dimension (+Self-Forcing extended)",
+ "k": 8,
+ "seed": 0,
+ "prompts": [
+  {
+   "id": 0,
+   "src_line": 3,
+   "prompt_en": "A tranquil tableau of alley",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene and tranquil tableau of an alley during early morning, with soft golden sunlight filtering through narrow gaps between tall buildings. The alley is clean and quiet, with cobblestone paving stones and small patches of green moss growing sporadically along the walls. A single old tree stands at one end, casting long shadows across the ground. The background showcases a mix of residential and commercial buildings, their facades weathered and painted in various pastel shades. The atmosphere is calm and peaceful, with a sense of quietude that invites contemplation. Wide shot, static scene."
+  },
+  {
+   "id": 1,
+   "src_line": 4,
+   "prompt_en": "A tranquil tableau of bar",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene and tranquil tableau of an old-fashioned bar at dusk. The interior is dimly lit with warm amber lights casting soft shadows on the wooden floors and vintage furnishings. A bartender stands behind the counter, attentively mixing a cocktail, with a calm and focused expression. Behind him, rows of bottles gleam under the gentle glow of neon signs. In the background, patrons sit at worn leather stools, engrossed in quiet conversations. The bar is adorned with antique mirrors and framed photographs, adding to its nostalgic charm. The scene is captured in a medium-wide shot, emphasizing the cozy ambiance and the subtle movements of the bartender."
+  },
+  {
+   "id": 2,
+   "src_line": 13,
+   "prompt_en": "A tranquil tableau of indoor library",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene and tranquil indoor library scene, captured in a soft, warm lighting style. The library features tall wooden bookshelves filled with books, a large reading table with scattered notebooks and pens, and a cozy armchair by the window. The room has large windows allowing natural sunlight to stream in, casting gentle shadows across the floor. The space is quiet, with a few people softly engrossed in their reading. The background includes a fireplace with a bookshelf above it, adding to the homely feel. Static medium shot, capturing the essence of tranquility and warmth."
+  },
+  {
+   "id": 3,
+   "src_line": 28,
+   "prompt_en": "A tranquil tableau of a bunch of grapes",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene and peaceful close-up scene of a bunch of ripe, purple grapes hanging from a vine. The grapes are plump and glistening with dew, creating a vibrant contrast against the green, waxy leaves surrounding them. Soft sunlight filters through, casting gentle shadows and highlighting the intricate textures of each grape. The background is a blurred, lush vineyard, adding depth and tranquility to the composition. The camera remains static, capturing the stillness and beauty of the moment."
+  },
+  {
+   "id": 4,
+   "src_line": 32,
+   "prompt_en": "A tranquil tableau of an exquisite mahogany dining table",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene and elegant scene of an exquisite mahogany dining table set for a formal dinner. The table is polished to a high shine, showcasing its rich brown hues and intricate wood grain. Delicate silverware, fine china, and crystal glasses are meticulously arranged. Soft ambient lighting from a nearby chandelier casts gentle shadows across the tabletop. The background features an ornate wallpaper with gold accents and tall windows letting in natural light. The camera focuses on a close-up of the table, capturing the subtle reflections and textures. Static shot, medium close-up."
+  },
+  {
+   "id": 5,
+   "src_line": 43,
+   "prompt_en": "In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A still frame capturing the majestic Doric columns of the Parthenon standing in serene solitude atop the Acropolis. The columns are perfectly aligned, their white marble gleaming under the soft sunlight. The background showcases the tranquil Athenian landscape with rolling hills and distant cityscapes, adding depth and context to the ancient structure. The sky is a clear blue, enhancing the classical beauty of the scene. Wide shot, emphasizing the grandeur and historical significance of the Parthenon."
+  },
+  {
+   "id": 6,
+   "src_line": 59,
+   "prompt_en": "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene scene featuring several Art Deco lampposts lined up along a quiet street at dusk. Each lamppost is adorned with intricate geometric patterns and features frosted glass shades, casting a soft, warm glow. The lampposts create a sense of vintage glamour and elegance against a backdrop of blurred, early evening cityscape with muted tones of blue and orange. The camera remains static, capturing the timeless beauty of the lampposts in medium shot."
+  },
+  {
+   "id": 7,
+   "src_line": 68,
+   "prompt_en": "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+   "dimension": [
+    "temporal_flickering"
+   ],
+   "text": "A serene scene of an old wooden park bench under the shade of a solitary oak tree. The bench is weathered, with slight cracks and faded paint, inviting viewers to imagine a peaceful afternoon. The oak tree stands tall with broad leaves providing ample shade, and its trunk is sturdy and gnarled. Soft dappled sunlight filters through the leaves, casting gentle shadows on the ground. The background features a gently rolling green lawn dotted with wildflowers, and a clear blue sky overhead. The scene is static, capturing the tranquility of nature and solitude. Medium shot focusing on the bench and the base of the tree."
+  },
+  {
+   "id": 8,
+   "src_line": 106,
+   "prompt_en": "a sports ball and a kite",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A vibrant, dynamic scene featuring a soccer ball and a kite flying in a sunny park. The soccer ball is perfectly round, with black and white pentagon patterns, lying gently on the grass. A kite, brightly colored with intricate designs, soars through the sky, pulled by a thin string held by a child off-screen. The park is lush with greenery, and there are other children playing in the background, adding liveliness to the scene. The camera captures this moment in a medium-wide shot, focusing on the interaction between the ball and the kite, emphasizing the joyful atmosphere of the park."
+  },
+  {
+   "id": 9,
+   "src_line": 116,
+   "prompt_en": "a boat and an airplane",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A serene coastal landscape featuring a small wooden boat gently bobbing in the water and a sleek airplane flying high in the sky. The boat has a traditional design with a white hull and a blue canopy, anchored near the shore where soft waves lap against the sandy beach. In the background, the airplane is seen from a distance, its wings extended and propeller spinning as it soars through the clear blue sky. The scene includes lush green foliage along the shoreline and a bright, sunny day with fluffy clouds. The video captures both the boat and airplane in a wide shot, maintaining their spatial relationship and emphasizing their peaceful coexistence."
+  },
+  {
+   "id": 10,
+   "src_line": 117,
+   "prompt_en": "a bicycle and a car",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A serene morning scene featuring a bicycle and a car parked side by side on a quiet suburban street. The bicycle is a classic red model with a small basket attached to the front, while the car is a sleek modern sedan in silver. Both are parked under a row of tall trees with lush green leaves casting dappled shadows on the pavement. The background showcases a well-manicured lawn and a quaint house with a white picket fence. The camera captures a medium shot, focusing on the two vehicles in a static frame, emphasizing their contrasting styles and presence."
+  },
+  {
+   "id": 11,
+   "src_line": 132,
+   "prompt_en": "a fork and a potted plant",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A close-up shot of a shiny silver fork next to a potted plant with lush green leaves. The fork lies flat on a wooden table, reflecting subtle light, while the plant sits in a small ceramic pot with soil visible at the top. The leaves of the plant are arranged naturally, some hanging over the edge of the pot, adding a touch of life to the still scene. The background is blurred, focusing attention on the objects in the foreground. The scene is static, capturing the everyday simplicity of a fork and plant together on a tabletop."
+  },
+  {
+   "id": 12,
+   "src_line": 135,
+   "prompt_en": "a bowl and a remote",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A still scene featuring a wooden bowl and a black remote control on a wooden table. The bowl is filled with a few fruits, adding a touch of color and life to the setup. The remote is placed beside the bowl, as if casually left there after use. The background is a cozy living room with soft lighting, creating a warm and inviting atmosphere. The camera focuses on the objects, capturing their textures and details in a close-up shot."
+  },
+  {
+   "id": 13,
+   "src_line": 139,
+   "prompt_en": "an orange and a clock",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details."
+  },
+  {
+   "id": 14,
+   "src_line": 140,
+   "prompt_en": "broccoli and a backpack",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A close-up view of a single broccoli head placed next to a colorful children's backpack. The broccoli is fresh and vibrant green, with tightly packed florets. The backpack is bright and cheerful, featuring cartoon characters and equipped with adjustable straps and a zipper pocket. The broccoli sits on the ground while the backpack leans against it slightly. The background is a neutral kitchen countertop, adding a domestic and inviting atmosphere. The broccoli gently sways as if moved by a slight breeze, while the backpack remains still. Medium shot."
+  },
+  {
+   "id": 15,
+   "src_line": 143,
+   "prompt_en": "a pizza and a tie",
+   "dimension": [
+    "multiple_objects"
+   ],
+   "text": "A close-up, detailed shot of a delicious, freshly baked pizza with melted cheese and toppings, lying next to a neatly knotted necktie. The pizza has a golden crust with a bubbly surface and various colorful toppings such as pepperoni, mushrooms, and bell peppers. The tie is a classic striped pattern in shades of blue and red, hanging gracefully beside the pizza. Both items are set against a clean, white background, highlighting their textures and colors. The pizza appears inviting and ready to be enjoyed, while the tie adds a touch of sophistication. Static scene, no camera movement."
+  },
+  {
+   "id": 16,
+   "src_line": 164,
+   "prompt_en": "A person is eating watermelon",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A person with a friendly and joyful expression is eating a juicy watermelon outdoors on a sunny day. They are seated comfortably on a picnic blanket under a large tree, surrounded by lush green grass and colorful flowers. The person is holding a slice of watermelon with both hands, their mouth partially open as they savor the sweet fruit. Droplets of juice are visible at the corners of their mouth. The background includes patches of sunlight filtering through the leaves, casting dappled shadows on the ground. Medium close-up shot focusing on the person's face and hands."
+  },
+  {
+   "id": 17,
+   "src_line": 179,
+   "prompt_en": "A person is laughing",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A joyful person is laughing heartily, with a broad smile and crinkled eyes, conveying pure happiness. They are standing upright with arms spread wide, as if embracing the world around them. The scene is set outdoors in a sunny park, surrounded by lush greenery and blooming flowers. The background includes a clear blue sky with fluffy clouds, adding to the cheerful atmosphere. Medium shot capturing the full body of the person, focusing on their animated facial expressions and gestures."
+  },
+  {
+   "id": 18,
+   "src_line": 180,
+   "prompt_en": "A person is digging",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A person is digging in a sunny, rural field. They are wearing a brown work jacket, blue jeans, and a straw hat to protect themselves from the sun. Their face is covered with sweat, and they have a determined look as they focus intently on the task. The person uses a shovel with strong, repetitive motions, throwing dirt to the side. The field has tall grass and scattered wildflowers in the background. The scene is captured in a mid-shot, focusing on the person's upper body and the immediate area where they are digging. The camera remains static to highlight the continuous action of digging."
+  },
+  {
+   "id": 19,
+   "src_line": 185,
+   "prompt_en": "A person is bandaging",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A close-up medium shot of a person bandaging their arm. The person has a focused and gentle expression, carefully wrapping a clean white bandage around the wound. Their hand moves steadily, applying just the right amount of pressure as they wrap. The lighting highlights the textures of the bandages and the skin, creating a soft and detailed image. The background is blurred, drawing attention to the action of bandaging. The scene is calm and intimate, emphasizing the care and attention being given to the injured area."
+  },
+  {
+   "id": 20,
+   "src_line": 186,
+   "prompt_en": "A person is push up",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A person performing push-ups on a gym mat. They are wearing athletic clothing - a black sports bra and matching leggings. Their muscles are flexing as they move up and down, maintaining a steady rhythm. The scene focuses on their upper body, capturing each repetition clearly. The lighting is bright and even, highlighting the effort and determination on their face. Medium close-up shot, static camera angle, emphasizing the fluid motion of the exercise."
+  },
+  {
+   "id": 21,
+   "src_line": 218,
+   "prompt_en": "A person is making bed",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A cozy bedroom with soft lighting and warm colors. A middle-aged woman with curly brown hair is making the bed. She is neatly arranging the sheets, tucking them tightly under the mattress, smoothing out wrinkles, and fluffing the pillows. She has a gentle smile and a content expression as she works. The bed is centered in the frame, with a patterned comforter and decorative throw pillows. The room has a dresser and a window with sheer curtains in the background. Medium shot, static scene."
+  },
+  {
+   "id": 22,
+   "src_line": 227,
+   "prompt_en": "A person is crawling baby",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A close-up of a baby crawling on a soft, carpeted floor. The baby is on all fours, with chubby arms and legs pushing and pulling themselves forward. They have a curious expression, with their head tilted upwards as they explore their surroundings. The baby is dressed in a bright, colorful onesie. The camera remains static, focusing solely on the baby's movements and facial expressions, capturing each small step and moment of discovery."
+  },
+  {
+   "id": 23,
+   "src_line": 250,
+   "prompt_en": "A person is counting money",
+   "dimension": [
+    "human_action"
+   ],
+   "text": "A close-up shot of a middle-aged man carefully counting a large pile of cash on a wooden table. He has a focused expression, running his fingers methodically through the bills. His face shows concentration, with slight creases forming around his eyes as he counts each dollar. The lighting is soft, casting gentle shadows on the table and highlighting the texture of the money. The background is blurred but shows a simple, modest home interior. The man continues to count the money steadily, occasionally glancing up as if checking for accuracy. Medium close-up, static shot."
+  },
+  {
+   "id": 24,
+   "src_line": 271,
+   "prompt_en": "a car accelerating to gain speed",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A sleek, modern sports car accelerating rapidly down a straight, empty road, gaining speed with each passing second. The car's engine roars as it speeds up, tires leaving occasional smoke trails on the asphalt. The exterior of the car is a shiny metallic silver with minimalistic design elements. The background showcases a scenic countryside with rolling hills and a clear blue sky. The camera follows the car from a slight distance, capturing the intense acceleration and speed from a dynamic tracking shot."
+  },
+  {
+   "id": 25,
+   "src_line": 274,
+   "prompt_en": "a motorcycle slowing down to stop",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A motorcycle gradually slows down as it approaches a stop. The rider, wearing a black helmet and leather jacket, leans slightly forward with one hand on the brake lever and the other on the handlebar. The bike's engine revs decrease steadily, and the rear wheel begins to gently skid on the asphalt. In the background, there are blurred images of urban street signs and parked cars. The scene is captured in a slow-motion shot from a low-angle perspective, focusing on the motorcycle's front wheel and the rider's determined face."
+  },
+  {
+   "id": 26,
+   "src_line": 289,
+   "prompt_en": "a truck stuck in traffic during rush hour",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment."
+  },
+  {
+   "id": 27,
+   "src_line": 293,
+   "prompt_en": "a boat slowing down to stop",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A small wooden sailboat gradually slows down as it approaches a dock, with the water gently lapping against its sides. The boat's sails are partially furled, and the crew, consisting of two people, are adjusting the ropes and preparing to moor the vessel. The sun is setting, casting a warm golden glow over the scene, reflecting off the calm waters. The background shows a picturesque harbor with other boats at anchor and distant buildings. The camera captures the motion of the boat decelerating smoothly from a moving shot to a static scene as it comes to a halt. Medium shot focusing on the boat and immediate surroundings."
+  },
+  {
+   "id": 28,
+   "src_line": 295,
+   "prompt_en": "a bird soaring gracefully in the sky",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A majestic bird soaring gracefully through the clear blue sky, its wings spread wide as it glides effortlessly on the thermal currents. The bird's feathers shimmer in the sunlight, creating a striking contrast against the bright blue backdrop. The scene is captured from a mid-shot perspective, focusing on the bird's elegant flight path. The camera remains static, allowing viewers to appreciate the bird's fluid movements and the serene beauty of the sky."
+  },
+  {
+   "id": 29,
+   "src_line": 301,
+   "prompt_en": "a cat running happily",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A playful domestic cat running joyfully across a green grassy field, with a bright sunny day in the background. The cat has soft fur, bright green eyes, and a striped coat. It is leaping and twisting as it runs, tail held high and ears perked up, conveying pure happiness and energy. The scene is captured from a medium shot, focusing on the cat's dynamic movements against a serene backdrop of rolling hills and blue skies."
+  },
+  {
+   "id": 30,
+   "src_line": 313,
+   "prompt_en": "a cow bending down to drink water from a river",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A serene countryside scene featuring a large brown cow bending down to drink water from a gently flowing river. The cow has a calm and content expression, with its head lowered towards the water. The river is clear, reflecting the surrounding greenery and the cloudy sky above. The landscape includes lush grasslands, tall trees, and a few distant hills creating a peaceful backdrop. The cow’s fur is soft and well-groomed, and its posture is relaxed as it drinks. The scene is captured in a medium close-up shot, focusing on the cow and the river, with minimal camera movement to maintain tranquility."
+  },
+  {
+   "id": 31,
+   "src_line": 321,
+   "prompt_en": "a bear climbing a tree",
+   "dimension": [
+    "dynamic_degree",
+    "motion_smoothness",
+    "subject_consistency"
+   ],
+   "text": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb."
+  },
+  {
+   "id": 32,
+   "src_line": 331,
+   "prompt_en": "a car",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A sleek, modern sedan driving down a quiet suburban street at sunset. The car has a metallic silver finish with subtle curves and a streamlined design. It glides smoothly along the road, reflecting the warm golden hues of the setting sun. The street is lined with tall trees casting long shadows and there are a few houses visible in the distance. The scene is peaceful and serene, capturing the tranquility of an evening drive. Wide shot, focusing on the car as it moves steadily forward."
+  },
+  {
+   "id": 33,
+   "src_line": 335,
+   "prompt_en": "a train",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A detailed and realistic animation of a steam locomotive pulling a series of passenger cars through a scenic countryside. The train is depicted in vibrant colors with intricate details on the engine and cars, including smoke billowing from the stack and wheels turning smoothly. The landscape includes rolling hills, lush green forests, and small villages in the distance. The camera follows the train as it moves, capturing the dynamic motion and detailing the interactions between the train and the surrounding environment. Wide shot to showcase the entire train and its surroundings."
+  },
+  {
+   "id": 34,
+   "src_line": 339,
+   "prompt_en": "a fire hydrant",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A detailed, realistic depiction of a classic red fire hydrant set against a quiet suburban street background. The fire hydrant stands tall with visible nuts and bolts, indicating its functional purpose. A small patch of grass and a few scattered pebbles surround the base. The hydrant is in good condition with no signs of rust or damage. The scene is early morning, with soft sunlight casting gentle shadows. Wide shot, static camera, capturing the hydrant as the focal point."
+  },
+  {
+   "id": 35,
+   "src_line": 355,
+   "prompt_en": "a handbag",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A luxurious designer handbag in a close-up shot, showcasing its intricate details. The handbag is made of high-quality leather, with gold-tone hardware and a distinctive logo embossed on the front. It features a structured shape, multiple compartments, and a sleek handle. The camera focuses closely on the bag, capturing the smooth texture of the leather and the reflective shine of the hardware. The background is blurred, highlighting the focus on the handbag. Static shot."
+  },
+  {
+   "id": 36,
+   "src_line": 365,
+   "prompt_en": "a skateboard",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A vibrant, action-packed scene featuring a young, athletic teenager performing an impressive skateboarding trick. The skateboarder is mid-air, doing a kickflip, with their legs extended and arms outstretched for balance. They wear a black hoodie with white graphics, baggy jeans, and sneakers. The skateboard is brightly colored with a mix of neon green and orange. The urban setting includes a concrete skate park with graffiti-covered walls and spectators cheering on the sides. The camera captures the skateboarder from a dynamic angle, following the arc of the jump as they soar through the air. Medium shot focusing on the skateboarder and the immediate surroundings."
+  },
+  {
+   "id": 37,
+   "src_line": 367,
+   "prompt_en": "a tennis racket",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A close-up of a high-end tennis racket with a sleek graphite frame, featuring modern technology such as string vibration dampeners and a breathable grip tape. The strings are tightly strung and show slight tension from recent use. The racket handle displays the brand logo prominently. The background is a blurred indoor tennis court, with faint lines and a net visible. The racket is gently swinging forward, showcasing a natural motion typical of a serve or a powerful stroke. Medium shot focusing on the racket in action."
+  },
+  {
+   "id": 38,
+   "src_line": 370,
+   "prompt_en": "a cup",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A detailed close-up of a ceramic coffee cup, with a warm, golden-brown liquid inside, steam gently rising from the surface. The cup has a classic handle and a smooth, matte finish. The background is softly blurred, with hints of a cozy wooden table and a few scattered items like a spoon and sugar bowl. The camera focuses on the intricate patterns formed by the coffee swirls, capturing the rich aroma and warmth of the beverage. Close-up shot, static scene."
+  },
+  {
+   "id": 39,
+   "src_line": 375,
+   "prompt_en": "a banana",
+   "dimension": [
+    "object_class"
+   ],
+   "text": "A single ripe banana lying on a wooden kitchen countertop. The banana has a bright yellow peel with brown spots indicating it is just starting to become overripe. It is positioned lengthwise with its curved shape fully visible. In the background, there are subtle shadows cast from an unseen light source, adding depth to the scene. The banana is still, but the prompt emphasizes the natural texture and color of the fruit. Medium close-up shot focusing on the banana."
+  },
+  {
+   "id": 40,
+   "src_line": 411,
+   "prompt_en": "a yellow bicycle",
+   "dimension": [
+    "color"
+   ],
+   "text": "A vibrant yellow bicycle parked on a sunny street, surrounded by lush green grass and colorful flowers. The bicycle has a classic design with a small basket attached to the front handlebars. It has shiny chrome rims and a comfortable saddle. The background includes a white picket fence and a quaint wooden house with a red door. The scene is captured in a cheerful, picturesque style with soft lighting. Medium shot focusing on the bicycle."
+  },
+  {
+   "id": 41,
+   "src_line": 442,
+   "prompt_en": "a yellow umbrella",
+   "dimension": [
+    "color"
+   ],
+   "text": "A close-up of a bright yellow, compact foldable umbrella standing upright on a rainy day sidewalk. The umbrella is fully opened, revealing its vibrant color and intricate patterns on the canopy. Raindrops fall gently, highlighting the water-resistant fabric. The background shows blurred figures of pedestrians walking past in the rain, adding to the lively urban atmosphere. The camera remains static, focusing solely on the detailed textures and vibrant hues of the yellow umbrella."
+  },
+  {
+   "id": 42,
+   "src_line": 451,
+   "prompt_en": "a yellow suitcase",
+   "dimension": [
+    "color"
+   ],
+   "text": "A close-up shot of a well-used, vintage yellow suitcase with intricate patterns embossed on its surface. The suitcase has a sturdy handle and a small lock at the front. It appears to be made from durable leather with slight scratches and wear marks indicating it has traveled extensively. The background is a blurred image of an airport terminal, with reflections of travelers and luggage conveyor belts visible. The suitcase sits prominently in the center of the frame, capturing the viewer's attention. Medium shot."
+  },
+  {
+   "id": 43,
+   "src_line": 455,
+   "prompt_en": "a black suitcase",
+   "dimension": [
+    "color"
+   ],
+   "text": "A close-up of a sleek black leather suitcase with a silver handle and lock. The suitcase has a polished surface with subtle scratches and scuffs, giving it a well-traveled look. It sits on a plain tiled floor in a dimly lit hallway, casting a soft shadow. The camera remains static, focusing solely on the suitcase, emphasizing its sturdy construction and worn exterior. Medium shot."
+  },
+  {
+   "id": 44,
+   "src_line": 464,
+   "prompt_en": "a black bowl",
+   "dimension": [
+    "color"
+   ],
+   "text": "A close-up shot of a sleek, glossy black ceramic bowl. The bowl is centered in the frame, with its smooth surface reflecting ambient light subtly. The bowl has a simple, elegant shape with gentle curves and a slightly rounded bottom. The background is a soft gradient of muted tones, ensuring the focus remains on the bowl itself. The camera angle is slightly tilted to show the depth and curvature of the bowl, capturing its refined texture and form. The scene is static, emphasizing the bowl's pristine appearance."
+  },
+  {
+   "id": 45,
+   "src_line": 471,
+   "prompt_en": "a purple chair",
+   "dimension": [
+    "color"
+   ],
+   "text": "A detailed, close-up view of a luxurious purple armchair in a modern living room. The chair is plush with intricate stitching along the edges, and it sits invitingly in the center of the frame. The fabric is smooth and shiny, reflecting soft ambient light. The background includes parts of a minimalist wall with a sleek, white coffee table and a few decorative items. The camera angle captures the chair from a slightly elevated perspective, highlighting its elegant design and vibrant color. Static scene."
+  },
+  {
+   "id": 46,
+   "src_line": 474,
+   "prompt_en": "a white chair",
+   "dimension": [
+    "color"
+   ],
+   "text": "A close-up view of a sleek, modern white chair in a minimalist room. The chair has clean lines and a simple design, with smooth, glossy surfaces reflecting ambient light. The chair is positioned in the center of the frame, with a neutral backdrop that emphasizes its simplicity and elegance. The camera remains static, focusing solely on the chair, highlighting its form and texture."
+  },
+  {
+   "id": 47,
+   "src_line": 486,
+   "prompt_en": "a blue vase",
+   "dimension": [
+    "color"
+   ],
+   "text": "A beautifully crafted blue ceramic vase placed on a wooden table. The vase has a sleek, modern design with smooth, curved lines and a glossy finish that reflects the ambient light. Surrounding the vase are a few scattered books and a small potted plant. The room is softly lit with natural sunlight filtering through a nearby window, casting gentle shadows on the table. The background features a blurred view of a bookshelf and a cozy living room. The vase remains stationary, but the camera slowly pans around it to showcase its elegant form from various angles. Medium close-up shot."
+  },
+  {
+   "id": 48,
+   "src_line": 511,
+   "prompt_en": "a shark is swimming in the ocean, Van Gogh style",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "A great white shark is swimming gracefully through the vast ocean, inspired by Vincent van Gogh's distinctive post-impressionist style. The shark's sleek body, covered in smooth, iridescent scales, glimmers under the sun's rays as it cuts through the water. The ocean is filled with swirling blues and greens, capturing the essence of Van Gogh's turbulent brushstrokes. The background showcases a vibrant, starry night sky with swirling patterns and bright stars, contrasting beautifully with the deep blue sea. The scene is dynamic, with the shark moving forward, emphasizing its fluid motion. Medium shot, capturing the shark from the side, showcasing both the shark and the dramatic ocean backdrop."
+  },
+  {
+   "id": 49,
+   "src_line": 513,
+   "prompt_en": "a shark is swimming in the ocean by Hokusai, in the style of Ukiyo",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "A majestic shark is swimming gracefully through the deep blue ocean, inspired by Katsushika Hokusai's style of Ukiyo-e. The shark's sleek body cuts through the water, revealing its powerful fins and sharp teeth. The scene is filled with swirling waves and splashes, capturing the dynamic movement of the ocean. In the background, distant sailboats and rolling sea waves evoke a sense of vastness and tranquility. The composition includes a traditional Ukiyo-e color palette and brushwork, with bold lines and flat areas of color. The camera captures the shark from a mid-shot angle, emphasizing the fluid motion and depth of the underwater world."
+  },
+  {
+   "id": 50,
+   "src_line": 525,
+   "prompt_en": "A panda drinking coffee in a cafe in Paris, in cyberpunk style",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "In a cyberpunk-styled café in Paris, a panda sits at a sleek, metallic table, sipping from a steaming cup of coffee. The panda has a curious, slightly puzzled expression as it holds the cup delicately with its front paw. The café is dimly lit, with neon lights casting a vibrant glow on the futuristic decor, including holographic advertisements and glowing plants. The background showcases the iconic Parisian architecture with a cybernetic twist, blending modern technology with old-world charm. The panda remains stationary, focusing intently on its drink. Medium close-up shot."
+  },
+  {
+   "id": 51,
+   "src_line": 540,
+   "prompt_en": "Gwen Stacy reading a book by Hokusai, in the style of Ukiyo",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "In the style of traditional Japanese Ukiyo-e art, Gwen Stacy, a young woman with flowing auburn hair tied in a loose ponytail, is depicted reading a book by Katsushika Hokusai. She sits elegantly indoors, surrounded by soft lighting and traditional Japanese furnishings such as a low wooden table and sliding shoji screens. Gwen wears a simple yet elegant kimono, her expression calm and focused as she turns the pages of the book. The background showcases subtle elements of Japanese interior design, including hanging scrolls and a small bonsai tree. Medium shot capturing Gwen in a serene, contemplative pose."
+  },
+  {
+   "id": 52,
+   "src_line": 542,
+   "prompt_en": "Gwen Stacy reading a book, pixel art",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "Pixel art style, Gwen Stacy is sitting comfortably in a cozy room, reading an open book. She has long red hair tied up in a ponytail, green eyes, and is dressed in a casual outfit consisting of a white t-shirt and blue jeans. Gwen’s expression is focused and calm as she turns the pages of the book. The room around her is simply furnished with a wooden desk and a small lamp. The background is a soft pastel color, adding a gentle ambiance to the scene. Medium close-up shot focusing on Gwen’s face and the book she is holding."
+  },
+  {
+   "id": 53,
+   "src_line": 558,
+   "prompt_en": "A couple in formal evening wear going home get caught in a heavy downpour with umbrellas by Hokusai, in the style of Ukiyo",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "In the style of Ukiyo-e by Katsushika Hokusai, a formally dressed couple consisting of a man in a black tuxedo and a woman in a flowing red evening gown, are walking together under umbrellas during a sudden heavy rainstorm. They are slightly hunched over, holding their umbrellas tightly as raindrops pour down around them. The background features a bustling Edo-period street with traditional wooden buildings and other pedestrians seeking shelter. The scene captures the vibrant colors and detailed brushwork characteristic of Hokusai's work. Medium shot, capturing the couple from the waist up, emphasizing their elegant attire and the dynamic motion of the rain."
+  },
+  {
+   "id": 54,
+   "src_line": 578,
+   "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, pixel art",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "Pixel art style, snow-covered rocky mountain peaks surround deep, twisting canyons. The mountains are covered in a blanket of snow, their rugged surfaces casting shadows over the winding canyons below. The canyons snake through the elevated terrain, creating a dramatic landscape with steep cliffs and narrow valleys. The scene is a high-elevation view, capturing the vast expanse of nature in a detailed yet stylized manner. Wide shot, static scene."
+  },
+  {
+   "id": 55,
+   "src_line": 580,
+   "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, animated style",
+   "dimension": [
+    "appearance_style"
+   ],
+   "text": "Animated style, snow-covered rocky mountain peaks surrounding deep, shadow-filled canyons. The canyons twist and bend through the high-elevated terrain. Snow blankets the rugged rocks and cliffs, creating a serene yet dramatic landscape. The peaks tower above, casting long shadows into the winding canyons below. A sweeping camera movement captures the vastness and intricate details of the mountainous terrain from a high aerial perspective."
+  },
+  {
+   "id": 56,
+   "src_line": 586,
+   "prompt_en": "A beautiful coastal beach in spring, waves lapping on sand, pan left",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "A beautiful coastal beach during springtime, featuring soft golden sand and clear turquoise waters. The sun is shining brightly, casting a warm glow over the landscape. Waves gently lap at the shore, creating a soothing sound as they roll onto the sandy beach. In the background, lush green palm trees sway gently in the breeze. The scene starts with a wide shot focusing on the serene beach, then gradually pans left to reveal more of the coastline and the vast, clear blue ocean stretching out beyond. Medium to wide shot."
+  },
+  {
+   "id": 57,
+   "src_line": 602,
+   "prompt_en": "The bund Shanghai, racking focus",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "A time-lapse video of The Bund in Shanghai, starting with a wide shot of the iconic waterfront area at dusk. The scene gradually shifts focus from the bustling crowd and buildings in the foreground to the serene Huangpu River and the illuminated skyline of Pudong in the background. The camera maintains a static position, emphasizing the dynamic flow of people and vehicles as well as the reflective surfaces of the water. The transition between different focal points highlights the changing atmosphere and lights of the city."
+  },
+  {
+   "id": 58,
+   "src_line": 606,
+   "prompt_en": "a shark is swimming in the ocean, pan left",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "A realistic, high-definition underwater scene featuring a sleek great white shark swimming gracefully through crystal-clear ocean waters. The shark has a powerful streamlined body with distinctive white patches under its tail and near its mouth. Its eyes are intensely focused as it navigates through the water, showcasing natural swimming motions. The background includes vibrant coral reefs, schools of colorful fish, and rays of sunlight filtering through the water surface. The camera begins with a wide shot and then pans left to follow the shark's movement."
+  },
+  {
+   "id": 59,
+   "src_line": 613,
+   "prompt_en": "A panda drinking coffee in a cafe in Paris, in super slow motion",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "In super slow motion, a friendly panda bear sits at a cozy café table in Paris. The panda is wearing a small, stylish beret and is seated comfortably in a chair. It holds a steaming cup of coffee delicately with both paws, sipping from a straw inserted into the cup. The panda's black eyes are focused on the cup with a curious yet relaxed expression. The café background showcases elegant Parisian decor, including vintage posters and soft lighting, with other patrons subtly visible in the periphery. The scene captures the panda’s gentle movements and the delicate steam rising from the coffee in a close-up shot."
+  },
+  {
+   "id": 60,
+   "src_line": 641,
+   "prompt_en": "Gwen Stacy reading a book, featuring a steady and smooth perspective",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "A steady and smooth perspective of Gwen Stacy reading a book. Gwen is portrayed as a young woman with long red hair tied back in a ponytail, wearing a casual outfit consisting of a white blouse and blue jeans. She sits comfortably in a cozy armchair, holding an open book close to her face. Her expression is focused and serene as she engrosses herself in the story. The background includes soft lighting and a few bookshelves filled with books, creating a tranquil and inviting atmosphere. The scene is captured in a medium close-up shot, emphasizing Gwen's interaction with the book and her surroundings."
+  },
+  {
+   "id": 61,
+   "src_line": 660,
+   "prompt_en": "A couple in formal evening wear going home get caught in a heavy downpour with umbrellas, with an intense shaking effect",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "A couple dressed in elegant formal evening wear walks hand in hand down a busy city street as a sudden heavy downpour begins. They quickly pull out their umbrellas and continue walking, but the rain is so intense that they appear to be visibly shaken. The scene is captured with an intense shaky cam effect to convey the urgency and force of the rain. Both the man and woman are wearing stylish suits and dresses, their faces illuminated by the city lights as they navigate the stormy night. Wide shot, with the focus shifting between the couple and the cascading rain."
+  },
+  {
+   "id": 62,
+   "src_line": 674,
+   "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, zoom in",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "In a stunning high-definition landscape, snow-covered rocky mountain peaks surround deep, shadowed canyons that twist and bend through the elevated terrain. The snow blankets the rugged rocks, creating a pristine, icy expanse. The camera begins at a wide angle, capturing the vastness of the mountains and then gradually zooms in to focus on the intricate patterns of the snow-covered cliffs and the dramatic twists and bends of the canyons below. Close-up shots highlight the textures of the frozen rock and the contrast between the white snow and the dark shadows."
+  },
+  {
+   "id": 63,
+   "src_line": 681,
+   "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, featuring a steady and smooth perspective",
+   "dimension": [
+    "temporal_style"
+   ],
+   "text": "A panoramic view of snow-covered Rocky Mountain peaks and canyons. The snow blankets the rugged rocky mountains, casting shadows into deep, twisting canyons below. The mountains rise majestically, with the canyons winding through them at high elevations. The perspective remains steady and smooth, showcasing the intricate textures of the snow and rock formations. Wide shot, capturing the vastness and beauty of the snowy landscape."
+  },
+  {
+   "id": 64,
+   "src_line": 685,
+   "prompt_en": "A storm trooper vacuuming the beach.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A stormtrooper from the Star Wars universe, clad in pristine white armor with a black helmet, is meticulously vacuuming a sandy beach. He bends down slightly, moving the vacuum cleaner back and forth across the sand with purposeful motions. His gloved hand firmly grips the handle of the vacuum as he navigates around rocks and debris. The sun sets behind him, casting long shadows and giving the scene a dramatic, golden glow. The background shows crashing waves and seagulls flying overhead. Medium close-up shot, focusing on the stormtrooper's actions and the sweeping motion of the vacuum."
+  },
+  {
+   "id": 65,
+   "src_line": 690,
+   "prompt_en": "A fat rabbit wearing a purple robe walking through a fantasy landscape.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A plump, fluffy rabbit donning a voluminous purple robe walks gracefully through a vibrant fantasy landscape. The rabbit has large, expressive eyes and a gentle, curious expression. Its fur is soft and thick, and the robe drapes elegantly over its body. The landscape features rolling hills covered in lush green grass, colorful wildflowers, and towering magical trees with shimmering leaves. In the distance, there are sparkling waterfalls and mystical castles. The scene is bathed in warm, golden sunlight. Medium shot, focusing on the rabbit's walk through the picturesque environment."
+  },
+  {
+   "id": 66,
+   "src_line": 691,
+   "prompt_en": "A koala bear playing piano in the forest.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A koala bear playing a grand piano in a lush, dense forest. The koala has soft, grey fur and large, round ears. It sits upright on the piano bench, paws delicately placed on the keys, creating gentle melodies. The forest background is filled with tall eucalyptus trees, dappled sunlight filtering through the leaves, and a carpet of green moss beneath the piano. The scene is calm and serene, with the koala focused intently on its performance. Medium close-up shot, capturing the koala and part of the forest surroundings."
+  },
+  {
+   "id": 67,
+   "src_line": 694,
+   "prompt_en": "An animated painting of fluffy white clouds moving in sky.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "Animated watercolor painting, soft and fluffy white clouds drifting across a bright blue sky. The clouds move gracefully, changing shape as they float, creating a serene and tranquil atmosphere. The sky is clear with gentle sunlight filtering through, casting a warm glow over the scene. The clouds are rendered with delicate brush strokes, giving them a dreamy, almost ethereal quality. Close-up view focusing on the movement and transformation of the clouds."
+  },
+  {
+   "id": 68,
+   "src_line": 702,
+   "prompt_en": "a drone flying over a snowy forest.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A drone flying smoothly over a snowy forest, capturing aerial footage from a high vantage point. The forest is covered in a thick blanket of snow, with tall pine trees reaching towards the bright winter sky. The branches are laden with snow, and the ground is pristine and untouched. The camera slowly pans across the landscape, revealing the serene beauty of the snowy expanse. The scene is bathed in soft, diffused light, creating a tranquil and peaceful atmosphere. Wide shot, aerial view."
+  },
+  {
+   "id": 69,
+   "src_line": 727,
+   "prompt_en": "Pacific coast, carmel by the sea ocean and waves.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A serene Pacific coast scene featuring the picturesque town of Carmel-by-the-Sea. The video opens with a wide shot of the vast ocean, showcasing rolling waves crashing against the rocky shoreline. The camera then pans right, revealing the sandy beach dotted with seagulls and a few lone figures walking along the water's edge. In the background, the charming coastal architecture of Carmel-by-the-Sea can be seen, with quaint houses and colorful cottages lining the streets. The sky is a mix of soft pastel hues, reflecting the tranquility of the scene. The overall atmosphere is calm and peaceful, with a gentle breeze blowing over the waves."
+  },
+  {
+   "id": 70,
+   "src_line": 731,
+   "prompt_en": "A raccoon is playing the electronic guitar.",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar."
+  },
+  {
+   "id": 71,
+   "src_line": 764,
+   "prompt_en": "A raccoon dressed in suit playing the trumpet, stage background",
+   "dimension": [
+    "aesthetic_quality",
+    "imaging_quality",
+    "overall_consistency"
+   ],
+   "text": "A raccoon dressed in a formal suit, complete with a bow tie and polished shoes, is playing a shiny brass trumpet. The raccoon stands confidently on a stage, illuminated by spotlights, with a backdrop of a vibrant stage curtain. The raccoon's expressive face shows concentration as it blows into the trumpet, creating lively musical notes. The scene is set against a colorful stage backdrop with twinkling lights and a grand curtain. Medium close-up shot focusing on the raccoon's performance."
+  },
+  {
+   "id": 72,
+   "src_line": 779,
+   "prompt_en": "arch",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A grand architectural structure, showcasing intricate Gothic elements. The building features towering spires, detailed stone carvings, and large stained-glass windows depicting religious scenes. The exterior is bathed in warm evening sunlight, casting long shadows across the cobblestone street below. A gentle breeze causes the windows to sway slightly. The scene is captured from a mid-shot perspective, emphasizing the vertical lines and height of the structure."
+  },
+  {
+   "id": 73,
+   "src_line": 782,
+   "prompt_en": "bakery shop",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A cozy bakery shop interior with warm, inviting lighting. The space is filled with shelves displaying an array of freshly baked goods such as bread, pastries, and cakes. The counter is lined with cupcakes and cookies, while a glass case showcases artisanal bread loaves. A friendly baker in an apron is seen kneading dough at a large wooden table. Customers mill about, browsing and purchasing items. The walls are adorned with vintage posters and the scent of baking fills the air. Soft, ambient music plays in the background. Medium shot capturing the bustling atmosphere of the bakery."
+  },
+  {
+   "id": 74,
+   "src_line": 786,
+   "prompt_en": "basement",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A dimly lit basement interior with exposed brick walls and pipes running along the ceiling. The space is cluttered with old furniture, boxes, and various household items scattered around. A flickering fluorescent light casts eerie shadows across the room. The floor is covered with a mix of tiles and exposed concrete, adding to the gloomy atmosphere. The camera captures the entire room in a wide shot, focusing on the messiness and the general desolate feel of the basement."
+  },
+  {
+   "id": 75,
+   "src_line": 816,
+   "prompt_en": "highway",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A serene highway scene during sunset, featuring multiple lanes of cars moving smoothly in opposite directions. The road stretches far into the distance, merging with the horizon. The sky is painted with vibrant hues of orange and pink, casting warm shadows on the asphalt. Tall trees line the sides of the highway, their silhouettes standing against the colorful backdrop. The camera captures the vastness of the scene from a high angle, focusing on the continuous flow of vehicles. The overall atmosphere is calm and reflective, with a soft glow illuminating the surroundings. Wide shot, static scene."
+  },
+  {
+   "id": 76,
+   "src_line": 822,
+   "prompt_en": "junkyard",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A wide-shot view of a bustling junkyard under a bright, sunny day. The scene is filled with various discarded items such as old cars, rusted machinery, and scattered tools. In the foreground, a worker in a blue overalls and a safety helmet is sorting through scrap metal with a large magnet attached to a crane. The background shows a towering pile of junked vehicles and industrial waste, with a dilapidated fence running along the perimeter. The atmosphere is gritty and industrious, capturing the essence of a chaotic yet organized junkyard environment."
+  },
+  {
+   "id": 77,
+   "src_line": 824,
+   "prompt_en": "indoor library",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "An indoor library scene in a warm and inviting atmosphere. The room is filled with tall wooden bookshelves reaching up to the ceiling, overflowing with books of various sizes and colors. Soft ambient lighting from antique lamps creates a cozy ambiance. A large wooden desk sits near a window, covered with a few scattered books, a quill pen, and a candle. The walls are adorned with vintage posters and framed prints. In the center of the room, a comfortable reading nook with plush armchairs and a small table invites visitors to relax and read. The floor is carpeted with a rich, deep brown rug. Static wide shot capturing the entire library interior."
+  },
+  {
+   "id": 78,
+   "src_line": 835,
+   "prompt_en": "office",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A modern office environment with employees engaged in their daily tasks. The room features large windows allowing natural light to pour in, creating a bright and airy atmosphere. Employees are sitting at cubicles equipped with computers, taking notes, and talking on phones. A few individuals are standing near a meeting table discussing project plans. The space is decorated with motivational posters and green plants, adding a touch of vibrancy. The background includes rows of desks, filing cabinets, and a water cooler. The scene captures a typical morning workflow in a bustling office setting. Medium shot capturing the entire office layout."
+  },
+  {
+   "id": 79,
+   "src_line": 860,
+   "prompt_en": "waterfall",
+   "dimension": [
+    "background_consistency",
+    "scene"
+   ],
+   "text": "A majestic waterfall cascading down a rocky cliff face, surrounded by lush greenery and vibrant flowers. The water flows rapidly, creating a misty spray at the bottom where it meets a tranquil pool. Sunlight filters through the dense foliage, casting dappled shadows on the rocks and water. The scene is serene and peaceful, with the sound of rushing water filling the air. Wide shot, capturing the full height and width of the waterfall and its surroundings."
+  },
+  {
+   "id": 80,
+   "src_line": 870,
+   "prompt_en": "a bench on the left of a truck, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A front view of a truck parked on a street, with a wooden bench positioned to the left side of the truck. The bench is weathered and has a rustic look, with visible wood grains and slight discoloration from exposure to the elements. The truck is a standard commercial model, with a clean exterior and a few decals on the sides. The background shows a typical urban street scene with other vehicles and buildings in the distance. The camera is at a medium close-up scale, focusing primarily on the interaction between the truck and the bench. Static shot."
+  },
+  {
+   "id": 81,
+   "src_line": 871,
+   "prompt_en": "a truck on the right of a bicycle, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A front-view shot of a bicycle positioned to the left of a large truck, emphasizing the size difference between the two vehicles. The truck is parked with its front facing towards the viewer, showcasing its imposing grille and headlights. The bicycle is placed slightly off-center to the left, highlighting its smaller scale compared to the truck. Both the truck and bicycle are in clear focus, with the truck dominating the frame while the bicycle adds context and scale. The scene is set outdoors, possibly on a street or parking lot, with a clean and uncluttered background. Static shot, no camera movement."
+  },
+  {
+   "id": 82,
+   "src_line": 873,
+   "prompt_en": "a cat on the right of a dog, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A close-up front view of a cat positioned to the right of a dog. Both animals are facing forward, with the cat looking slightly towards the camera, exhibiting curious and alert expressions. The dog has a calm demeanor with its ears perked up. The scene focuses on their facial features and body language, emphasizing their interaction and proximity to each other. The background is blurred to maintain focus on the animals."
+  },
+  {
+   "id": 83,
+   "src_line": 901,
+   "prompt_en": "a hair drier on the right of a toothbrush, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A front view of a toothbrush on the left and a hair dryer on the right. Both items are placed on a clean, white countertop, creating a neat and organized arrangement. The toothbrush has a sleek, modern design with soft bristles, while the hair dryer is a compact, contemporary model with a metallic finish. The background is a simple, neutral wall with minimal clutter. The scene is captured in a static shot, emphasizing the symmetry and proximity of the two household items. Front view, close-up."
+  },
+  {
+   "id": 84,
+   "src_line": 906,
+   "prompt_en": "a bed on the left of a tv, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A cozy bedroom featuring a neatly made bed positioned to the left of a television. The bed is covered with a soft quilt and pillows, giving it a welcoming look. The sheets and pillows have a calming pastel color scheme. The television is placed on a stand in the foreground, with the bed in the background, creating a harmonious living space. The room is softly lit, with a warm ambiance. The camera focuses on a front view of the setup, showcasing the arrangement and details of both the bed and the television. Medium shot, static scene."
+  },
+  {
+   "id": 85,
+   "src_line": 907,
+   "prompt_en": "a tv on the right of a dining table, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A front view of a dining table with a television placed on the right side. The dining table is set with a few place settings and a vase of flowers in the center. The television is turned off, displaying a clear screen with a subtle manufacturer logo in the corner. The table and television are arranged in a modern living room with soft ambient lighting. The camera focuses solely on the table and television, capturing their details in a static medium shot."
+  },
+  {
+   "id": 86,
+   "src_line": 914,
+   "prompt_en": "a toaster on the top of a microwave, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A front view of a toaster placed on top of a microwave. The toaster has a sleek, modern design with a metallic finish and clean lines. It features a control panel with clearly marked buttons and a retractable handle for easy bread insertion and removal. Below it, the microwave has a similarly contemporary appearance, with a flat door and touch controls. Both appliances are positioned neatly side by side, showcasing their functional yet stylish appearance. The scene is a close-up, static shot focusing on the interaction between the two kitchen appliances."
+  },
+  {
+   "id": 87,
+   "src_line": 925,
+   "prompt_en": "an orange on the bottom of a carrot, front view",
+   "dimension": [
+    "spatial_relationship"
+   ],
+   "text": "A close-up front view of an orange placed at the bottom of a carrot. The orange is bright and round, with a smooth surface and vibrant color. The carrot is long and slender, with a rich orange hue and a slightly tapered end. The orange sits prominently below the carrot, creating a playful and contrasting composition. Ensure the background is clean and minimal to focus attention on the two fruits. The scene should be static, emphasizing the arrangement of the objects."
+  }
+ ],
+ "long_ids": []
+}

@@ -1,0 +1,81 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "d14_k1_r625_A",
+  "kind": "d14",
+  "ctx": "A",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2835933268070221,
+   "mean_abs": 0.16218745708465576,
+   "cos": 0.9596046209335327
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.17776048183441162,
+   "mean_abs": 0.1310793161392212,
+   "cos": 0.9840587973594666
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1779482662677765,
+   "mean_abs": 0.14171737432479858,
+   "cos": 0.9840168952941895
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.1723030060529709,
+   "mean_abs": 0.14388558268547058,
+   "cos": 0.9851076602935791
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.1689315289258957,
+   "mean_abs": 0.14210985600948334,
+   "cos": 0.9857257008552551
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1650441586971283,
+   "mean_abs": 0.13953951001167297,
+   "cos": 0.9863719344139099
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.16695941984653473,
+   "mean_abs": 0.13994082808494568,
+   "cos": 0.9859911203384399
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 31.6,
+ "n_slices": 7,
+ "seed": 0
+}

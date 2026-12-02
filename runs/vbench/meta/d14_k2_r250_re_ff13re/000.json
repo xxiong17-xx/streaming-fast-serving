@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 0,
+  "src_line": 3,
+  "prompt_en": "A tranquil tableau of alley",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene and tranquil tableau of an alley during early morning, with soft golden sunlight filtering through narrow gaps between tall buildings. The alley is clean and quiet, with cobblestone paving stones and small patches of green moss growing sporadically along the walls. A single old tree stands at one end, casting long shadows across the ground. The background showcases a mix of residential and commercial buildings, their facades weathered and painted in various pastel shades. The atmosphere is calm and peaceful, with a sense of quietude that invites contemplation. Wide shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.18628565967082977,
+   "mean_abs": 0.09218674898147583,
+   "cos": 0.9827852845191956
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.15219932794570923,
+   "mean_abs": 0.09235111624002457,
+   "cos": 0.9883747696876526
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.14249356091022491,
+   "mean_abs": 0.08714890480041504,
+   "cos": 0.9898626208305359
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.13714899122714996,
+   "mean_abs": 0.08456361293792725,
+   "cos": 0.9906284809112549
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.13554029166698456,
+   "mean_abs": 0.08410689234733582,
+   "cos": 0.9908406734466553
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.13371846079826355,
+   "mean_abs": 0.08383404463529587,
+   "cos": 0.9910752773284912
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.13472439348697662,
+   "mean_abs": 0.08391039073467255,
+   "cos": 0.9909428358078003
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 49.7,
+ "n_slices": 7,
+ "seed": 0
+}

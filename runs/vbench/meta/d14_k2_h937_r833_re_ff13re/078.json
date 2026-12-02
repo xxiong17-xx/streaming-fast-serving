@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 78,
+  "src_line": 835,
+  "prompt_en": "office",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A modern office environment with employees engaged in their daily tasks. The room features large windows allowing natural light to pour in, creating a bright and airy atmosphere. Employees are sitting at cubicles equipped with computers, taking notes, and talking on phones. A few individuals are standing near a meeting table discussing project plans. The space is decorated with motivational posters and green plants, adding a touch of vibrancy. The background includes rows of desks, filing cabinets, and a water cooler. The scene captures a typical morning workflow in a bustling office setting. Medium shot capturing the entire office layout."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5265400409698486,
+   "mean_abs": 0.29149800539016724,
+   "cos": 0.8613282442092896
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.49531716108322144,
+   "mean_abs": 0.3490733206272125,
+   "cos": 0.8759796023368835
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.4766007363796234,
+   "mean_abs": 0.3415757417678833,
+   "cos": 0.8854954242706299
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.45747941732406616,
+   "mean_abs": 0.33014509081840515,
+   "cos": 0.8950670957565308
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.45253685116767883,
+   "mean_abs": 0.3312152922153473,
+   "cos": 0.8976602554321289
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.4558253884315491,
+   "mean_abs": 0.3380461037158966,
+   "cos": 0.8969848155975342
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.462911993265152,
+   "mean_abs": 0.3398296535015106,
+   "cos": 0.8927226066589355
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

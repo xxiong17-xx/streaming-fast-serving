@@ -1,0 +1,137 @@
+Using cache found in /home/xxiong17/.cache/torch/hub/facebookresearch_dino_main
+2026-11-04 02:58:48,852 - vbench.subject_consistency - INFO - Initialize DINO success
+[vbench] rv_A_k1
+Evaluation meta data saved to runs/step2/metrics/vbench/rv_A_k1_full_info.json
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:03,  1.52s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.20s/it]100%|██████████| 3/3 [00:03<00:00,  1.16s/it]100%|██████████| 3/3 [00:03<00:00,  1.20s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.52it/s] 67%|██████▋   | 2/3 [00:01<00:00,  2.07it/s]100%|██████████| 3/3 [00:01<00:00,  1.96it/s]100%|██████████| 3/3 [00:01<00:00,  1.92it/s]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/motion_smoothness.py:87: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(ckpt_path, map_location="cpu")
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k1_full_info.json
+Loading [networks.AMT-S.Model] from [/home/xxiong17/.cache/vbench/amt_model/amt-s.pth]...
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.46s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.26s/it]100%|██████████| 3/3 [00:03<00:00,  1.21s/it]100%|██████████| 3/3 [00:03<00:00,  1.24s/it]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/aesthetic_quality.py:41: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  s = torch.load(path_to_model)
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  2.08it/s] 67%|██████▋   | 2/3 [00:01<00:00,  1.93it/s]100%|██████████| 3/3 [00:01<00:00,  1.68it/s]100%|██████████| 3/3 [00:01<00:00,  1.75it/s]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/pyiqa/archs/arch_util.py:118: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(model_path, map_location=torch.device("cpu"))
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k1_full_info.json
+Loading pretrained model MUSIQ from /home/xxiong17/.cache/vbench/pyiqa_model/musiq_spaq_ckpt-358bb6af.pth
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.25s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.28s/it]100%|██████████| 3/3 [00:04<00:00,  1.37s/it]100%|██████████| 3/3 [00:04<00:00,  1.34s/it]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/dynamic_degree.py:35: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(self.args.model, map_location="cpu")
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s]/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/third_party/RAFT/core/raft.py:99: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision):
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/third_party/RAFT/core/raft.py:110: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision):
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/torch/functional.py:513: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3609.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/third_party/RAFT/core/raft.py:127: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision):
+ 33%|███▎      | 1/3 [00:03<00:07,  3.60s/it] 67%|██████▋   | 2/3 [00:07<00:03,  3.55s/it]100%|██████████| 3/3 [00:10<00:00,  3.55s/it]100%|██████████| 3/3 [00:10<00:00,  3.56s/it]
+Using cache found in /home/xxiong17/.cache/torch/hub/facebookresearch_dino_main
+2026-11-04 02:59:24,049 - vbench.subject_consistency - INFO - Initialize DINO success
+Evaluation results saved to runs/step2/metrics/vbench/rv_A_k1_eval_results.json
+[vbench] rv_A_k2
+Evaluation meta data saved to runs/step2/metrics/vbench/rv_A_k2_full_info.json
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.14it/s] 67%|██████▋   | 2/3 [00:01<00:00,  1.09it/s]100%|██████████| 3/3 [00:02<00:00,  1.03it/s]100%|██████████| 3/3 [00:02<00:00,  1.05it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  3.29it/s] 67%|██████▋   | 2/3 [00:00<00:00,  2.90it/s]100%|██████████| 3/3 [00:01<00:00,  2.52it/s]100%|██████████| 3/3 [00:01<00:00,  2.64it/s]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/motion_smoothness.py:87: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(ckpt_path, map_location="cpu")
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k2_full_info.json
+Loading [networks.AMT-S.Model] from [/home/xxiong17/.cache/vbench/amt_model/amt-s.pth]...
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.21s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.17s/it]100%|██████████| 3/3 [00:03<00:00,  1.17s/it]100%|██████████| 3/3 [00:03<00:00,  1.17s/it]
+/home/xxiong17/miniconda3/envs/dreval/lib/python3.10/site-packages/vbench/aesthetic_quality.py:41: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  s = torch.load(path_to_model)
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  2.27it/s] 67%|██████▋   | 2/3 [00:00<00:00,  2.03it/s]100%|██████████| 3/3 [00:01<00:00,  1.84it/s]100%|██████████| 3/3 [00:01<00:00,  1.91it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k2_full_info.json
+Loading pretrained model MUSIQ from /home/xxiong17/.cache/vbench/pyiqa_model/musiq_spaq_ckpt-358bb6af.pth
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.20s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.26s/it]100%|██████████| 3/3 [00:03<00:00,  1.31s/it]100%|██████████| 3/3 [00:03<00:00,  1.29s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_A_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:03<00:07,  3.63s/it] 67%|██████▋   | 2/3 [00:07<00:03,  3.58s/it]100%|██████████| 3/3 [00:10<00:00,  3.59s/it]100%|██████████| 3/3 [00:10<00:00,  3.59s/it]
+Using cache found in /home/xxiong17/.cache/torch/hub/facebookresearch_dino_main
+2026-11-04 02:59:56,356 - vbench.subject_consistency - INFO - Initialize DINO success
+Evaluation results saved to runs/step2/metrics/vbench/rv_A_k2_eval_results.json
+[vbench] rv_B_k1
+Evaluation meta data saved to runs/step2/metrics/vbench/rv_B_k1_full_info.json
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.14it/s] 67%|██████▋   | 2/3 [00:01<00:00,  1.09it/s]100%|██████████| 3/3 [00:02<00:00,  1.01it/s]100%|██████████| 3/3 [00:02<00:00,  1.04it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  3.54it/s] 67%|██████▋   | 2/3 [00:00<00:00,  3.07it/s]100%|██████████| 3/3 [00:01<00:00,  2.44it/s]100%|██████████| 3/3 [00:01<00:00,  2.61it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k1_full_info.json
+Loading [networks.AMT-S.Model] from [/home/xxiong17/.cache/vbench/amt_model/amt-s.pth]...
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.13s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.15s/it]100%|██████████| 3/3 [00:03<00:00,  1.15s/it]100%|██████████| 3/3 [00:03<00:00,  1.15s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  2.27it/s] 67%|██████▋   | 2/3 [00:00<00:00,  1.96it/s]100%|██████████| 3/3 [00:01<00:00,  1.66it/s]100%|██████████| 3/3 [00:01<00:00,  1.75it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k1_full_info.json
+Loading pretrained model MUSIQ from /home/xxiong17/.cache/vbench/pyiqa_model/musiq_spaq_ckpt-358bb6af.pth
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.24s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.30s/it]100%|██████████| 3/3 [00:04<00:00,  1.36s/it]100%|██████████| 3/3 [00:04<00:00,  1.34s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:03<00:07,  3.62s/it] 67%|██████▋   | 2/3 [00:07<00:03,  3.57s/it]100%|██████████| 3/3 [00:10<00:00,  3.57s/it]100%|██████████| 3/3 [00:10<00:00,  3.57s/it]
+Using cache found in /home/xxiong17/.cache/torch/hub/facebookresearch_dino_main
+2026-11-04 03:00:28,693 - vbench.subject_consistency - INFO - Initialize DINO success
+Evaluation results saved to runs/step2/metrics/vbench/rv_B_k1_eval_results.json
+[vbench] rv_B_k2
+Evaluation meta data saved to runs/step2/metrics/vbench/rv_B_k2_full_info.json
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.15it/s] 67%|██████▋   | 2/3 [00:01<00:00,  1.09it/s]100%|██████████| 3/3 [00:02<00:00,  1.03it/s]100%|██████████| 3/3 [00:02<00:00,  1.05it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  3.68it/s] 67%|██████▋   | 2/3 [00:00<00:00,  3.09it/s]100%|██████████| 3/3 [00:01<00:00,  2.59it/s]100%|██████████| 3/3 [00:01<00:00,  2.75it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k2_full_info.json
+Loading [networks.AMT-S.Model] from [/home/xxiong17/.cache/vbench/amt_model/amt-s.pth]...
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.13s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.15s/it]100%|██████████| 3/3 [00:03<00:00,  1.14s/it]100%|██████████| 3/3 [00:03<00:00,  1.14s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  2.30it/s] 67%|██████▋   | 2/3 [00:00<00:00,  1.99it/s]100%|██████████| 3/3 [00:01<00:00,  1.80it/s]100%|██████████| 3/3 [00:01<00:00,  1.87it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k2_full_info.json
+Loading pretrained model MUSIQ from /home/xxiong17/.cache/vbench/pyiqa_model/musiq_spaq_ckpt-358bb6af.pth
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.20s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.25s/it]100%|██████████| 3/3 [00:03<00:00,  1.31s/it]100%|██████████| 3/3 [00:03<00:00,  1.29s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_B_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:03<00:07,  3.62s/it] 67%|██████▋   | 2/3 [00:07<00:03,  3.57s/it]100%|██████████| 3/3 [00:10<00:00,  3.58s/it]100%|██████████| 3/3 [00:10<00:00,  3.58s/it]
+Using cache found in /home/xxiong17/.cache/torch/hub/facebookresearch_dino_main
+2026-11-04 03:01:00,238 - vbench.subject_consistency - INFO - Initialize DINO success
+Evaluation results saved to runs/step2/metrics/vbench/rv_B_k2_eval_results.json
+[vbench] rv_C_k1
+Evaluation meta data saved to runs/step2/metrics/vbench/rv_C_k1_full_info.json
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.14it/s] 67%|██████▋   | 2/3 [00:01<00:00,  1.10it/s]100%|██████████| 3/3 [00:02<00:00,  1.03it/s]100%|██████████| 3/3 [00:02<00:00,  1.05it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  3.65it/s] 67%|██████▋   | 2/3 [00:00<00:00,  3.19it/s]100%|██████████| 3/3 [00:01<00:00,  2.57it/s]100%|██████████| 3/3 [00:01<00:00,  2.74it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k1_full_info.json
+Loading [networks.AMT-S.Model] from [/home/xxiong17/.cache/vbench/amt_model/amt-s.pth]...
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.12s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.12s/it]100%|██████████| 3/3 [00:03<00:00,  1.13s/it]100%|██████████| 3/3 [00:03<00:00,  1.13s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  2.30it/s] 67%|██████▋   | 2/3 [00:00<00:00,  2.03it/s]100%|██████████| 3/3 [00:01<00:00,  1.74it/s]100%|██████████| 3/3 [00:01<00:00,  1.83it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k1_full_info.json
+Loading pretrained model MUSIQ from /home/xxiong17/.cache/vbench/pyiqa_model/musiq_spaq_ckpt-358bb6af.pth
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.15s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.23s/it]100%|██████████| 3/3 [00:03<00:00,  1.31s/it]100%|██████████| 3/3 [00:03<00:00,  1.28s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k1_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:03<00:07,  3.58s/it] 67%|██████▋   | 2/3 [00:07<00:03,  3.54s/it]100%|██████████| 3/3 [00:10<00:00,  3.55s/it]100%|██████████| 3/3 [00:10<00:00,  3.55s/it]
+Using cache found in /home/xxiong17/.cache/torch/hub/facebookresearch_dino_main
+2026-11-04 03:01:31,740 - vbench.subject_consistency - INFO - Initialize DINO success
+Evaluation results saved to runs/step2/metrics/vbench/rv_C_k1_eval_results.json
+[vbench] rv_C_k2
+Evaluation meta data saved to runs/step2/metrics/vbench/rv_C_k2_full_info.json
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.16it/s] 67%|██████▋   | 2/3 [00:01<00:00,  1.11it/s]100%|██████████| 3/3 [00:02<00:00,  1.04it/s]100%|██████████| 3/3 [00:02<00:00,  1.06it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  3.82it/s] 67%|██████▋   | 2/3 [00:00<00:00,  3.10it/s]100%|██████████| 3/3 [00:01<00:00,  2.65it/s]100%|██████████| 3/3 [00:01<00:00,  2.81it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k2_full_info.json
+Loading [networks.AMT-S.Model] from [/home/xxiong17/.cache/vbench/amt_model/amt-s.pth]...
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.12s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.12s/it]100%|██████████| 3/3 [00:03<00:00,  1.13s/it]100%|██████████| 3/3 [00:03<00:00,  1.13s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  2.29it/s] 67%|██████▋   | 2/3 [00:00<00:00,  1.98it/s]100%|██████████| 3/3 [00:01<00:00,  1.75it/s]100%|██████████| 3/3 [00:01<00:00,  1.83it/s]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k2_full_info.json
+Loading pretrained model MUSIQ from /home/xxiong17/.cache/vbench/pyiqa_model/musiq_spaq_ckpt-358bb6af.pth
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:01<00:02,  1.17s/it] 67%|██████▋   | 2/3 [00:02<00:01,  1.24s/it]100%|██████████| 3/3 [00:03<00:00,  1.30s/it]100%|██████████| 3/3 [00:03<00:00,  1.28s/it]
+cur_full_info_path: runs/step2/metrics/vbench/rv_C_k2_full_info.json
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:03<00:07,  3.57s/it] 67%|██████▋   | 2/3 [00:07<00:03,  3.54s/it]100%|██████████| 3/3 [00:10<00:00,  3.55s/it]100%|██████████| 3/3 [00:10<00:00,  3.55s/it]
+Evaluation results saved to runs/step2/metrics/vbench/rv_C_k2_eval_results.json
+wrote runs/step2/metrics/vbench.jsonl (324 rows)

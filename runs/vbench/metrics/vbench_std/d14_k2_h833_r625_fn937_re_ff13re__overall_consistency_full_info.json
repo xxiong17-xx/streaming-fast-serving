@@ -1,0 +1,90 @@
+[
+    {
+        "prompt_en": "A storm trooper vacuuming the beach.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A storm trooper vacuuming the beach.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A fat rabbit wearing a purple robe walking through a fantasy landscape.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A fat rabbit wearing a purple robe walking through a fantasy landscape.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A koala bear playing piano in the forest.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A koala bear playing piano in the forest.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "An animated painting of fluffy white clouds moving in sky.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/An animated painting of fluffy white clouds moving in sky.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a drone flying over a snowy forest.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a drone flying over a snowy forest.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Pacific coast, carmel by the sea ocean and waves.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/Pacific coast, carmel by the sea ocean and waves.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A raccoon is playing the electronic guitar.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A raccoon is playing the electronic guitar.-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A raccoon dressed in suit playing the trumpet, stage background",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A raccoon dressed in suit playing the trumpet, stage background-0.mp4"
+        ]
+    }
+]

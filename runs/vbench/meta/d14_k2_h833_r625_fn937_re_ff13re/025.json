@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 25,
+  "src_line": 274,
+  "prompt_en": "a motorcycle slowing down to stop",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A motorcycle gradually slows down as it approaches a stop. The rider, wearing a black helmet and leather jacket, leans slightly forward with one hand on the brake lever and the other on the handlebar. The bike's engine revs decrease steadily, and the rear wheel begins to gently skid on the asphalt. In the background, there are blurred images of urban street signs and parked cars. The scene is captured in a slow-motion shot from a low-angle perspective, focusing on the motorcycle's front wheel and the rider's determined face."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3300338685512543,
+   "mean_abs": 0.18159781396389008,
+   "cos": 0.9467639923095703
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3082897365093231,
+   "mean_abs": 0.22584885358810425,
+   "cos": 0.9527205228805542
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.30701908469200134,
+   "mean_abs": 0.23160217702388763,
+   "cos": 0.9533363580703735
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.3173743486404419,
+   "mean_abs": 0.23228172957897186,
+   "cos": 0.9503759145736694
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.31829461455345154,
+   "mean_abs": 0.22459383308887482,
+   "cos": 0.9501248598098755
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.31409335136413574,
+   "mean_abs": 0.22725673019886017,
+   "cos": 0.9515067338943481
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.315378338098526,
+   "mean_abs": 0.2221945971250534,
+   "cos": 0.9508340954780579
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

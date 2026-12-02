@@ -1,0 +1,80 @@
+{
+ "prompt": {
+  "id": 2,
+  "src_line": 89,
+  "cat": "camera",
+  "keywords": "camera moves,drone",
+  "text": "An FPV drone shot capturing a majestic castle perched on a rocky cliff. The camera moves swiftly, revealing intricate stone walls, towering towers, and detailed gargoyles. The castle is partially shrouded in mist, adding a sense of mystery and grandeur. The cliff backdrop features jagged rocks and lush greenery, with patches of sunlight breaking through the clouds. The overall scene has a vivid and dynamic feel, with the camera angle emphasizing the height and imposing presence of the castle."
+ },
+ "variant": {
+  "name": "rv_C_k1",
+  "kind": "rv",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 1,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.65971839427948,
+   "mean_abs": 0.3603435158729553,
+   "cos": 0.780632495880127
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.620592474937439,
+   "mean_abs": 0.4556078314781189,
+   "cos": 0.8002796769142151
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.7123144268989563,
+   "mean_abs": 0.42239686846733093,
+   "cos": 0.7458314895629883
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6411504149436951,
+   "mean_abs": 0.4518221914768219,
+   "cos": 0.7950274348258972
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.7034376263618469,
+   "mean_abs": 0.4165536165237427,
+   "cos": 0.7603403329849243
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.5987952351570129,
+   "mean_abs": 0.4164908528327942,
+   "cos": 0.8320085406303406
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6171716451644897,
+   "mean_abs": 0.480627179145813,
+   "cos": 0.7873830199241638
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 0,
+ "sec": 35.0,
+ "n_slices": 7,
+ "seed": 0
+}

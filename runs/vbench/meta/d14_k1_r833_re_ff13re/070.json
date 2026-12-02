@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 70,
+  "src_line": 731,
+  "prompt_en": "A raccoon is playing the electronic guitar.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5311300158500671,
+   "mean_abs": 0.2861482799053192,
+   "cos": 0.8538387417793274
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.5063385367393494,
+   "mean_abs": 0.34591877460479736,
+   "cos": 0.8672280311584473
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.49277058243751526,
+   "mean_abs": 0.339809775352478,
+   "cos": 0.8765566945075989
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.48590677976608276,
+   "mean_abs": 0.3412202000617981,
+   "cos": 0.8794821500778198
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.48860496282577515,
+   "mean_abs": 0.3433510661125183,
+   "cos": 0.8794782161712646
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.5044182538986206,
+   "mean_abs": 0.3513006865978241,
+   "cos": 0.8733431696891785
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.4974479377269745,
+   "mean_abs": 0.35076746344566345,
+   "cos": 0.8758481740951538
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.2,
+ "n_slices": 7,
+ "seed": 0
+}

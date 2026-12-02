@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 59,
+  "src_line": 613,
+  "prompt_en": "A panda drinking coffee in a cafe in Paris, in super slow motion",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "In super slow motion, a friendly panda bear sits at a cozy café table in Paris. The panda is wearing a small, stylish beret and is seated comfortably in a chair. It holds a steaming cup of coffee delicately with both paws, sipping from a straw inserted into the cup. The panda's black eyes are focused on the cup with a curious yet relaxed expression. The café background showcases elegant Parisian decor, including vintage posters and soft lighting, with other patrons subtly visible in the periphery. The scene captures the panda’s gentle movements and the delicate steam rising from the coffee in a close-up shot."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5315033197402954,
+   "mean_abs": 0.2851962745189667,
+   "cos": 0.8573698401451111
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.5094320774078369,
+   "mean_abs": 0.35408034920692444,
+   "cos": 0.8673855066299438
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.4989486336708069,
+   "mean_abs": 0.34768402576446533,
+   "cos": 0.875868022441864
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.49933475255966187,
+   "mean_abs": 0.342968612909317,
+   "cos": 0.8785756230354309
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.5024957656860352,
+   "mean_abs": 0.34113746881484985,
+   "cos": 0.8765413761138916
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.4970340430736542,
+   "mean_abs": 0.33712291717529297,
+   "cos": 0.8778705596923828
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.5011593103408813,
+   "mean_abs": 0.33970168232917786,
+   "cos": 0.8748205900192261
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.1,
+ "n_slices": 7,
+ "seed": 0
+}

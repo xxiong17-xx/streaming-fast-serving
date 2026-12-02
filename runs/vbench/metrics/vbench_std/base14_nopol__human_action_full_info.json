@@ -1,0 +1,74 @@
+[
+    {
+        "prompt_en": "A person is eating watermelon",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is eating watermelon-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is laughing",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is laughing-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is digging",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is digging-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is bandaging",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is bandaging-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is push up",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is push up-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is making bed",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is making bed-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is crawling baby",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is crawling baby-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is counting money",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/base14_nopol/A person is counting money-0.mp4"
+        ]
+    }
+]

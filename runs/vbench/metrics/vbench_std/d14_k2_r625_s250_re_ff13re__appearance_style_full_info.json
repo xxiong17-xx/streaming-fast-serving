@@ -1,0 +1,114 @@
+[
+    {
+        "prompt_en": "a shark is swimming in the ocean, Van Gogh style",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "Van Gogh style"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/a shark is swimming in the ocean, Van Gogh style-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a shark is swimming in the ocean by Hokusai, in the style of Ukiyo",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "by Hokusai, in the style of Ukiyo"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/a shark is swimming in the ocean by Hokusai, in the style of Ukiyo-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A panda drinking coffee in a cafe in Paris, in cyberpunk style",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "in cyberpunk style"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/A panda drinking coffee in a cafe in Paris, in cyberpunk style-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Gwen Stacy reading a book by Hokusai, in the style of Ukiyo",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "by Hokusai, in the style of Ukiyo"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/Gwen Stacy reading a book by Hokusai, in the style of Ukiyo-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Gwen Stacy reading a book, pixel art",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "pixel art"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/Gwen Stacy reading a book, pixel art-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A couple in formal evening wear going home get caught in a heavy downpour with umbrellas by Hokusai, in the style of Ukiyo",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "by Hokusai, in the style of Ukiyo"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/A couple in formal evening wear going home get caught in a heavy downpour with umbrellas by Hokusai, in the style of Ukiyo-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, pixel art",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "pixel art"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, pixel art-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, animated style",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "animated style"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, animated style-0.mp4"
+        ]
+    }
+]

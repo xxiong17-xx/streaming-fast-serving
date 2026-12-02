@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 71,
+  "src_line": 764,
+  "prompt_en": "A raccoon dressed in suit playing the trumpet, stage background",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A raccoon dressed in a formal suit, complete with a bow tie and polished shoes, is playing a shiny brass trumpet. The raccoon stands confidently on a stage, illuminated by spotlights, with a backdrop of a vibrant stage curtain. The raccoon's expressive face shows concentration as it blows into the trumpet, creating lively musical notes. The scene is set against a colorful stage backdrop with twinkling lights and a grand curtain. Medium close-up shot focusing on the raccoon's performance."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.6773361563682556,
+   "mean_abs": 0.46127408742904663,
+   "cos": 0.758858323097229
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6453073620796204,
+   "mean_abs": 0.5387624502182007,
+   "cos": 0.7842328548431396
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6172600984573364,
+   "mean_abs": 0.5202921628952026,
+   "cos": 0.8054016828536987
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6144490242004395,
+   "mean_abs": 0.521859884262085,
+   "cos": 0.8063727021217346
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.62959885597229,
+   "mean_abs": 0.5362738966941833,
+   "cos": 0.8009200096130371
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6301632523536682,
+   "mean_abs": 0.5386040210723877,
+   "cos": 0.8030397295951843
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6165801286697388,
+   "mean_abs": 0.531566321849823,
+   "cos": 0.8129881024360657
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.1,
+ "n_slices": 7,
+ "seed": 0
+}

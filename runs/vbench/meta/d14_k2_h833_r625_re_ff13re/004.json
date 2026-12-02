@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 4,
+  "src_line": 32,
+  "prompt_en": "A tranquil tableau of an exquisite mahogany dining table",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene and elegant scene of an exquisite mahogany dining table set for a formal dinner. The table is polished to a high shine, showcasing its rich brown hues and intricate wood grain. Delicate silverware, fine china, and crystal glasses are meticulously arranged. Soft ambient lighting from a nearby chandelier casts gentle shadows across the tabletop. The background features an ornate wallpaper with gold accents and tall windows letting in natural light. The camera focuses on a close-up of the table, capturing the subtle reflections and textures. Static shot, medium close-up."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3161509037017822,
+   "mean_abs": 0.1564435362815857,
+   "cos": 0.9503288269042969
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2807810306549072,
+   "mean_abs": 0.17750488221645355,
+   "cos": 0.959974467754364
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2612881064414978,
+   "mean_abs": 0.17163793742656708,
+   "cos": 0.9655073285102844
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2539966106414795,
+   "mean_abs": 0.17009855806827545,
+   "cos": 0.9674431681632996
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2531193196773529,
+   "mean_abs": 0.17063254117965698,
+   "cos": 0.9677484035491943
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2518192529678345,
+   "mean_abs": 0.1698937565088272,
+   "cos": 0.9681156873703003
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.25618481636047363,
+   "mean_abs": 0.17009249329566956,
+   "cos": 0.9670156836509705
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

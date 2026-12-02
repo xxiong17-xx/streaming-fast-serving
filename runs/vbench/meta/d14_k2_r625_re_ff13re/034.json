@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 34,
+  "src_line": 339,
+  "prompt_en": "a fire hydrant",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A detailed, realistic depiction of a classic red fire hydrant set against a quiet suburban street background. The fire hydrant stands tall with visible nuts and bolts, indicating its functional purpose. A small patch of grass and a few scattered pebbles surround the base. The hydrant is in good condition with no signs of rust or damage. The scene is early morning, with soft sunlight casting gentle shadows. Wide shot, static camera, capturing the hydrant as the focal point."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.32644209265708923,
+   "mean_abs": 0.1667192578315735,
+   "cos": 0.9472808241844177
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.28450971841812134,
+   "mean_abs": 0.186148539185524,
+   "cos": 0.9591628313064575
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2678532600402832,
+   "mean_abs": 0.17673954367637634,
+   "cos": 0.9639931917190552
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.26109805703163147,
+   "mean_abs": 0.17182031273841858,
+   "cos": 0.9659771919250488
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2602236270904541,
+   "mean_abs": 0.16993993520736694,
+   "cos": 0.966209888458252
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2631363570690155,
+   "mean_abs": 0.16733664274215698,
+   "cos": 0.9652997255325317
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2664753794670105,
+   "mean_abs": 0.1663658618927002,
+   "cos": 0.9644870758056641
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

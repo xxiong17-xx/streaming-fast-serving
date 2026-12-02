@@ -1,0 +1,21 @@
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[grid] 2 variants x 3 prompts, shard 0/1: 6 pairs, 6 to run: ['d14_k2_re', 'd14_k2_r625_re']
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (3s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (5s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+[grid] memory after load: {'alloc_gib': 6.11, 'peak_gib': 6.38, 'reserved_gib': 6.99, 'total_gib': 47.4}
+[grid] 1/6 d14_k2_re                p000   45.5s  fwd={'e13': {}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 4 min
+[grid] 2/6 d14_k2_r625_re           p000   49.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 3 min
+[grid] 3/6 d14_k2_re                p001   46.1s  fwd={'e13': {}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 2 min
+[grid] 4/6 d14_k2_r625_re           p001   49.8s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 2 min
+[grid] 5/6 d14_k2_re                p002   46.2s  fwd={'e13': {}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 1 min
+[grid] 6/6 d14_k2_r625_re           p002   49.8s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 0 min
+[grid] done; peak memory: {'alloc_gib': 6.23, 'peak_gib': 13.69, 'reserved_gib': 16.41, 'total_gib': 47.4}

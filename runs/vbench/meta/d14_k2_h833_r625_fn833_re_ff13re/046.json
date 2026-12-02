@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 46,
+  "src_line": 474,
+  "prompt_en": "a white chair",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up view of a sleek, modern white chair in a minimalist room. The chair has clean lines and a simple design, with smooth, glossy surfaces reflecting ambient light. The chair is positioned in the center of the frame, with a neutral backdrop that emphasizes its simplicity and elegance. The camera remains static, focusing solely on the chair, highlighting its form and texture."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.1605384647846222,
+   "mean_abs": 0.0965564027428627,
+   "cos": 0.9870501160621643
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.14537450671195984,
+   "mean_abs": 0.11596185714006424,
+   "cos": 0.9893653988838196
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.14298370480537415,
+   "mean_abs": 0.11369968205690384,
+   "cos": 0.9898868799209595
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.13900133967399597,
+   "mean_abs": 0.10728917270898819,
+   "cos": 0.9903507232666016
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.13848619163036346,
+   "mean_abs": 0.10545849055051804,
+   "cos": 0.9904598593711853
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.13578608632087708,
+   "mean_abs": 0.102653369307518,
+   "cos": 0.9908280372619629
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.14014576375484467,
+   "mean_abs": 0.10583184659481049,
+   "cos": 0.9903305768966675
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

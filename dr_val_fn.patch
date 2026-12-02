@@ -1,0 +1,141 @@
+diff -ruN -x __pycache__ v14/dr/engine.py v15/dr/engine.py
+--- a/dr/engine.py	2026-11-21 19:38:57.102669438 -0600
++++ b/dr/engine.py	2026-11-22 18:58:22.343678170 -0600
+@@ -114,8 +114,13 @@
+         self.forward(frames, 0.0, start, kind="prefill")
+ 
+     def add_noise(self, x0, noise, t):
++        """t: scalar, or a per-frame list of timesteps (len F)"""
+         F = x0.shape[1]
+-        tt = torch.full((F,), float(t), device=self.device)
++        if isinstance(t, (list, tuple)):
++            assert len(t) == F, (len(t), F)
++            tt = torch.tensor([float(u) for u in t], device=self.device)
++        else:
++            tt = torch.full((F,), float(t), device=self.device)
+         return self.sched.add_noise(x0.flatten(0, 1), noise.flatten(0, 1).to(x0.dtype), tt).unflatten(0, x0.shape[:2])
+ 
+     @torch.no_grad()
+diff -ruN -x __pycache__ v14/dr/sim.py v15/dr/sim.py
+--- a/dr/sim.py	2026-11-21 19:38:57.419008130 -0600
++++ b/dr/sim.py	2026-11-22 18:58:22.696623842 -0600
+@@ -57,6 +57,8 @@
+     dec_draft: bool = False   # d14: also VAE-decode the draft stream so the 14B's own context gets Krea's
+                               #      first-frame re-encode (otherwise that context frame is used raw)
+     share_noise: bool = False # d14: every slice's 1.3B refine re-noises with the same noise tensor
++    fn13: int = 0             # d14 (_fn<t>): in the 1.3B's first refine step the slice's first latent is noised
++                              #      to t (> t*), the other two stay at t* -- one forward, per-frame timesteps
+     h14: int = 0              # d14 (_h<t>): timestep of the 14B's 2nd step (default 625), e.g. _h833 = 1000, 833
+     t13_extra: tuple = ()     # d14 (_s<t>): extra 1.3B refine steps appended after the t* schedule,
+                               #      e.g. _r625_s300 = 1.3B steps at 625 then 300
+@@ -335,8 +337,13 @@
+                     streams["D"].push(S)
+                 if sch13:
+                     eps = self._noise(d13, "renoise", P, 0 if v.share_noise else i)
+-                    x = e13.add_noise(S.to(d13), eps, sch13[0])
+-                    R = step13(i, x, sch13, [("R", i - 1)] if i >= 1 else [], step_key=("step13r", P, i))
++                    sch = list(sch13)
++                    if v.fn13 and i >= 1:
++                        # first latent of the slice (next to the boundary) gets more noise, same single forward
++                        t_hi = self.full[T_STAR_INDEX[v.fn13]] if v.fn13 in T_STAR_INDEX else float(v.fn13)
++                        sch[0] = [t_hi] + [sch13[0]] * (S.shape[1] - 1)
++                    x = e13.add_noise(S.to(d13), eps, sch[0])
++                    R = step13(i, x, sch, [("R", i - 1)] if i >= 1 else [], step_key=("step13r", P, i))
+                 else:
+                     R = S
+                 store["R"][i] = R
+diff -ruN -x __pycache__ v14/dr/variants.py v15/dr/variants.py
+--- a/dr/variants.py	2026-11-21 19:38:57.420410336 -0600
++++ b/dr/variants.py	2026-11-22 18:58:22.697929813 -0600
+@@ -19,6 +19,7 @@
+                         share one noise tensor; _r<t> off the 4-step grid (e.g. 400, 250) = 1 step from t;
+                         _kvr = 14B context frames 1-2 reuse last-step K/V, only frame 0 recomputed (time opt. B);
+                         _tae = draft stream decoded with TAEW2.1 for the re-encode (time opt. C);
++                        _fn<t> = 1.3B's first refine step noises the slice's first latent to t (others t*);
+                         _h<t> = 14B's 2nd step at t instead of 625 (e.g. _h833: 14B 1000, 833; 1.3B from t*);
+                         _s<t> (repeatable) = extra 1.3B step(s) after t*, e.g. _r625_s300 = 625 then 300
+ """
+@@ -63,10 +64,12 @@
+     if parts[0] == "d14":
+         k = parts[1]
+         assert k in ("k1", "k2"), name
+-        ts, cn, ctx, re, ff13, sn, kvr, tae, ext, h = 0, 0, "C", False, "raw", False, False, False, [], 0
++        ts, cn, ctx, re, ff13, sn, kvr, tae, ext, h, fn = 0, 0, "C", False, "raw", False, False, False, [], 0, 0
+         for f in parts[2:]:
+             if f.startswith("r") and f[1:].isdigit():
+                 ts = int(f[1:])
++            elif f.startswith("fn") and f[2:].isdigit():
++                fn = int(f[2:])
+             elif f.startswith("h") and f[1:].isdigit():
+                 h = int(f[1:])
+             elif f.startswith("s") and f[1:].isdigit():
+@@ -91,12 +94,13 @@
+         last = {1000: 625, 937: 625, 833: 625}.get(ts, ts)  # lowest t of the 1.3B schedule before the extras
+         assert h in (0, 937, 833, 625) and not (h and k == "k1"), f"{name}: _h<937|833|625> needs k2"
+         assert not (h and ts and ts not in (1000,) and ts >= h), f"{name}: refine t* must be below the 14B's last step"
++        assert not fn or (ts and ts < fn <= 1000), f"{name}: _fn<t> needs a refine with t* < t <= 1000"
+         assert not ext or ts, f"{name}: _s<t> extra steps need a refine (_r<t>)"
+         assert all(0 < b < a for a, b in zip([last] + ext, ext)), f"{name}: _s timesteps must decrease below {last}"
+         assert not tae or re, f"{name}: _tae changes how the draft is decoded for the re-encode, needs _re"
+         assert not (kvr and (cn or ctx == "A")), f"{name}: _kvr reuses the 14B's own draft K/V (ctx C, clean cache)"
+         return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False, dec_draft=re,
+-                       ff13=ff13, share_noise=sn, kv_reuse=kvr, tae=tae, t13_extra=tuple(ext), h14=h)
++                       ff13=ff13, share_noise=sn, kv_reuse=kvr, tae=tae, t13_extra=tuple(ext), h14=h, fn13=fn)
+     raise ValueError(f"cannot parse variant name {name!r}")
+ 
+ 
+@@ -146,6 +150,11 @@
+     return ["d14_k2_re", "d14_k2_h833_r625_re_ff13re", "d14_k2_r250_re_ff13re"]
+ 
+ 
++def fn_set():
++    """boundary: first latent of each refined slice gets more noise (h833 base config)"""
++    return [f"d14_k2_h833_r625_fn{t}_re_ff13re" for t in (833, 937)]
++
++
+ def d14_set():
+     return ["base13", "base14",
+             "d14_k1", "d14_k1_cn625", "d14_k1_cn833",
+diff -ruN -x __pycache__ v14/scripts/s2_grid.py v15/scripts/s2_grid.py
+--- a/scripts/s2_grid.py	2026-11-21 19:38:57.420751543 -0600
++++ b/scripts/s2_grid.py	2026-11-22 18:58:22.698321738 -0600
+@@ -25,13 +25,13 @@
+ from dr import env  # noqa: E402
+ from dr.sim import Runner  # noqa: E402
+ from dr.stack import build, load_embeds, load_prompts, mem_report  # noqa: E402
+-from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set, opt_set, s13_set, bench_set, split_set  # noqa: E402
++from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set, opt_set, s13_set, bench_set, split_set, fn_set  # noqa: E402
+ from dr.videoio import save_mp4, save_json  # noqa: E402
+ 
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "opt", "s13", "bench", "split", "none"], default="main")
++    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "opt", "s13", "bench", "split", "fn", "none"], default="main")
+     ap.add_argument("--best", nargs="*", default=[])
+     ap.add_argument("--variants", nargs="*", default=[])
+     ap.add_argument("--prompts", default="runs/prompts.json")
+@@ -65,6 +65,8 @@
+         names = bench_set() + names
+     elif a.set == "split":
+         names = split_set() + names
++    elif a.set == "fn":
++        names = fn_set() + names
+     elif a.set == "long":
+         assert a.best, "--set long needs --best"
+         names = long_set(a.best) + names
+diff -ruN -x __pycache__ v14/tests/test_cpu_tiny.py v15/tests/test_cpu_tiny.py
+--- a/tests/test_cpu_tiny.py	2026-11-21 19:38:57.425532487 -0600
++++ b/tests/test_cpu_tiny.py	2026-11-22 18:58:22.763866760 -0600
+@@ -200,6 +200,11 @@
+         check(False, "refine at/above the 14B's last step should be rejected")
+     except AssertionError:
+         check(True, "_h: refine must start below the 14B's last step")
++    a = r.run(parse("d14_k2_h833_r625_fn833_re_ff13re"), cond, n, 0, decode=False)
++    b = r.run(parse("d14_k2_h833_r625_re_ff13re"), cond, n, 0, decode=False)
++    check(a["forwards"] == b["forwards"] and torch.equal(a["R"][:, :3], b["R"][:, :3])
++          and not torch.equal(a["R"][:, 3:], b["R"][:, 3:]),
++          "_fn833: same forward counts, slice 0 unchanged, later slices differ")
+     from dr import env as _env
+     if _env.TAE_CKPT.exists():
+         from dr.loaders import TAEDecoder

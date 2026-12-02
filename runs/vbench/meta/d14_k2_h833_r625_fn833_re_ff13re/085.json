@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 85,
+  "src_line": 907,
+  "prompt_en": "a tv on the right of a dining table, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front view of a dining table with a television placed on the right side. The dining table is set with a few place settings and a vase of flowers in the center. The television is turned off, displaying a clear screen with a subtle manufacturer logo in the corner. The table and television are arranged in a modern living room with soft ambient lighting. The camera focuses solely on the table and television, capturing their details in a static medium shot."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.25910356640815735,
+   "mean_abs": 0.13763269782066345,
+   "cos": 0.9662204384803772
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.23723888397216797,
+   "mean_abs": 0.16249337792396545,
+   "cos": 0.9716173410415649
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.22518381476402283,
+   "mean_abs": 0.15746839344501495,
+   "cos": 0.9747087359428406
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.21822774410247803,
+   "mean_abs": 0.15468564629554749,
+   "cos": 0.9762042760848999
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21733438968658447,
+   "mean_abs": 0.15606380999088287,
+   "cos": 0.9765548706054688
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21466395258903503,
+   "mean_abs": 0.15327157080173492,
+   "cos": 0.9771137833595276
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2162109613418579,
+   "mean_abs": 0.15627506375312805,
+   "cos": 0.976777970790863
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

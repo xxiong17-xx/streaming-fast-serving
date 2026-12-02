@@ -1,0 +1,110 @@
+{
+    "subject_consistency": [
+        0.9216319122041265,
+        [
+            {
+                "video_path": "runs/step2/videos/base13/000.mp4",
+                "video_results": 0.9410288855433464
+            },
+            {
+                "video_path": "runs/step2/videos/base13/001.mp4",
+                "video_results": 0.9691426604986191
+            },
+            {
+                "video_path": "runs/step2/videos/base13/002.mp4",
+                "video_results": 0.854724190570414
+            }
+        ]
+    ],
+    "background_consistency": [
+        0.934490966796875,
+        [
+            {
+                "video_path": "runs/step2/videos/base13/000.mp4",
+                "video_results": 0.960491943359375,
+                "video_sim": 76.83935546875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/step2/videos/base13/001.mp4",
+                "video_results": 0.95098876953125,
+                "video_sim": 76.0791015625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/step2/videos/base13/002.mp4",
+                "video_results": 0.8919921875,
+                "video_sim": 71.359375,
+                "cnt_per_video": 80
+            }
+        ]
+    ],
+    "motion_smoothness": [
+        0.9810909856096551,
+        [
+            {
+                "video_path": "runs/step2/videos/base13/000.mp4",
+                "video_results": 0.9852799038101485
+            },
+            {
+                "video_path": "runs/step2/videos/base13/001.mp4",
+                "video_results": 0.9876086266621366
+            },
+            {
+                "video_path": "runs/step2/videos/base13/002.mp4",
+                "video_results": 0.9703844263566804
+            }
+        ]
+    ],
+    "aesthetic_quality": [
+        0.6296615997950236,
+        [
+            {
+                "video_path": "runs/step2/videos/base13/000.mp4",
+                "video_results": 0.578360378742218
+            },
+            {
+                "video_path": "runs/step2/videos/base13/001.mp4",
+                "video_results": 0.6895972490310669
+            },
+            {
+                "video_path": "runs/step2/videos/base13/002.mp4",
+                "video_results": 0.6210271716117859
+            }
+        ]
+    ],
+    "imaging_quality": [
+        0.6878883434028781,
+        [
+            {
+                "video_path": "runs/step2/videos/base13/000.mp4",
+                "video_results": 71.46934716495467
+            },
+            {
+                "video_path": "runs/step2/videos/base13/001.mp4",
+                "video_results": 64.81143098996009
+            },
+            {
+                "video_path": "runs/step2/videos/base13/002.mp4",
+                "video_results": 70.0857248659487
+            }
+        ]
+    ],
+    "dynamic_degree": [
+        1.0,
+        [
+            {
+                "video_path": "runs/step2/videos/base13/000.mp4",
+                "video_results": true
+            },
+            {
+                "video_path": "runs/step2/videos/base13/001.mp4",
+                "video_results": true
+            },
+            {
+                "video_path": "runs/step2/videos/base13/002.mp4",
+                "video_results": true
+            }
+        ]
+    ]
+}

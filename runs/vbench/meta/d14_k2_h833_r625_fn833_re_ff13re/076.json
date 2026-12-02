@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 76,
+  "src_line": 822,
+  "prompt_en": "junkyard",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A wide-shot view of a bustling junkyard under a bright, sunny day. The scene is filled with various discarded items such as old cars, rusted machinery, and scattered tools. In the foreground, a worker in a blue overalls and a safety helmet is sorting through scrap metal with a large magnet attached to a crane. The background shows a towering pile of junked vehicles and industrial waste, with a dilapidated fence running along the perimeter. The atmosphere is gritty and industrious, capturing the essence of a chaotic yet organized junkyard environment."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3640688955783844,
+   "mean_abs": 0.20214152336120605,
+   "cos": 0.933333694934845
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3351311683654785,
+   "mean_abs": 0.22536011040210724,
+   "cos": 0.9435189962387085
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.30784401297569275,
+   "mean_abs": 0.20891383290290833,
+   "cos": 0.9523459076881409
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2954126298427582,
+   "mean_abs": 0.20205798745155334,
+   "cos": 0.9560331106185913
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.28155431151390076,
+   "mean_abs": 0.19611723721027374,
+   "cos": 0.9599323272705078
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.27725040912628174,
+   "mean_abs": 0.19366571307182312,
+   "cos": 0.9611544609069824
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2735233008861542,
+   "mean_abs": 0.1916431337594986,
+   "cos": 0.9622775316238403
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

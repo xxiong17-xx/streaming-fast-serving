@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 65,
+  "src_line": 690,
+  "prompt_en": "A fat rabbit wearing a purple robe walking through a fantasy landscape.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A plump, fluffy rabbit donning a voluminous purple robe walks gracefully through a vibrant fantasy landscape. The rabbit has large, expressive eyes and a gentle, curious expression. Its fur is soft and thick, and the robe drapes elegantly over its body. The landscape features rolling hills covered in lush green grass, colorful wildflowers, and towering magical trees with shimmering leaves. In the distance, there are sparkling waterfalls and mystical castles. The scene is bathed in warm, golden sunlight. Medium shot, focusing on the rabbit's walk through the picturesque environment."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.32364314794540405,
+   "mean_abs": 0.2016867846250534,
+   "cos": 0.9476998448371887
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.30679234862327576,
+   "mean_abs": 0.24093745648860931,
+   "cos": 0.9524556994438171
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.29228344559669495,
+   "mean_abs": 0.23472341895103455,
+   "cos": 0.957050085067749
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2874291241168976,
+   "mean_abs": 0.23630383610725403,
+   "cos": 0.9585179090499878
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.28405651450157166,
+   "mean_abs": 0.23212343454360962,
+   "cos": 0.9596220254898071
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2884712517261505,
+   "mean_abs": 0.23832431435585022,
+   "cos": 0.958287239074707
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.284902423620224,
+   "mean_abs": 0.2396969497203827,
+   "cos": 0.9591801762580872
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,183 @@
+{
+    "spatial_relationship": [
+        0.9248356518398055,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a bench on the left of a truck, front view-0.mp4",
+                "video_results": 0.8602704903208338,
+                "frame_results": [
+                    1,
+                    1,
+                    0.435759353180956,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0.42754848924660244,
+                    1,
+                    0.43028264511154246,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0.4707373575942408,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a truck on the right of a bicycle, front view-0.mp4",
+                "video_results": 0.9375,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a cat on the right of a dog, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a hair drier on the right of a toothbrush, front view-0.mp4",
+                "video_results": 0.9375,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a bed on the left of a tv, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a tv on the right of a dining table, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/a toaster on the top of a microwave, front view-0.mp4",
+                "video_results": 0.6634147243976101,
+                "frame_results": [
+                    0.23410286597255436,
+                    0.23324381001434827,
+                    0.22846458506032974,
+                    0.2254144218184032,
+                    0.23092753623188408,
+                    0.22988975141949647,
+                    0.2325926198447445,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_re_ff13re/an orange on the bottom of a carrot, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            }
+        ]
+    ]
+}

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 56,
+  "src_line": 586,
+  "prompt_en": "A beautiful coastal beach in spring, waves lapping on sand, pan left",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "A beautiful coastal beach during springtime, featuring soft golden sand and clear turquoise waters. The sun is shining brightly, casting a warm glow over the landscape. Waves gently lap at the shore, creating a soothing sound as they roll onto the sandy beach. In the background, lush green palm trees sway gently in the breeze. The scene starts with a wide shot focusing on the serene beach, then gradually pans left to reveal more of the coastline and the vast, clear blue ocean stretching out beyond. Medium to wide shot."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.45219019055366516,
+   "mean_abs": 0.28782328963279724,
+   "cos": 0.8937190771102905
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.45321235060691833,
+   "mean_abs": 0.36198681592941284,
+   "cos": 0.8920708298683167
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.4661564230918884,
+   "mean_abs": 0.3813537657260895,
+   "cos": 0.8859927654266357
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.5006389021873474,
+   "mean_abs": 0.41680845618247986,
+   "cos": 0.8675978183746338
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.5180692076683044,
+   "mean_abs": 0.4423028528690338,
+   "cos": 0.8555967807769775
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.5051928758621216,
+   "mean_abs": 0.4404114782810211,
+   "cos": 0.8630618453025818
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.4901374876499176,
+   "mean_abs": 0.441654771566391,
+   "cos": 0.8716385364532471
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.3,
+ "n_slices": 7,
+ "seed": 0
+}

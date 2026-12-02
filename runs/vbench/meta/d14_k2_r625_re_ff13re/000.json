@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 0,
+  "src_line": 3,
+  "prompt_en": "A tranquil tableau of alley",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene and tranquil tableau of an alley during early morning, with soft golden sunlight filtering through narrow gaps between tall buildings. The alley is clean and quiet, with cobblestone paving stones and small patches of green moss growing sporadically along the walls. A single old tree stands at one end, casting long shadows across the ground. The background showcases a mix of residential and commercial buildings, their facades weathered and painted in various pastel shades. The atmosphere is calm and peaceful, with a sense of quietude that invites contemplation. Wide shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.34197908639907837,
+   "mean_abs": 0.16465575993061066,
+   "cos": 0.9416667222976685
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.30489107966423035,
+   "mean_abs": 0.18087400496006012,
+   "cos": 0.9527584314346313
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2914268374443054,
+   "mean_abs": 0.17438888549804688,
+   "cos": 0.957148551940918
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.28456568717956543,
+   "mean_abs": 0.17103949189186096,
+   "cos": 0.9593680500984192
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.28231146931648254,
+   "mean_abs": 0.17083702981472015,
+   "cos": 0.9600064158439636
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2797870934009552,
+   "mean_abs": 0.17110420763492584,
+   "cos": 0.9606255292892456
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2792472243309021,
+   "mean_abs": 0.16917800903320312,
+   "cos": 0.9608972668647766
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,85 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re_tae",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "tae": true,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27900460362434387,
+   "mean_abs": 0.15187270939350128,
+   "cos": 0.9611600637435913
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22778382897377014,
+   "mean_abs": 0.16415682435035706,
+   "cos": 0.9739857912063599
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.21386630833148956,
+   "mean_abs": 0.157074436545372,
+   "cos": 0.9772133231163025
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.20649874210357666,
+   "mean_abs": 0.15224160254001617,
+   "cos": 0.9787992238998413
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.20765331387519836,
+   "mean_abs": 0.15010516345500946,
+   "cos": 0.9785322546958923
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2060079574584961,
+   "mean_abs": 0.14689600467681885,
+   "cos": 0.9788175821304321
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21497337520122528,
+   "mean_abs": 0.14902088046073914,
+   "cos": 0.9770554900169373
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 43.8,
+ "n_slices": 7,
+ "seed": 0
+}

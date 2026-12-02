@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 15,
+  "src_line": 143,
+  "prompt_en": "a pizza and a tie",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A close-up, detailed shot of a delicious, freshly baked pizza with melted cheese and toppings, lying next to a neatly knotted necktie. The pizza has a golden crust with a bubbly surface and various colorful toppings such as pepperoni, mushrooms, and bell peppers. The tie is a classic striped pattern in shades of blue and red, hanging gracefully beside the pizza. Both items are set against a clean, white background, highlighting their textures and colors. The pizza appears inviting and ready to be enjoyed, while the tie adds a touch of sophistication. Static scene, no camera movement."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.21584582328796387,
+   "mean_abs": 0.15091615915298462,
+   "cos": 0.9766254425048828
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2033422738313675,
+   "mean_abs": 0.18617330491542816,
+   "cos": 0.9791513681411743
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1912306398153305,
+   "mean_abs": 0.1747835874557495,
+   "cos": 0.9818824529647827
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.19125840067863464,
+   "mean_abs": 0.17293284833431244,
+   "cos": 0.9819270372390747
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.19049793481826782,
+   "mean_abs": 0.1700192093849182,
+   "cos": 0.9821667671203613
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.18297447264194489,
+   "mean_abs": 0.16360490024089813,
+   "cos": 0.9833647608757019
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.18294835090637207,
+   "mean_abs": 0.16262967884540558,
+   "cos": 0.983431875705719
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

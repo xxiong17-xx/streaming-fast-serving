@@ -1,0 +1,81 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "d14_k1_r625_cn625",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 625,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2835933268070221,
+   "mean_abs": 0.16218745708465576,
+   "cos": 0.9596046209335327
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.24360907077789307,
+   "mean_abs": 0.17875543236732483,
+   "cos": 0.970433235168457
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2297498732805252,
+   "mean_abs": 0.17528079450130463,
+   "cos": 0.9735884666442871
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.21876734495162964,
+   "mean_abs": 0.17255452275276184,
+   "cos": 0.9759107828140259
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.22387441992759705,
+   "mean_abs": 0.18149487674236298,
+   "cos": 0.9747394323348999
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.22293373942375183,
+   "mean_abs": 0.18326005339622498,
+   "cos": 0.9749417901039124
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.22463242709636688,
+   "mean_abs": 0.18428948521614075,
+   "cos": 0.9746084213256836
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 0,
+ "sec": 31.4,
+ "n_slices": 7,
+ "seed": 0
+}

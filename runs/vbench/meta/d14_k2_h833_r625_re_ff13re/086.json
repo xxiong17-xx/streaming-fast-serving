@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 86,
+  "src_line": 914,
+  "prompt_en": "a toaster on the top of a microwave, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front view of a toaster placed on top of a microwave. The toaster has a sleek, modern design with a metallic finish and clean lines. It features a control panel with clearly marked buttons and a retractable handle for easy bread insertion and removal. Below it, the microwave has a similarly contemporary appearance, with a flat door and touch controls. Both appliances are positioned neatly side by side, showcasing their functional yet stylish appearance. The scene is a close-up, static shot focusing on the interaction between the two kitchen appliances."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.1931409388780594,
+   "mean_abs": 0.11214864253997803,
+   "cos": 0.9814894795417786
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.16189543902873993,
+   "mean_abs": 0.12552832067012787,
+   "cos": 0.9867863655090332
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.14942359924316406,
+   "mean_abs": 0.11743389815092087,
+   "cos": 0.9888124465942383
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.14892646670341492,
+   "mean_abs": 0.1168317124247551,
+   "cos": 0.9889397025108337
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.14880922436714172,
+   "mean_abs": 0.11716334521770477,
+   "cos": 0.9889900088310242
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.15119946002960205,
+   "mean_abs": 0.11896371096372604,
+   "cos": 0.9885793328285217
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.15056529641151428,
+   "mean_abs": 0.11967986077070236,
+   "cos": 0.9887157678604126
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

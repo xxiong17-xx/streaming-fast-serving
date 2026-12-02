@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 21,
+  "src_line": 218,
+  "prompt_en": "A person is making bed",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A cozy bedroom with soft lighting and warm colors. A middle-aged woman with curly brown hair is making the bed. She is neatly arranging the sheets, tucking them tightly under the mattress, smoothing out wrinkles, and fluffing the pillows. She has a gentle smile and a content expression as she works. The bed is centered in the frame, with a patterned comforter and decorative throw pillows. The room has a dresser and a window with sheer curtains in the background. Medium shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3119406998157501,
+   "mean_abs": 0.15355540812015533,
+   "cos": 0.9513091444969177
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.29140007495880127,
+   "mean_abs": 0.18362650275230408,
+   "cos": 0.9570169448852539
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2663893401622772,
+   "mean_abs": 0.17548175156116486,
+   "cos": 0.9643579125404358
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.26767396926879883,
+   "mean_abs": 0.17482078075408936,
+   "cos": 0.9643545150756836
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.27553173899650574,
+   "mean_abs": 0.17940784990787506,
+   "cos": 0.9620488286018372
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.25546038150787354,
+   "mean_abs": 0.16806137561798096,
+   "cos": 0.9674603343009949
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24886976182460785,
+   "mean_abs": 0.16708043217658997,
+   "cos": 0.9691005349159241
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

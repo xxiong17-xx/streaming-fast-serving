@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 12,
+  "src_line": 135,
+  "prompt_en": "a bowl and a remote",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A still scene featuring a wooden bowl and a black remote control on a wooden table. The bowl is filled with a few fruits, adding a touch of color and life to the setup. The remote is placed beside the bowl, as if casually left there after use. The background is a cozy living room with soft lighting, creating a warm and inviting atmosphere. The camera focuses on the objects, capturing their textures and details in a close-up shot."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3550563156604767,
+   "mean_abs": 0.19589559733867645,
+   "cos": 0.9361739754676819
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.34560540318489075,
+   "mean_abs": 0.2521688938140869,
+   "cos": 0.938759982585907
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.3426288664340973,
+   "mean_abs": 0.2562018632888794,
+   "cos": 0.9401432275772095
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.3422882854938507,
+   "mean_abs": 0.2587326169013977,
+   "cos": 0.9405706524848938
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.3435361087322235,
+   "mean_abs": 0.2607918679714203,
+   "cos": 0.9406577348709106
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.34968042373657227,
+   "mean_abs": 0.26591169834136963,
+   "cos": 0.938769519329071
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.36097127199172974,
+   "mean_abs": 0.2728350758552551,
+   "cos": 0.9349159002304077
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

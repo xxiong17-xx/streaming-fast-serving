@@ -1,0 +1,74 @@
+[
+    {
+        "prompt_en": "A beautiful coastal beach in spring, waves lapping on sand, pan left",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/A beautiful coastal beach in spring, waves lapping on sand, pan left-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "The bund Shanghai, racking focus",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/The bund Shanghai, racking focus-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a shark is swimming in the ocean, pan left",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a shark is swimming in the ocean, pan left-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A panda drinking coffee in a cafe in Paris, in super slow motion",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/A panda drinking coffee in a cafe in Paris, in super slow motion-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Gwen Stacy reading a book, featuring a steady and smooth perspective",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/Gwen Stacy reading a book, featuring a steady and smooth perspective-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A couple in formal evening wear going home get caught in a heavy downpour with umbrellas, with an intense shaking effect",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/A couple in formal evening wear going home get caught in a heavy downpour with umbrellas, with an intense shaking effect-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, zoom in",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, zoom in-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, featuring a steady and smooth perspective",
+        "dimension": [
+            "temporal_style"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, featuring a steady and smooth perspective-0.mp4"
+        ]
+    }
+]

@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 68,
+  "src_line": 702,
+  "prompt_en": "a drone flying over a snowy forest.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A drone flying smoothly over a snowy forest, capturing aerial footage from a high vantage point. The forest is covered in a thick blanket of snow, with tall pine trees reaching towards the bright winter sky. The branches are laden with snow, and the ground is pristine and untouched. The camera slowly pans across the landscape, revealing the serene beauty of the snowy expanse. The scene is bathed in soft, diffused light, creating a tranquil and peaceful atmosphere. Wide shot, aerial view."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.24799905717372894,
+   "mean_abs": 0.16283631324768066,
+   "cos": 0.9690224528312683
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22934912145137787,
+   "mean_abs": 0.19082260131835938,
+   "cos": 0.9734221696853638
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23041796684265137,
+   "mean_abs": 0.186744824051857,
+   "cos": 0.9733265042304993
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.24549329280853271,
+   "mean_abs": 0.19102707505226135,
+   "cos": 0.969702422618866
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2548772096633911,
+   "mean_abs": 0.19088321924209595,
+   "cos": 0.9673568606376648
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.26534318923950195,
+   "mean_abs": 0.19350722432136536,
+   "cos": 0.9647676944732666
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2791266441345215,
+   "mean_abs": 0.19475674629211426,
+   "cos": 0.9611330628395081
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.0,
+ "n_slices": 7,
+ "seed": 0
+}

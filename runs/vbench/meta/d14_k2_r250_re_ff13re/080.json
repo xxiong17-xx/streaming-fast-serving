@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 80,
+  "src_line": 870,
+  "prompt_en": "a bench on the left of a truck, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front view of a truck parked on a street, with a wooden bench positioned to the left side of the truck. The bench is weathered and has a rustic look, with visible wood grains and slight discoloration from exposure to the elements. The truck is a standard commercial model, with a clean exterior and a few decals on the sides. The background shows a typical urban street scene with other vehicles and buildings in the distance. The camera is at a medium close-up scale, focusing primarily on the interaction between the truck and the bench. Static shot."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.16671165823936462,
+   "mean_abs": 0.09180464595556259,
+   "cos": 0.9862616658210754
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.13269130885601044,
+   "mean_abs": 0.09207571297883987,
+   "cos": 0.9911763072013855
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.12347205728292465,
+   "mean_abs": 0.08635058254003525,
+   "cos": 0.9923973083496094
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.12342191487550735,
+   "mean_abs": 0.08422576636075974,
+   "cos": 0.9924302697181702
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.1214093416929245,
+   "mean_abs": 0.08119495958089828,
+   "cos": 0.99265056848526
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.11952488124370575,
+   "mean_abs": 0.07910352945327759,
+   "cos": 0.9928759932518005
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.11974163353443146,
+   "mean_abs": 0.07927969843149185,
+   "cos": 0.992828905582428
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

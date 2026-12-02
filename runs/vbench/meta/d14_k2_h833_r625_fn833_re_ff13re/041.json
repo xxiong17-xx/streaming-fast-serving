@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 41,
+  "src_line": 442,
+  "prompt_en": "a yellow umbrella",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up of a bright yellow, compact foldable umbrella standing upright on a rainy day sidewalk. The umbrella is fully opened, revealing its vibrant color and intricate patterns on the canopy. Raindrops fall gently, highlighting the water-resistant fabric. The background shows blurred figures of pedestrians walking past in the rain, adding to the lively urban atmosphere. The camera remains static, focusing solely on the detailed textures and vibrant hues of the yellow umbrella."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2956482768058777,
+   "mean_abs": 0.17338243126869202,
+   "cos": 0.9564898014068604
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2800094783306122,
+   "mean_abs": 0.2068193107843399,
+   "cos": 0.9607292413711548
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.26827284693717957,
+   "mean_abs": 0.19857753813266754,
+   "cos": 0.9642244577407837
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2638605237007141,
+   "mean_abs": 0.19505326449871063,
+   "cos": 0.9654598832130432
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.26735609769821167,
+   "mean_abs": 0.19437189400196075,
+   "cos": 0.9645261168479919
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.27971351146698,
+   "mean_abs": 0.2002563327550888,
+   "cos": 0.9608908891677856
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2830614149570465,
+   "mean_abs": 0.20341308414936066,
+   "cos": 0.9597766995429993
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

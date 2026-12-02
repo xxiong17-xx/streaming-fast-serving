@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 6,
+  "src_line": 59,
+  "prompt_en": "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene scene featuring several Art Deco lampposts lined up along a quiet street at dusk. Each lamppost is adorned with intricate geometric patterns and features frosted glass shades, casting a soft, warm glow. The lampposts create a sense of vintage glamour and elegance against a backdrop of blurred, early evening cityscape with muted tones of blue and orange. The camera remains static, capturing the timeless beauty of the lampposts in medium shot."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.6211868524551392,
+   "mean_abs": 0.38889625668525696,
+   "cos": 0.7935822010040283
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6269536018371582,
+   "mean_abs": 0.5062518119812012,
+   "cos": 0.7887705564498901
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6345193386077881,
+   "mean_abs": 0.5103722810745239,
+   "cos": 0.7873589992523193
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6540833115577698,
+   "mean_abs": 0.5068626999855042,
+   "cos": 0.7854524850845337
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.646094560623169,
+   "mean_abs": 0.5080060362815857,
+   "cos": 0.7935866117477417
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6748846173286438,
+   "mean_abs": 0.521946370601654,
+   "cos": 0.782276451587677
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.7141317129135132,
+   "mean_abs": 0.5386633276939392,
+   "cos": 0.7594215869903564
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.2,
+ "n_slices": 7,
+ "seed": 0
+}

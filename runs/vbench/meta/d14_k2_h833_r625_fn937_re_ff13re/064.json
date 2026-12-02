@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 64,
+  "src_line": 685,
+  "prompt_en": "A storm trooper vacuuming the beach.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A stormtrooper from the Star Wars universe, clad in pristine white armor with a black helmet, is meticulously vacuuming a sandy beach. He bends down slightly, moving the vacuum cleaner back and forth across the sand with purposeful motions. His gloved hand firmly grips the handle of the vacuum as he navigates around rocks and debris. The sun sets behind him, casting long shadows and giving the scene a dramatic, golden glow. The background shows crashing waves and seagulls flying overhead. Medium close-up shot, focusing on the stormtrooper's actions and the sweeping motion of the vacuum."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3043213188648224,
+   "mean_abs": 0.17631582915782928,
+   "cos": 0.953469455242157
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2744884788990021,
+   "mean_abs": 0.2118217945098877,
+   "cos": 0.9621585607528687
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.25815969705581665,
+   "mean_abs": 0.2018890380859375,
+   "cos": 0.9668926000595093
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.25353410840034485,
+   "mean_abs": 0.19513289630413055,
+   "cos": 0.9681746363639832
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.24423430860042572,
+   "mean_abs": 0.18650509417057037,
+   "cos": 0.970538854598999
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.24170799553394318,
+   "mean_abs": 0.18145763874053955,
+   "cos": 0.9711706042289734
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24172769486904144,
+   "mean_abs": 0.17864900827407837,
+   "cos": 0.9709699749946594
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

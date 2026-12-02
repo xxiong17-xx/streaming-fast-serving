@@ -1,0 +1,183 @@
+{
+    "spatial_relationship": [
+        0.9573536980252095,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a bench on the left of a truck, front view-0.mp4",
+                "video_results": 0.6588295842016767,
+                "frame_results": [
+                    0.419665096807954,
+                    0.6650065608970537,
+                    0.3913654108802591,
+                    0.6084389602395143,
+                    0.39398967280914277,
+                    0.602998613037448,
+                    0.6074046310178245,
+                    0.5930879097712659,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0.3565678015270719,
+                    0.5651368239603534,
+                    0.3376118662789387
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a truck on the right of a bicycle, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a cat on the right of a dog, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a hair drier on the right of a toothbrush, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a bed on the left of a tv, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a tv on the right of a dining table, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a toaster on the top of a microwave, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/an orange on the bottom of a carrot, front view-0.mp4",
+                "video_results": 1.0,
+                "frame_results": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            }
+        ]
+    ]
+}

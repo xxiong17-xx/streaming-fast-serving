@@ -1,0 +1,44 @@
+[
+    {
+        "prompt_en": "000",
+        "dimension": [
+            "subject_consistency",
+            "background_consistency",
+            "motion_smoothness",
+            "aesthetic_quality",
+            "imaging_quality",
+            "dynamic_degree"
+        ],
+        "video_list": [
+            "runs/step2/videos/d14_k1_r625_s400_re_ff13re/000.mp4"
+        ]
+    },
+    {
+        "prompt_en": "001",
+        "dimension": [
+            "subject_consistency",
+            "background_consistency",
+            "motion_smoothness",
+            "aesthetic_quality",
+            "imaging_quality",
+            "dynamic_degree"
+        ],
+        "video_list": [
+            "runs/step2/videos/d14_k1_r625_s400_re_ff13re/001.mp4"
+        ]
+    },
+    {
+        "prompt_en": "002",
+        "dimension": [
+            "subject_consistency",
+            "background_consistency",
+            "motion_smoothness",
+            "aesthetic_quality",
+            "imaging_quality",
+            "dynamic_degree"
+        ],
+        "video_list": [
+            "runs/step2/videos/d14_k1_r625_s400_re_ff13re/002.mp4"
+        ]
+    }
+]

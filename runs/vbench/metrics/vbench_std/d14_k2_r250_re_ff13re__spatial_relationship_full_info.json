@@ -1,0 +1,146 @@
+[
+    {
+        "prompt_en": "a bench on the left of a truck, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "bench",
+                    "object_b": "truck",
+                    "relationship": "on the left of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a bench on the left of a truck, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a truck on the right of a bicycle, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "truck",
+                    "object_b": "bicycle",
+                    "relationship": "on the right of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a truck on the right of a bicycle, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a cat on the right of a dog, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "cat",
+                    "object_b": "dog",
+                    "relationship": "on the right of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a cat on the right of a dog, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a hair drier on the right of a toothbrush, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "hair drier",
+                    "object_b": "toothbrush",
+                    "relationship": "on the right of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a hair drier on the right of a toothbrush, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a bed on the left of a tv, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "bed",
+                    "object_b": "tv",
+                    "relationship": "on the left of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a bed on the left of a tv, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a tv on the right of a dining table, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "tv",
+                    "object_b": "dining table",
+                    "relationship": "on the right of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a tv on the right of a dining table, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a toaster on the top of a microwave, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "toaster",
+                    "object_b": "microwave",
+                    "relationship": "on the top of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/a toaster on the top of a microwave, front view-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an orange on the bottom of a carrot, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "orange",
+                    "object_b": "carrot",
+                    "relationship": "on the bottom of"
+                }
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r250_re_ff13re/an orange on the bottom of a carrot, front view-0.mp4"
+        ]
+    }
+]

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 58,
+  "src_line": 606,
+  "prompt_en": "a shark is swimming in the ocean, pan left",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "A realistic, high-definition underwater scene featuring a sleek great white shark swimming gracefully through crystal-clear ocean waters. The shark has a powerful streamlined body with distinctive white patches under its tail and near its mouth. Its eyes are intensely focused as it navigates through the water, showcasing natural swimming motions. The background includes vibrant coral reefs, schools of colorful fish, and rays of sunlight filtering through the water surface. The camera begins with a wide shot and then pans left to follow the shark's movement."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.1619493067264557,
+   "mean_abs": 0.09865684062242508,
+   "cos": 0.9868423342704773
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.14554889500141144,
+   "mean_abs": 0.10252705961465836,
+   "cos": 0.9893654584884644
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1460765153169632,
+   "mean_abs": 0.10065776109695435,
+   "cos": 0.9892839789390564
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.14622606337070465,
+   "mean_abs": 0.09870371967554092,
+   "cos": 0.9892656207084656
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.1427682787179947,
+   "mean_abs": 0.09661600738763809,
+   "cos": 0.9897681474685669
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.13530269265174866,
+   "mean_abs": 0.09388580173254013,
+   "cos": 0.9908234477043152
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.13317523896694183,
+   "mean_abs": 0.09321299195289612,
+   "cos": 0.9911105632781982
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

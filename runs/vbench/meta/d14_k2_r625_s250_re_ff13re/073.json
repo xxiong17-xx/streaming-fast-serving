@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 73,
+  "src_line": 782,
+  "prompt_en": "bakery shop",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A cozy bakery shop interior with warm, inviting lighting. The space is filled with shelves displaying an array of freshly baked goods such as bread, pastries, and cakes. The counter is lined with cupcakes and cookies, while a glass case showcases artisanal bread loaves. A friendly baker in an apron is seen kneading dough at a large wooden table. Customers mill about, browsing and purchasing items. The walls are adorned with vintage posters and the scent of baking fills the air. Soft, ambient music plays in the background. Medium shot capturing the bustling atmosphere of the bakery."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.4500182271003723,
+   "mean_abs": 0.2089044749736786,
+   "cos": 0.9003385305404663
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.4130485951900482,
+   "mean_abs": 0.23187273740768433,
+   "cos": 0.9147282242774963
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.38495826721191406,
+   "mean_abs": 0.21910689771175385,
+   "cos": 0.9255906343460083
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.3680296540260315,
+   "mean_abs": 0.21340739727020264,
+   "cos": 0.9320018887519836
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.36351481080055237,
+   "mean_abs": 0.2136540412902832,
+   "cos": 0.9335346817970276
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.352400004863739,
+   "mean_abs": 0.20962363481521606,
+   "cos": 0.9373318552970886
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3538282513618469,
+   "mean_abs": 0.21192048490047455,
+   "cos": 0.9371469616889954
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 51.8,
+ "n_slices": 7,
+ "seed": 0
+}

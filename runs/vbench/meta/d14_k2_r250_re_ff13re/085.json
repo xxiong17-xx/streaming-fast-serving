@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 85,
+  "src_line": 907,
+  "prompt_en": "a tv on the right of a dining table, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front view of a dining table with a television placed on the right side. The dining table is set with a few place settings and a vase of flowers in the center. The television is turned off, displaying a clear screen with a subtle manufacturer logo in the corner. The table and television are arranged in a modern living room with soft ambient lighting. The camera focuses solely on the table and television, capturing their details in a static medium shot."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.15367159247398376,
+   "mean_abs": 0.08546865731477737,
+   "cos": 0.9882206916809082
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.12820063531398773,
+   "mean_abs": 0.09157750755548477,
+   "cos": 0.9917814135551453
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.12631691992282867,
+   "mean_abs": 0.08987929672002792,
+   "cos": 0.9920731782913208
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.12270224839448929,
+   "mean_abs": 0.08829914778470993,
+   "cos": 0.9924920201301575
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.11956936120986938,
+   "mean_abs": 0.08571527898311615,
+   "cos": 0.9928871989250183
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.11675489693880081,
+   "mean_abs": 0.08373426645994186,
+   "cos": 0.9932176470756531
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.11323060840368271,
+   "mean_abs": 0.08099648356437683,
+   "cos": 0.9936206936836243
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

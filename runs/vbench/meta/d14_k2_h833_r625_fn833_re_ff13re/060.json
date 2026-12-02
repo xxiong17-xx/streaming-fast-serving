@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 60,
+  "src_line": 641,
+  "prompt_en": "Gwen Stacy reading a book, featuring a steady and smooth perspective",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "A steady and smooth perspective of Gwen Stacy reading a book. Gwen is portrayed as a young woman with long red hair tied back in a ponytail, wearing a casual outfit consisting of a white blouse and blue jeans. She sits comfortably in a cozy armchair, holding an open book close to her face. Her expression is focused and serene as she engrosses herself in the story. The background includes soft lighting and a few bookshelves filled with books, creating a tranquil and inviting atmosphere. The scene is captured in a medium close-up shot, emphasizing Gwen's interaction with the book and her surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2813945710659027,
+   "mean_abs": 0.14116613566875458,
+   "cos": 0.9606339335441589
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.25845348834991455,
+   "mean_abs": 0.17002490162849426,
+   "cos": 0.9662309885025024
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23871056735515594,
+   "mean_abs": 0.16272738575935364,
+   "cos": 0.9714242219924927
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.22894081473350525,
+   "mean_abs": 0.1608639806509018,
+   "cos": 0.9738913178443909
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.22566461563110352,
+   "mean_abs": 0.15964314341545105,
+   "cos": 0.9746317863464355
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2229863703250885,
+   "mean_abs": 0.15857021510601044,
+   "cos": 0.9751395583152771
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.22410906851291656,
+   "mean_abs": 0.16055899858474731,
+   "cos": 0.9750733375549316
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 8,
+  "src_line": 106,
+  "prompt_en": "a sports ball and a kite",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A vibrant, dynamic scene featuring a soccer ball and a kite flying in a sunny park. The soccer ball is perfectly round, with black and white pentagon patterns, lying gently on the grass. A kite, brightly colored with intricate designs, soars through the sky, pulled by a thin string held by a child off-screen. The park is lush with greenery, and there are other children playing in the background, adding liveliness to the scene. The camera captures this moment in a medium-wide shot, focusing on the interaction between the ball and the kite, emphasizing the joyful atmosphere of the park."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.6157025098800659,
+   "mean_abs": 0.4024542570114136,
+   "cos": 0.8010565638542175
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6246262788772583,
+   "mean_abs": 0.5182476043701172,
+   "cos": 0.7950041890144348
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6297553181648254,
+   "mean_abs": 0.5232924818992615,
+   "cos": 0.7984641790390015
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6052614450454712,
+   "mean_abs": 0.5048841238021851,
+   "cos": 0.8166379332542419
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.6109969615936279,
+   "mean_abs": 0.5105558633804321,
+   "cos": 0.8158577680587769
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6125596165657043,
+   "mean_abs": 0.5256431102752686,
+   "cos": 0.8100675940513611
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.5988473296165466,
+   "mean_abs": 0.5267441868782043,
+   "cos": 0.813804566860199
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.3,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 42,
+  "src_line": 451,
+  "prompt_en": "a yellow suitcase",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up shot of a well-used, vintage yellow suitcase with intricate patterns embossed on its surface. The suitcase has a sturdy handle and a small lock at the front. It appears to be made from durable leather with slight scratches and wear marks indicating it has traveled extensively. The background is a blurred image of an airport terminal, with reflections of travelers and luggage conveyor belts visible. The suitcase sits prominently in the center of the frame, capturing the viewer's attention. Medium shot."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.7210045456886292,
+   "mean_abs": 0.4068157970905304,
+   "cos": 0.751580536365509
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.725842297077179,
+   "mean_abs": 0.5054419040679932,
+   "cos": 0.7457255125045776
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.7370284795761108,
+   "mean_abs": 0.5074422955513,
+   "cos": 0.7461000680923462
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.7300662398338318,
+   "mean_abs": 0.5124295353889465,
+   "cos": 0.7453269958496094
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.7410792112350464,
+   "mean_abs": 0.527068555355072,
+   "cos": 0.7331592440605164
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.7553609609603882,
+   "mean_abs": 0.5327967405319214,
+   "cos": 0.7193963527679443
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.7698580622673035,
+   "mean_abs": 0.5394931435585022,
+   "cos": 0.7127289175987244
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.3,
+ "n_slices": 7,
+ "seed": 0
+}

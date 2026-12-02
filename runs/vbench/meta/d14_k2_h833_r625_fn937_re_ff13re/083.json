@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 83,
+  "src_line": 901,
+  "prompt_en": "a hair drier on the right of a toothbrush, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front view of a toothbrush on the left and a hair dryer on the right. Both items are placed on a clean, white countertop, creating a neat and organized arrangement. The toothbrush has a sleek, modern design with soft bristles, while the hair dryer is a compact, contemporary model with a metallic finish. The background is a simple, neutral wall with minimal clutter. The scene is captured in a static shot, emphasizing the symmetry and proximity of the two household items. Front view, close-up."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.17586453258991241,
+   "mean_abs": 0.10100414603948593,
+   "cos": 0.9844653010368347
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.15996135771274567,
+   "mean_abs": 0.12285542488098145,
+   "cos": 0.9871132373809814
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1568780243396759,
+   "mean_abs": 0.12053265422582626,
+   "cos": 0.9877073764801025
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.15495799481868744,
+   "mean_abs": 0.11693423986434937,
+   "cos": 0.9880644083023071
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.15388478338718414,
+   "mean_abs": 0.11532039940357208,
+   "cos": 0.9882013201713562
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.15510688722133636,
+   "mean_abs": 0.11692991107702255,
+   "cos": 0.9879931211471558
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.15895065665245056,
+   "mean_abs": 0.11960561573505402,
+   "cos": 0.987433671951294
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

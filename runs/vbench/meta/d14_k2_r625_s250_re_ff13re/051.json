@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 51,
+  "src_line": 540,
+  "prompt_en": "Gwen Stacy reading a book by Hokusai, in the style of Ukiyo",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "In the style of traditional Japanese Ukiyo-e art, Gwen Stacy, a young woman with flowing auburn hair tied in a loose ponytail, is depicted reading a book by Katsushika Hokusai. She sits elegantly indoors, surrounded by soft lighting and traditional Japanese furnishings such as a low wooden table and sliding shoji screens. Gwen wears a simple yet elegant kimono, her expression calm and focused as she turns the pages of the book. The background showcases subtle elements of Japanese interior design, including hanging scrolls and a small bonsai tree. Medium shot capturing Gwen in a serene, contemplative pose."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3323918282985687,
+   "mean_abs": 0.1697356104850769,
+   "cos": 0.9458396434783936
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3002301752567291,
+   "mean_abs": 0.19944891333580017,
+   "cos": 0.9549381732940674
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.29317110776901245,
+   "mean_abs": 0.19251234829425812,
+   "cos": 0.9574013948440552
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2936670184135437,
+   "mean_abs": 0.18924906849861145,
+   "cos": 0.957624614238739
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2852614223957062,
+   "mean_abs": 0.18307451903820038,
+   "cos": 0.9597753286361694
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.28687572479248047,
+   "mean_abs": 0.18233230710029602,
+   "cos": 0.959017813205719
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.29274824261665344,
+   "mean_abs": 0.1850239783525467,
+   "cos": 0.9576088786125183
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 51.9,
+ "n_slices": 7,
+ "seed": 0
+}

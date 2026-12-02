@@ -1,0 +1,19 @@
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (11s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (23s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+  base14                       prompt 000:   76.1s  forwards={'e13': {}, 'e14': {'denoise': 35, 'prefill': 6}}
+  base14_raw                   prompt 000:   75.7s  forwards={'e13': {}, 'e14': {'denoise': 35, 'prefill': 6}}
+  base14_nopolish              prompt 000:   64.1s  forwards={'e13': {}, 'e14': {'denoise': 28, 'prefill': 6}}
+  base14_anchor                prompt 000:   80.8s  forwards={'e13': {}, 'e14': {'denoise': 35, 'prefill': 6}}
+  dr_B_t625                    prompt 000:   52.0s  forwards={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 14, 'prefill': 6}}
+
+wrote runs/step1/summary.json; videos under runs/step1/*/<variant>/

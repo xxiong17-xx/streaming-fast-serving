@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 84,
+  "src_line": 906,
+  "prompt_en": "a bed on the left of a tv, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A cozy bedroom featuring a neatly made bed positioned to the left of a television. The bed is covered with a soft quilt and pillows, giving it a welcoming look. The sheets and pillows have a calming pastel color scheme. The television is placed on a stand in the foreground, with the bed in the background, creating a harmonious living space. The room is softly lit, with a warm ambiance. The camera focuses on a front view of the setup, showcasing the arrangement and details of both the bed and the television. Medium shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.24021530151367188,
+   "mean_abs": 0.13328221440315247,
+   "cos": 0.9710680842399597
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22187422215938568,
+   "mean_abs": 0.15939898788928986,
+   "cos": 0.9751119613647461
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2157721221446991,
+   "mean_abs": 0.15693558752536774,
+   "cos": 0.9766931533813477
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2093563973903656,
+   "mean_abs": 0.15461359918117523,
+   "cos": 0.9781399965286255
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.20847435295581818,
+   "mean_abs": 0.15455152094364166,
+   "cos": 0.9783974885940552
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.20835739374160767,
+   "mean_abs": 0.15610259771347046,
+   "cos": 0.9784562587738037
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.20060376822948456,
+   "mean_abs": 0.15389463305473328,
+   "cos": 0.9800459146499634
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

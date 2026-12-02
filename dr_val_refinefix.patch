@@ -1,0 +1,126 @@
+diff -ruN -x '*.patch' v6/dr/sim.py v7/dr/sim.py
+--- v6/dr/sim.py	2026-11-17 19:18:22.439534004 -0600
++++ v7/dr/sim.py	2026-11-17 19:57:06.463672622 -0600
+@@ -56,6 +56,7 @@
+     cache_t: int = 0          # d14: timestep at which the 14B writes its context K/V (0 = clean, as trained)
+     dec_draft: bool = False   # d14: also VAE-decode the draft stream so the 14B's own context gets Krea's
+                               #      first-frame re-encode (otherwise that context frame is used raw)
++    share_noise: bool = False # d14: every slice's 1.3B refine re-noises with the same noise tensor
+     exact_test: bool = False  # refine13 only: reuse init noise/step noise -> must equal base13 at t*=1000
+ 
+     def to_json(self):
+@@ -291,7 +292,9 @@
+         # ------------------------------------- 14B draft, 1.3B refine
+         elif v.kind == "d14":
+             sch14 = [self.full[0]] if v.k14 == 1 else [self.full[0], self.full[3]]
+-            sch13 = self.full[T_STAR_INDEX[v.t_star]:] if v.t_star else None
++            # t* on the trained 4-step grid -> remaining grid steps; any other t* (e.g. 400, 250) -> one step from t*
++            sch13 = (self.full[T_STAR_INDEX[v.t_star]:] if v.t_star in T_STAR_INDEX else [float(v.t_star)]) \
++                if v.t_star else None
+             tc = self.full[T_STAR_INDEX[v.cache_t]] if v.cache_t else 0.0
+             for i in range(n_slices):
+                 refs = [] if i == 0 else ([("R", i - 1)] if v.ctx == "A" else [("D", i - 1)])
+@@ -310,7 +313,8 @@
+                 if v.dec_draft:
+                     streams["D"].push(S)
+                 if sch13:
+-                    x = e13.add_noise(S.to(d13), self._noise(d13, "renoise", P, i), sch13[0])
++                    eps = self._noise(d13, "renoise", P, 0 if v.share_noise else i)
++                    x = e13.add_noise(S.to(d13), eps, sch13[0])
+                     R = step13(i, x, sch13, [("R", i - 1)] if i >= 1 else [], step_key=("step13r", P, i))
+                 else:
+                     R = S
+diff -ruN -x '*.patch' v6/dr/variants.py v7/dr/variants.py
+--- v6/dr/variants.py	2026-11-17 19:18:22.439610280 -0600
++++ v7/dr/variants.py	2026-11-17 19:57:06.463733983 -0600
+@@ -14,7 +14,9 @@
+                         14B drafts a full slice in k steps (own cache), 1.3B refines from t*
+                         (_r, none = no refine); _cn = 14B context written re-noised to that
+                         timestep; _A = 14B context is the refined R_{i-1} (serial reference);
+-                        _re = decode the draft stream so the 14B context first frame is re-encoded
++                        _re = decode the draft stream so the 14B context first frame is re-encoded;
++                        _ff13re = 1.3B context first frame re-encoded too; _sn = all slices' refine
++                        share one noise tensor; _r<t> off the 4-step grid (e.g. 400, 250) = 1 step from t
+ """
+ from .sim import Variant
+ 
+@@ -57,7 +59,7 @@
+     if parts[0] == "d14":
+         k = parts[1]
+         assert k in ("k1", "k2"), name
+-        ts, cn, ctx, re = 0, 0, "C", False
++        ts, cn, ctx, re, ff13, sn = 0, 0, "C", False, "raw", False
+         for f in parts[2:]:
+             if f.startswith("r") and f[1:].isdigit():
+                 ts = int(f[1:])
+@@ -67,10 +69,15 @@
+                 ctx = "A"
+             elif f == "re":
+                 re = True
++            elif f == "ff13re":
++                ff13 = "reencode"
++            elif f == "sn":
++                sn = True
+             else:
+                 raise ValueError(f"unknown flag {f!r} in {name}")
+-        assert ts in (0, 625, 833, 937) and cn in (0, 625, 833, 937), name
+-        return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False, dec_draft=re)
++        assert 0 <= ts < 1000 and cn in (0, 625, 833, 937), name
++        return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False, dec_draft=re,
++                       ff13=ff13, share_noise=sn)
+     raise ValueError(f"cannot parse variant name {name!r}")
+ 
+ 
+diff -ruN -x '*.patch' v6/scripts/s3_timing.py v7/scripts/s3_timing.py
+--- v6/scripts/s3_timing.py	2026-11-17 19:18:22.439767343 -0600
++++ v7/scripts/s3_timing.py	2026-11-17 19:57:06.463895901 -0600
+@@ -62,6 +62,9 @@
+     return torch.randn((1, frames) + LAT, device=dev, dtype=torch.bfloat16)
+ 
+ 
++D14_FIX = ["d14_k2_r625_re_ff13re", "d14_k2_r400_re_ff13re", "d14_k2_r250_re_ff13re",
++           "d14_k2_r400_re_ff13re_sn"]
++
+ CTX_SLICES = {"A": 1, "C": 1, "B": 2, "A2": 2, "C2": 2}
+ 
+ 
+@@ -88,11 +91,12 @@
+ def cost_model_d14(v, med):
+     """14B drafts in k steps with its own 1-slice context; 1.3B refines (1-2 steps) with its own.
+     Writing the context at a non-zero timestep costs the same forward as a clean write."""
+-    m13 = {0: 0, 625: 1, 833: 2, 937: 3}[v.t_star]
++    m13 = {0: 0, 625: 1, 833: 2, 937: 3}.get(v.t_star, 1)
+     # Krea first-frame re-encode: ctx A uses the decoded R stream; ctx C needs the draft decoded (_re)
+     reenc = (med["vae"] + med["enc"]) if (v.ctx == "A" or v.dec_draft) else 0.0
+     gpu1 = v.k14 * med["c_l[3]"] + med["write[anc=0]"] + reenc
+-    gpu0 = (m13 * med["c_s[3]"] + med["sync[1sl,anc=0]"] if m13 else 0.0) + med["vae"]
++    gpu0 = (m13 * med["c_s[3]"] + med["sync[1sl,anc=0]"] if m13 else 0.0) + med["vae"] \
++        + (med["enc"] if v.ff13 == "reencode" else 0.0)
+     serial = v.ctx == "A"
+     ours = (gpu0 + gpu1 + 2 * med["x"]) if serial else max(gpu0, gpu1) + med["x"]
+     base = (med["write[anc=0]"] + 4 * med["c_l[3]"] + med["vae"] + med["enc"]) / 2
+@@ -241,7 +245,7 @@
+             names += [n, n + "_anc", n + "_anc_skip", n + "_raw", n + "_raw_skip", n + "_nopol", n + "_raw_skip_nopol"]
+     names += [f"rv_{c}_k{k}" for c in ("A", "B", "C") for k in (1, 2)]
+     from dr.variants import d14_set
+-    names += [n for n in d14_set() if n.startswith("d14_")] + ["d14_k2_re", "d14_k2_r625_re"]
++    names += [n for n in d14_set() if n.startswith("d14_")] + ["d14_k2_re", "d14_k2_r625_re"] + D14_FIX
+     rows = [model(parse(n)) for n in names]
+     hl = set(a.variants or [])
+     lines = ["# Step 3: measured per-op times (median, s)\n", "| op | median | p90 |", "|---|---|---|"]
+diff -ruN -x '*.patch' v6/tests/test_cpu_tiny.py v7/tests/test_cpu_tiny.py
+--- v6/tests/test_cpu_tiny.py	2026-11-17 19:18:22.439806161 -0600
++++ v7/tests/test_cpu_tiny.py	2026-11-17 19:57:06.463940343 -0600
+@@ -172,6 +172,12 @@
+           f"d14 A: 14B context = refined R, re-encoded from slice 2 ({res['n_reencode']})")
+     res, f = counts("d14_k2_r625_re")
+     check(res["n_reencode"] == n - 2, f"d14 _re: 14B own-draft context re-encoded from slice 2 ({res['n_reencode']})")
++    res, f = counts("d14_k2_r400_re_ff13re_sn")
++    check(f["e13"] == {"denoise": n, "prefill": n - 1} and res["n_reencode"] == 2 * (n - 2),
++          f"d14 r400 (1 step off-grid), both contexts re-encoded: {f} reencode={res['n_reencode']}")
++    a = r.run(parse("d14_k2_r400_re_ff13re"), cond, n, 0, decode=False)["R"]
++    b = r.run(parse("d14_k2_r400_re_ff13re_sn"), cond, n, 0, decode=False)["R"]
++    check(torch.equal(a[:, :3], b[:, :3]) and not torch.equal(a, b), "_sn: same slice 0, different later slices")
+     try:
+         parse("dr_B_t625_skip")
+         check(False, "skip without anchor/raw should be rejected")

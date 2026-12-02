@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 31,
+  "src_line": 321,
+  "prompt_en": "a bear climbing a tree",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5543644428253174,
+   "mean_abs": 0.2768416106700897,
+   "cos": 0.8465607166290283
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.49729791283607483,
+   "mean_abs": 0.317618727684021,
+   "cos": 0.8755047917366028
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.49312058091163635,
+   "mean_abs": 0.31662070751190186,
+   "cos": 0.8774998784065247
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.478135347366333,
+   "mean_abs": 0.3208226263523102,
+   "cos": 0.882895290851593
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.4884897768497467,
+   "mean_abs": 0.3270505368709564,
+   "cos": 0.877211332321167
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.49710813164711,
+   "mean_abs": 0.34298914670944214,
+   "cos": 0.8715195059776306
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.48530206084251404,
+   "mean_abs": 0.3474270701408386,
+   "cos": 0.876265823841095
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.3,
+ "n_slices": 7,
+ "seed": 0
+}

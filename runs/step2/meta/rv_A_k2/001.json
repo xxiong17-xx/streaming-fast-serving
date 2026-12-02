@@ -1,0 +1,80 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "rv_A_k2",
+  "kind": "rv",
+  "ctx": "A",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.37958449125289917,
+   "mean_abs": 0.21175435185432434,
+   "cos": 0.9269287586212158
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.21820807456970215,
+   "mean_abs": 0.14894677698612213,
+   "cos": 0.9759358167648315
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23477374017238617,
+   "mean_abs": 0.17144368588924408,
+   "cos": 0.9720696806907654
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.24868863821029663,
+   "mean_abs": 0.1892840415239334,
+   "cos": 0.968696653842926
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2473592609167099,
+   "mean_abs": 0.18729522824287415,
+   "cos": 0.9688991904258728
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.22929534316062927,
+   "mean_abs": 0.17598813772201538,
+   "cos": 0.9733957648277283
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.23188838362693787,
+   "mean_abs": 0.17680366337299347,
+   "cos": 0.97272127866745
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 45.2,
+ "n_slices": 7,
+ "seed": 0
+}

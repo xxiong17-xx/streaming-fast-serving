@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 10,
+  "src_line": 117,
+  "prompt_en": "a bicycle and a car",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A serene morning scene featuring a bicycle and a car parked side by side on a quiet suburban street. The bicycle is a classic red model with a small basket attached to the front, while the car is a sleek modern sedan in silver. Both are parked under a row of tall trees with lush green leaves casting dappled shadows on the pavement. The background showcases a well-manicured lawn and a quaint house with a white picket fence. The camera captures a medium shot, focusing on the two vehicles in a static frame, emphasizing their contrasting styles and presence."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3273318409919739,
+   "mean_abs": 0.17513631284236908,
+   "cos": 0.9463133811950684
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2811119258403778,
+   "mean_abs": 0.1904599666595459,
+   "cos": 0.9599242806434631
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.263139933347702,
+   "mean_abs": 0.1800222396850586,
+   "cos": 0.9650893807411194
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2538236081600189,
+   "mean_abs": 0.17504721879959106,
+   "cos": 0.9675129652023315
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2426167130470276,
+   "mean_abs": 0.16668663918972015,
+   "cos": 0.9702418446540833
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.23709636926651,
+   "mean_abs": 0.16316071152687073,
+   "cos": 0.9716213941574097
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2349335253238678,
+   "mean_abs": 0.1639070212841034,
+   "cos": 0.9721161127090454
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

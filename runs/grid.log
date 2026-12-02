@@ -1,0 +1,51 @@
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[grid] 12 variants x 3 prompts, shard 0/1: 36 pairs, 36 to run: ['base13', 'base14', 'dr_A_t625', 'dr_A_t833', 'dr_A_t937', 'dr_B_t625', 'dr_B_t833', 'dr_B_t937', 'dr_C_t625', 'dr_C_t833', 'dr_C_t937', 'base14_nopol']
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (3s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (6s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+[grid] memory after load: {'alloc_gib': 6.11, 'peak_gib': 6.38, 'reserved_gib': 6.99, 'total_gib': 47.41}
+[grid] 1/36 base13                   p000   15.9s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {}}  ETA 10 min
+[grid] 2/36 base14                   p000   74.6s  fwd={'e13': {}, 'e14': {'denoise': 35, 'prefill': 6}}  ETA 26 min
+[grid] 3/36 dr_A_t625                p000   49.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 26 min
+[grid] 4/36 dr_A_t833                p000   61.0s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 27 min
+[grid] 5/36 dr_A_t937                p000   73.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 29 min
+[grid] 6/36 dr_B_t625                p000   51.4s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 27 min
+[grid] 7/36 dr_B_t833                p000   63.3s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 27 min
+[grid] 8/36 dr_B_t937                p000   75.4s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 27 min
+[grid] 9/36 dr_C_t625                p000   49.2s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 26 min
+[grid] 10/36 dr_C_t833                p000   61.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 25 min
+[grid] 11/36 dr_C_t937                p000   73.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 25 min
+[grid] 12/36 base14_nopol             p000   63.5s  fwd={'e13': {}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 24 min
+[grid] 13/36 base13                   p001   15.8s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {}}  ETA 22 min
+[grid] 14/36 base14                   p001   75.1s  fwd={'e13': {}, 'e14': {'denoise': 35, 'prefill': 6}}  ETA 21 min
+[grid] 15/36 dr_A_t625                p001   49.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 20 min
+[grid] 16/36 dr_A_t833                p001   60.9s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 19 min
+[grid] 17/36 dr_A_t937                p001   73.0s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 19 min
+[grid] 18/36 dr_B_t625                p001   51.4s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 17 min
+[grid] 19/36 dr_B_t833                p001   63.3s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 17 min
+[grid] 20/36 dr_B_t937                p001   75.3s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 16 min
+[grid] 21/36 dr_C_t625                p001   49.2s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 15 min
+[grid] 22/36 dr_C_t833                p001   61.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 14 min
+[grid] 23/36 dr_C_t937                p001   73.0s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 13 min
+[grid] 24/36 base14_nopol             p001   63.5s  fwd={'e13': {}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 12 min
+[grid] 25/36 base13                   p002   15.7s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {}}  ETA 11 min
+[grid] 26/36 base14                   p002   75.2s  fwd={'e13': {}, 'e14': {'denoise': 35, 'prefill': 6}}  ETA 10 min
+[grid] 27/36 dr_A_t625                p002   49.1s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 9 min
+[grid] 28/36 dr_A_t833                p002   60.9s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 8 min
+[grid] 29/36 dr_A_t937                p002   73.0s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 7 min
+[grid] 30/36 dr_B_t625                p002   51.4s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 6 min
+[grid] 31/36 dr_B_t833                p002   63.4s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 5 min
+[grid] 32/36 dr_B_t937                p002   75.3s  fwd={'e13': {'denoise': 28, 'prefill': 11}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 4 min
+[grid] 33/36 dr_C_t625                p002   49.2s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 3 min
+[grid] 34/36 dr_C_t833                p002   61.0s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 21, 'prefill': 6}}  ETA 2 min
+[grid] 35/36 dr_C_t937                p002   73.0s  fwd={'e13': {'denoise': 28, 'prefill': 6}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 1 min
+[grid] 36/36 base14_nopol             p002   63.4s  fwd={'e13': {}, 'e14': {'denoise': 28, 'prefill': 6}}  ETA 0 min
+[grid] done; peak memory: {'alloc_gib': 6.13, 'peak_gib': 11.93, 'reserved_gib': 14.31, 'total_gib': 47.41}

@@ -1,0 +1,44 @@
+diff -ruN -x '*.patch' v7/scripts/s2_eval_vbench.py v8/scripts/s2_eval_vbench.py
+--- v7/scripts/s2_eval_vbench.py	2026-11-17 19:57:06.463850192 -0600
++++ v8/scripts/s2_eval_vbench.py	2026-11-17 20:44:14.757943042 -0600
+@@ -49,8 +49,7 @@
+     variants = sorted(p.name for p in (root / "videos").iterdir() if p.is_dir())
+     if a.variants:
+         variants = [v for v in variants if v in a.variants]
+-    bench = VBench(torch.device(a.device), find_full_info(), str(vdir))
+-    rows = []
++    bench = None
+     for v in variants:
+         res_file = vdir / f"{v}_eval_results.json"
+         if res_file.exists() and covered(res_file) != {p.stem for p in (root / "videos" / v).glob("*.mp4")}:
+@@ -58,8 +57,15 @@
+             res_file.unlink()
+         if not res_file.exists():
+             print(f"[vbench] {v}")
++            if bench is None:
++                bench = VBench(torch.device(a.device), find_full_info(), str(vdir))
+             bench.evaluate(videos_path=str(root / "videos" / v), name=v, dimension_list=a.dims,
+                            mode="custom_input", local=False, read_frame=False)
++    # rebuild vbench.jsonl from EVERY variant's results file on disk (not just the ones
++    # evaluated in this call), so a --variants run never drops earlier variants
++    rows = []
++    for res_file in sorted(vdir.glob("*_eval_results.json")):
++        v = res_file.name[: -len("_eval_results.json")]
+         res = json.load(open(res_file))
+         for dim, val in res.items():
+             per = val[1] if isinstance(val, list) and len(val) > 1 else []
+diff -ruN -x '*.patch' v7/scripts/s2_summarize.py v8/scripts/s2_summarize.py
+--- v7/scripts/s2_summarize.py	2026-11-17 19:57:06.463881978 -0600
++++ v8/scripts/s2_summarize.py	2026-11-17 20:44:14.758172833 -0600
+@@ -116,8 +116,9 @@
+         is_dr = v.startswith(("dr_", "rv_", "d14_"))
+         parts = v.split("_")
+         serial = (parts[1] in ("A", "A2") or (parts[0] == "d14" and "A" in parts[2:])) if is_dr else False
+-        if is_dr and not serial and None not in (ret, brr):
+-            ok = ret >= a.ret and brr <= a.bnd and (dd is None or dd14 is None or dd >= dd14 - a.dd_tol)
++        # all three rules need their data; a missing metric leaves the verdict blank instead of passing
++        if is_dr and not serial and None not in (ret, brr, dd, dd14):
++            ok = ret >= a.ret and brr <= a.bnd and dd >= dd14 - a.dd_tol
+         results[v] = dict(ret=ret, brr=brr, dd=dd, ok=ok, q=q)
+         lines.append("| " + " | ".join([
+             f"`{v}`", str(len(ps)), fmt(q, 4), fmt(ret, 2), fmt(br), fmt(brr, 2), fmt(dd, 2),

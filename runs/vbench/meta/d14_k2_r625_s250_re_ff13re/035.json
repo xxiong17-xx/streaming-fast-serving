@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 35,
+  "src_line": 355,
+  "prompt_en": "a handbag",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A luxurious designer handbag in a close-up shot, showcasing its intricate details. The handbag is made of high-quality leather, with gold-tone hardware and a distinctive logo embossed on the front. It features a structured shape, multiple compartments, and a sleek handle. The camera focuses closely on the bag, capturing the smooth texture of the leather and the reflective shine of the hardware. The background is blurred, highlighting the focus on the handbag. Static shot."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.33190879225730896,
+   "mean_abs": 0.15279671549797058,
+   "cos": 0.9452589154243469
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3056389391422272,
+   "mean_abs": 0.17628607153892517,
+   "cos": 0.9535791873931885
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.28549715876579285,
+   "mean_abs": 0.16828754544258118,
+   "cos": 0.9595800042152405
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2778269648551941,
+   "mean_abs": 0.1689019650220871,
+   "cos": 0.9616943001747131
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.28227150440216064,
+   "mean_abs": 0.172618106007576,
+   "cos": 0.9606587290763855
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.28566673398017883,
+   "mean_abs": 0.17574994266033173,
+   "cos": 0.9594630002975464
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.29127925634384155,
+   "mean_abs": 0.1788748949766159,
+   "cos": 0.9575798511505127
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 51.9,
+ "n_slices": 7,
+ "seed": 0
+}

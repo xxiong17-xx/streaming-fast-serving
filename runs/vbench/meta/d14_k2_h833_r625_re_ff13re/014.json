@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 14,
+  "src_line": 140,
+  "prompt_en": "broccoli and a backpack",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A close-up view of a single broccoli head placed next to a colorful children's backpack. The broccoli is fresh and vibrant green, with tightly packed florets. The backpack is bright and cheerful, featuring cartoon characters and equipped with adjustable straps and a zipper pocket. The broccoli sits on the ground while the backpack leans against it slightly. The background is a neutral kitchen countertop, adding a domestic and inviting atmosphere. The broccoli gently sways as if moved by a slight breeze, while the backpack remains still. Medium shot."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27680453658103943,
+   "mean_abs": 0.16191227734088898,
+   "cos": 0.9616196751594543
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.24324631690979004,
+   "mean_abs": 0.17862741649150848,
+   "cos": 0.9700867533683777
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.22576604783535004,
+   "mean_abs": 0.1673336774110794,
+   "cos": 0.974247932434082
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.21324419975280762,
+   "mean_abs": 0.15980729460716248,
+   "cos": 0.9770603179931641
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.20489713549613953,
+   "mean_abs": 0.15467311441898346,
+   "cos": 0.9787918329238892
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2014770358800888,
+   "mean_abs": 0.153239443898201,
+   "cos": 0.9795047044754028
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2012653946876526,
+   "mean_abs": 0.15555977821350098,
+   "cos": 0.9795937538146973
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

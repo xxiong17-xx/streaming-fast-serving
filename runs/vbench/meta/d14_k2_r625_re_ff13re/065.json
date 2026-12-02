@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 65,
+  "src_line": 690,
+  "prompt_en": "A fat rabbit wearing a purple robe walking through a fantasy landscape.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A plump, fluffy rabbit donning a voluminous purple robe walks gracefully through a vibrant fantasy landscape. The rabbit has large, expressive eyes and a gentle, curious expression. Its fur is soft and thick, and the robe drapes elegantly over its body. The landscape features rolling hills covered in lush green grass, colorful wildflowers, and towering magical trees with shimmering leaves. In the distance, there are sparkling waterfalls and mystical castles. The scene is bathed in warm, golden sunlight. Medium shot, focusing on the rabbit's walk through the picturesque environment."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.34068238735198975,
+   "mean_abs": 0.20514094829559326,
+   "cos": 0.9423478245735168
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.29920706152915955,
+   "mean_abs": 0.22698244452476501,
+   "cos": 0.9547924399375916
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.29087504744529724,
+   "mean_abs": 0.22274047136306763,
+   "cos": 0.9573138952255249
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.28066539764404297,
+   "mean_abs": 0.22061653435230255,
+   "cos": 0.9602559804916382
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.27661269903182983,
+   "mean_abs": 0.21783727407455444,
+   "cos": 0.961510181427002
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2727375328540802,
+   "mean_abs": 0.21637572348117828,
+   "cos": 0.9625568389892578
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.27189186215400696,
+   "mean_abs": 0.21642735600471497,
+   "cos": 0.9626908302307129
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

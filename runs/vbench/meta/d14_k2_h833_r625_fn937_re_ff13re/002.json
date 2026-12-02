@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 2,
+  "src_line": 13,
+  "prompt_en": "A tranquil tableau of indoor library",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene and tranquil indoor library scene, captured in a soft, warm lighting style. The library features tall wooden bookshelves filled with books, a large reading table with scattered notebooks and pens, and a cozy armchair by the window. The room has large windows allowing natural sunlight to stream in, casting gentle shadows across the floor. The space is quiet, with a few people softly engrossed in their reading. The background includes a fireplace with a bookshelf above it, adding to the homely feel. Static medium shot, capturing the essence of tranquility and warmth."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.31759244203567505,
+   "mean_abs": 0.16000477969646454,
+   "cos": 0.9494087100028992
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3036627471446991,
+   "mean_abs": 0.19151930510997772,
+   "cos": 0.9533066749572754
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2848398983478546,
+   "mean_abs": 0.18418501317501068,
+   "cos": 0.959317684173584
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.28960177302360535,
+   "mean_abs": 0.18715134263038635,
+   "cos": 0.9581875801086426
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.280866801738739,
+   "mean_abs": 0.1811768263578415,
+   "cos": 0.960695207118988
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.27665945887565613,
+   "mean_abs": 0.17955559492111206,
+   "cos": 0.9619165658950806
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.273779034614563,
+   "mean_abs": 0.17806154489517212,
+   "cos": 0.9626433849334717
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

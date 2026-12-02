@@ -1,0 +1,123 @@
+diff -ruN -x __pycache__ v11/dr/sim.py v12/dr/sim.py
+--- a/dr/sim.py	2026-11-20 00:54:07.043489334 -0600
++++ b/dr/sim.py	2026-11-20 15:59:42.795136661 -0600
+@@ -57,6 +57,8 @@
+     dec_draft: bool = False   # d14: also VAE-decode the draft stream so the 14B's own context gets Krea's
+                               #      first-frame re-encode (otherwise that context frame is used raw)
+     share_noise: bool = False # d14: every slice's 1.3B refine re-noises with the same noise tensor
++    t13_extra: tuple = ()     # d14 (_s<t>): extra 1.3B refine steps appended after the t* schedule,
++                              #      e.g. _r625_s300 = 1.3B steps at 625 then 300
+     tae: bool = False         # d14 (_tae, time option C): draft stream decoded with TAEW2.1 (only feeds the
+                               #      14B first-frame re-encode; the output stream R keeps the Wan VAE)
+     kv_reuse: bool = False    # d14 (_kvr, time option B): context frames 1-2 reuse the K/V the 14B left in its
+@@ -302,6 +304,8 @@
+             # t* on the trained 4-step grid -> remaining grid steps; any other t* (e.g. 400, 250) -> one step from t*
+             sch13 = (self.full[T_STAR_INDEX[v.t_star]:] if v.t_star in T_STAR_INDEX else [float(v.t_star)]) \
+                 if v.t_star else None
++            if sch13 and v.t13_extra:
++                sch13 = list(sch13) + [float(t) for t in v.t13_extra]
+             tc = self.full[T_STAR_INDEX[v.cache_t]] if v.cache_t else 0.0
+             for i in range(n_slices):
+                 refs = [] if i == 0 else ([("R", i - 1)] if v.ctx == "A" else [("D", i - 1)])
+diff -ruN -x __pycache__ v11/dr/variants.py v12/dr/variants.py
+--- a/dr/variants.py	2026-11-20 00:54:07.044022292 -0600
++++ b/dr/variants.py	2026-11-20 15:59:42.796252523 -0600
+@@ -18,7 +18,8 @@
+                         _ff13re = 1.3B context first frame re-encoded too; _sn = all slices' refine
+                         share one noise tensor; _r<t> off the 4-step grid (e.g. 400, 250) = 1 step from t;
+                         _kvr = 14B context frames 1-2 reuse last-step K/V, only frame 0 recomputed (time opt. B);
+-                        _tae = draft stream decoded with TAEW2.1 for the re-encode (time opt. C)
++                        _tae = draft stream decoded with TAEW2.1 for the re-encode (time opt. C);
++                        _s<t> (repeatable) = extra 1.3B step(s) after t*, e.g. _r625_s300 = 625 then 300
+ """
+ from .sim import Variant
+ 
+@@ -61,10 +62,12 @@
+     if parts[0] == "d14":
+         k = parts[1]
+         assert k in ("k1", "k2"), name
+-        ts, cn, ctx, re, ff13, sn, kvr, tae = 0, 0, "C", False, "raw", False, False, False
++        ts, cn, ctx, re, ff13, sn, kvr, tae, ext = 0, 0, "C", False, "raw", False, False, False, []
+         for f in parts[2:]:
+             if f.startswith("r") and f[1:].isdigit():
+                 ts = int(f[1:])
++            elif f.startswith("s") and f[1:].isdigit():
++                ext.append(int(f[1:]))
+             elif f.startswith("cn") and f[2:].isdigit():
+                 cn = int(f[2:])
+             elif f == "A":
+@@ -82,10 +85,13 @@
+             else:
+                 raise ValueError(f"unknown flag {f!r} in {name}")
+         assert 0 <= ts < 1000 and cn in (0, 625, 833, 937), name
++        last = {1000: 625, 937: 625, 833: 625}.get(ts, ts)  # lowest t of the 1.3B schedule before the extras
++        assert not ext or ts, f"{name}: _s<t> extra steps need a refine (_r<t>)"
++        assert all(0 < b < a for a, b in zip([last] + ext, ext)), f"{name}: _s timesteps must decrease below {last}"
+         assert not tae or re, f"{name}: _tae changes how the draft is decoded for the re-encode, needs _re"
+         assert not (kvr and (cn or ctx == "A")), f"{name}: _kvr reuses the 14B's own draft K/V (ctx C, clean cache)"
+         return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False, dec_draft=re,
+-                       ff13=ff13, share_noise=sn, kv_reuse=kvr, tae=tae)
++                       ff13=ff13, share_noise=sn, kv_reuse=kvr, tae=tae, t13_extra=tuple(ext))
+     raise ValueError(f"cannot parse variant name {name!r}")
+ 
+ 
+@@ -116,6 +122,14 @@
+     return ["base13", "base14", "d14_k2_r625_re_ff13re", "d14_k2_r625_re_ff13re_tae"]
+ 
+ 
++def s13_set():
++    """1.3B: one step at 625 plus a low-noise step, after a 1-step or 2-step 14B draft"""
++    out = ["base13", "base14", "d14_k2_r625_re_ff13re", "d14_k1_r833_re_ff13re"]
++    for k in ("k1", "k2"):
++        out += [f"d14_{k}_r625_s{t}_re_ff13re" for t in (400, 250)]
++    return out
++
++
+ def d14_set():
+     return ["base13", "base14",
+             "d14_k1", "d14_k1_cn625", "d14_k1_cn833",
+diff -ruN -x __pycache__ v11/scripts/s2_grid.py v12/scripts/s2_grid.py
+--- a/scripts/s2_grid.py	2026-11-20 00:54:07.044415989 -0600
++++ b/scripts/s2_grid.py	2026-11-20 15:59:42.796580194 -0600
+@@ -25,13 +25,13 @@
+ from dr import env  # noqa: E402
+ from dr.sim import Runner  # noqa: E402
+ from dr.stack import build, load_embeds, load_prompts, mem_report  # noqa: E402
+-from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set, opt_set  # noqa: E402
++from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set, opt_set, s13_set  # noqa: E402
+ from dr.videoio import save_mp4, save_json  # noqa: E402
+ 
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "opt", "none"], default="main")
++    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "opt", "s13", "none"], default="main")
+     ap.add_argument("--best", nargs="*", default=[])
+     ap.add_argument("--variants", nargs="*", default=[])
+     ap.add_argument("--prompts", default="runs/prompts.json")
+@@ -58,6 +58,8 @@
+         names = d14_set() + names
+     elif a.set == "opt":
+         names = opt_set() + names
++    elif a.set == "s13":
++        names = s13_set() + names
+     elif a.set == "long":
+         assert a.best, "--set long needs --best"
+         names = long_set(a.best) + names
+diff -ruN -x __pycache__ v11/tests/test_cpu_tiny.py v12/tests/test_cpu_tiny.py
+--- a/tests/test_cpu_tiny.py	2026-11-20 00:54:07.044639137 -0600
++++ b/tests/test_cpu_tiny.py	2026-11-20 15:59:42.852672174 -0600
+@@ -184,6 +184,13 @@
+     full = r.run(parse("d14_k2_r625_re_ff13re"), cond, n, 0, decode=False)["R"]
+     kvr = r.run(parse("d14_k2_r625_re_ff13re_kvr"), cond, n, 0, decode=False)["R"]
+     check(torch.equal(full[:, :3], kvr[:, :3]) and not torch.equal(full, kvr), "_kvr: same slice 0, later slices differ")
++    res, f = counts("d14_k2_r625_s300_re_ff13re")
++    check(f["e13"] == {"denoise": 2 * n, "prefill": n - 1}, f"d14 _s300: 1.3B does 625 then 300 {f['e13']}")
++    try:
++        parse("d14_k2_r625_s700")
++        check(False, "_s above t* should be rejected")
++    except AssertionError:
++        check(True, "_s timesteps must decrease")
+     from dr import env as _env
+     if _env.TAE_CKPT.exists():
+         from dr.loaders import TAEDecoder

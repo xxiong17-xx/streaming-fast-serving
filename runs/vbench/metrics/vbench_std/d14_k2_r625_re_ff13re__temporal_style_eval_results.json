@@ -1,0 +1,39 @@
+{
+    "temporal_style": [
+        0.2315243761986494,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A beautiful coastal beach in spring, waves lapping on sand, pan left-0.mp4",
+                "video_results": 0.238270565867424
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/The bund Shanghai, racking focus-0.mp4",
+                "video_results": 0.21728330850601196
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a shark is swimming in the ocean, pan left-0.mp4",
+                "video_results": 0.157230406999588
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A panda drinking coffee in a cafe in Paris, in super slow motion-0.mp4",
+                "video_results": 0.29538196325302124
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/Gwen Stacy reading a book, featuring a steady and smooth perspective-0.mp4",
+                "video_results": 0.16360634565353394
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A couple in formal evening wear going home get caught in a heavy downpour with umbrellas, with an intense shaking effect-0.mp4",
+                "video_results": 0.27100807428359985
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, zoom in-0.mp4",
+                "video_results": 0.25331059098243713
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, featuring a steady and smooth perspective-0.mp4",
+                "video_results": 0.2561037540435791
+            }
+        ]
+    ]
+}

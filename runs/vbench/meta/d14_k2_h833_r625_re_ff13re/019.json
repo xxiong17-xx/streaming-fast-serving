@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 19,
+  "src_line": 185,
+  "prompt_en": "A person is bandaging",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A close-up medium shot of a person bandaging their arm. The person has a focused and gentle expression, carefully wrapping a clean white bandage around the wound. Their hand moves steadily, applying just the right amount of pressure as they wrap. The lighting highlights the textures of the bandages and the skin, creating a soft and detailed image. The background is blurred, drawing attention to the action of bandaging. The scene is calm and intimate, emphasizing the care and attention being given to the injured area."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2764984369277954,
+   "mean_abs": 0.141510009765625,
+   "cos": 0.9621404409408569
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.254142165184021,
+   "mean_abs": 0.17099469900131226,
+   "cos": 0.9676550626754761
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2352142482995987,
+   "mean_abs": 0.15870177745819092,
+   "cos": 0.9723228216171265
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.23243092000484467,
+   "mean_abs": 0.15441758930683136,
+   "cos": 0.9730350375175476
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2223496437072754,
+   "mean_abs": 0.1539318710565567,
+   "cos": 0.9752435088157654
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2098284214735031,
+   "mean_abs": 0.14942622184753418,
+   "cos": 0.9779981374740601
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2111271321773529,
+   "mean_abs": 0.15110889077186584,
+   "cos": 0.977634608745575
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

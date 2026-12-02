@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 47,
+  "src_line": 486,
+  "prompt_en": "a blue vase",
+  "dimension": [
+   "color"
+  ],
+  "text": "A beautifully crafted blue ceramic vase placed on a wooden table. The vase has a sleek, modern design with smooth, curved lines and a glossy finish that reflects the ambient light. Surrounding the vase are a few scattered books and a small potted plant. The room is softly lit with natural sunlight filtering through a nearby window, casting gentle shadows on the table. The background features a blurred view of a bookshelf and a cozy living room. The vase remains stationary, but the camera slowly pans around it to showcase its elegant form from various angles. Medium close-up shot."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2672158479690552,
+   "mean_abs": 0.15078963339328766,
+   "cos": 0.9642427563667297
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2449198216199875,
+   "mean_abs": 0.1778283417224884,
+   "cos": 0.9697281122207642
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23566970229148865,
+   "mean_abs": 0.16902531683444977,
+   "cos": 0.9721744060516357
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.23723381757736206,
+   "mean_abs": 0.16715392470359802,
+   "cos": 0.9717562794685364
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2288215309381485,
+   "mean_abs": 0.1594640165567398,
+   "cos": 0.9737576246261597
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.22495755553245544,
+   "mean_abs": 0.15970951318740845,
+   "cos": 0.9747735857963562
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21404556930065155,
+   "mean_abs": 0.1578642576932907,
+   "cos": 0.9770960211753845
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

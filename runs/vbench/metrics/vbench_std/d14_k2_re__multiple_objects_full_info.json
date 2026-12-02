@@ -1,0 +1,114 @@
+[
+    {
+        "prompt_en": "a sports ball and a kite",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "sports ball and kite"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a sports ball and a kite-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a boat and an airplane",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "boat and airplane"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a boat and an airplane-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a bicycle and a car",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "bicycle and car"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a bicycle and a car-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a fork and a potted plant",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "fork and potted plant"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a fork and a potted plant-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a bowl and a remote",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "bowl and remote"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a bowl and a remote-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an orange and a clock",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "orange and clock"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/an orange and a clock-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "broccoli and a backpack",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "broccoli and backpack"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/broccoli and a backpack-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a pizza and a tie",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "pizza and tie"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_re/a pizza and a tie-0.mp4"
+        ]
+    }
+]

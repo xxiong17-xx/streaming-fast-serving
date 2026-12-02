@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 14,
+  "src_line": 140,
+  "prompt_en": "broccoli and a backpack",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A close-up view of a single broccoli head placed next to a colorful children's backpack. The broccoli is fresh and vibrant green, with tightly packed florets. The backpack is bright and cheerful, featuring cartoon characters and equipped with adjustable straps and a zipper pocket. The broccoli sits on the ground while the backpack leans against it slightly. The background is a neutral kitchen countertop, adding a domestic and inviting atmosphere. The broccoli gently sways as if moved by a slight breeze, while the backpack remains still. Medium shot."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.17183950543403625,
+   "mean_abs": 0.10131926089525223,
+   "cos": 0.9852997064590454
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.1458572894334793,
+   "mean_abs": 0.1066233441233635,
+   "cos": 0.9893614649772644
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1345537155866623,
+   "mean_abs": 0.09966035932302475,
+   "cos": 0.9909660816192627
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.12895365059375763,
+   "mean_abs": 0.09737272560596466,
+   "cos": 0.9916982650756836
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.12797939777374268,
+   "mean_abs": 0.09562065452337265,
+   "cos": 0.9918171763420105
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.12313859164714813,
+   "mean_abs": 0.09260863810777664,
+   "cos": 0.9924263954162598
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.12122514098882675,
+   "mean_abs": 0.09131548553705215,
+   "cos": 0.9926785230636597
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

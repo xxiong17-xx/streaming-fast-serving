@@ -1,0 +1,39 @@
+{
+    "motion_smoothness": [
+        0.976378992008128,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a car accelerating to gain speed-0.mp4",
+                "video_results": 0.9811583757868799
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a motorcycle slowing down to stop-0.mp4",
+                "video_results": 0.9436783422102816
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a truck stuck in traffic during rush hour-0.mp4",
+                "video_results": 0.9765237984533424
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a boat slowing down to stop-0.mp4",
+                "video_results": 0.9829783650572943
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a bird soaring gracefully in the sky-0.mp4",
+                "video_results": 0.9935329221198362
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a cat running happily-0.mp4",
+                "video_results": 0.9606349544074441
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a cow bending down to drink water from a river-0.mp4",
+                "video_results": 0.989637896860467
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/a bear climbing a tree-0.mp4",
+                "video_results": 0.982887281169479
+            }
+        ]
+    ]
+}

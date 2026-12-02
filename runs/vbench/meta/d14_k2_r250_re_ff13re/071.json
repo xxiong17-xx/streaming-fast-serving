@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 71,
+  "src_line": 764,
+  "prompt_en": "A raccoon dressed in suit playing the trumpet, stage background",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A raccoon dressed in a formal suit, complete with a bow tie and polished shoes, is playing a shiny brass trumpet. The raccoon stands confidently on a stage, illuminated by spotlights, with a backdrop of a vibrant stage curtain. The raccoon's expressive face shows concentration as it blows into the trumpet, creating lively musical notes. The scene is set against a colorful stage backdrop with twinkling lights and a grand curtain. Medium close-up shot focusing on the raccoon's performance."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.13698458671569824,
+   "mean_abs": 0.08983264118432999,
+   "cos": 0.9906447529792786
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.11583814769983292,
+   "mean_abs": 0.09239775687456131,
+   "cos": 0.9932917356491089
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1124643012881279,
+   "mean_abs": 0.08935189247131348,
+   "cos": 0.9937243461608887
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.10875474661588669,
+   "mean_abs": 0.08661194145679474,
+   "cos": 0.9941182136535645
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.10694333165884018,
+   "mean_abs": 0.08496881276369095,
+   "cos": 0.9943263530731201
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.10766968131065369,
+   "mean_abs": 0.08524056524038315,
+   "cos": 0.9942445755004883
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.10993827879428864,
+   "mean_abs": 0.08621207624673843,
+   "cos": 0.9940134882926941
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

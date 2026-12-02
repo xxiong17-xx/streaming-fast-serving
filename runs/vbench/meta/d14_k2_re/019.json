@@ -1,0 +1,86 @@
+{
+ "prompt": {
+  "id": 19,
+  "src_line": 185,
+  "prompt_en": "A person is bandaging",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A close-up medium shot of a person bandaging their arm. The person has a focused and gentle expression, carefully wrapping a clean white bandage around the wound. Their hand moves steadily, applying just the right amount of pressure as they wrap. The lighting highlights the textures of the bandages and the skin, creating a soft and detailed image. The background is blurred, drawing attention to the action of bandaging. The scene is calm and intimate, emphasizing the care and attention being given to the injured area."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999984085559845
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999852776527405
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999856352806091
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999870657920837
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999987781047821
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999889731407166
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999909996986389
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.1,
+ "n_slices": 7,
+ "seed": 0
+}

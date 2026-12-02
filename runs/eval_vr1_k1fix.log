@@ -1,0 +1,20 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+/home/xxiong17/miniconda3/envs/vr/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/home/xxiong17/miniconda3/envs/vr/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/home/xxiong17/miniconda3/envs/vr/lib/python3.10/site-packages/torchvision/transforms/functional_tensor.py:5: UserWarning: The torchvision.transforms.functional_tensor module is deprecated in 0.15 and will be **removed in 0.17**. Please don't rely on it. You probably just need to use APIs in torchvision.transforms.functional or in torchvision.transforms.v2.functional.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:02,  1.69it/s]Loading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:02,  1.99it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:01<00:01,  2.21it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:01<00:00,  2.24it/s]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:02<00:00,  2.42it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:02<00:00,  3.18it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:02<00:00,  2.57it/s]
+/home/xxiong17/miniconda3/envs/vr/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:540: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/xxiong17/miniconda3/envs/vr/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:545: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/xxiong17/miniconda3/envs/vr/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:562: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+d14_k1_r625_re_ff13re    p001 VisionReward=0.1729
+d14_k1_r833_re_ff13re    p000 VisionReward=0.1522
+d14_k1_r833_re_ff13re    p002 VisionReward=0.1146
+d14_k2_r625_re_ff13re    p001 VisionReward=0.1544
+d14_k2_re                p000 VisionReward=0.1522
+d14_k2_re                p002 VisionReward=0.1331

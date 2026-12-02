@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 36,
+  "src_line": 365,
+  "prompt_en": "a skateboard",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A vibrant, action-packed scene featuring a young, athletic teenager performing an impressive skateboarding trick. The skateboarder is mid-air, doing a kickflip, with their legs extended and arms outstretched for balance. They wear a black hoodie with white graphics, baggy jeans, and sneakers. The skateboard is brightly colored with a mix of neon green and orange. The urban setting includes a concrete skate park with graffiti-covered walls and spectators cheering on the sides. The camera captures the skateboarder from a dynamic angle, following the arc of the jump as they soar through the air. Medium shot focusing on the skateboarder and the immediate surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3607605993747711,
+   "mean_abs": 0.1888314187526703,
+   "cos": 0.9363571405410767
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.30430713295936584,
+   "mean_abs": 0.20369145274162292,
+   "cos": 0.9534710645675659
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2930811941623688,
+   "mean_abs": 0.19518348574638367,
+   "cos": 0.9568212628364563
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2873132526874542,
+   "mean_abs": 0.18858081102371216,
+   "cos": 0.9587977528572083
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.280872106552124,
+   "mean_abs": 0.18822672963142395,
+   "cos": 0.9603492617607117
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2693939208984375,
+   "mean_abs": 0.1843058466911316,
+   "cos": 0.9635685086250305
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2551724910736084,
+   "mean_abs": 0.17941300570964813,
+   "cos": 0.9671923518180847
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 29,
+  "src_line": 301,
+  "prompt_en": "a cat running happily",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A playful domestic cat running joyfully across a green grassy field, with a bright sunny day in the background. The cat has soft fur, bright green eyes, and a striped coat. It is leaping and twisting as it runs, tail held high and ears perked up, conveying pure happiness and energy. The scene is captured from a medium shot, focusing on the cat's dynamic movements against a serene backdrop of rolling hills and blue skies."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.35948842763900757,
+   "mean_abs": 0.23272861540317535,
+   "cos": 0.9351170063018799
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.36708441376686096,
+   "mean_abs": 0.3170531690120697,
+   "cos": 0.9307636022567749
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.39717018604278564,
+   "mean_abs": 0.3499397039413452,
+   "cos": 0.9184621572494507
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.38324716687202454,
+   "mean_abs": 0.3425513207912445,
+   "cos": 0.924579918384552
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.36357006430625916,
+   "mean_abs": 0.3361069858074188,
+   "cos": 0.9321779012680054
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.35607314109802246,
+   "mean_abs": 0.33510929346084595,
+   "cos": 0.9350557327270508
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.36067938804626465,
+   "mean_abs": 0.33648768067359924,
+   "cos": 0.9337283372879028
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.2,
+ "n_slices": 7,
+ "seed": 0
+}

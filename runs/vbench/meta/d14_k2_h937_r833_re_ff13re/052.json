@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 52,
+  "src_line": 542,
+  "prompt_en": "Gwen Stacy reading a book, pixel art",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "Pixel art style, Gwen Stacy is sitting comfortably in a cozy room, reading an open book. She has long red hair tied up in a ponytail, green eyes, and is dressed in a casual outfit consisting of a white t-shirt and blue jeans. Gwen’s expression is focused and calm as she turns the pages of the book. The room around her is simply furnished with a wooden desk and a small lamp. The background is a soft pastel color, adding a gentle ambiance to the scene. Medium close-up shot focusing on Gwen’s face and the book she is holding."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.34556031227111816,
+   "mean_abs": 0.22528180480003357,
+   "cos": 0.9401267170906067
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.32765284180641174,
+   "mean_abs": 0.2839064598083496,
+   "cos": 0.9453184604644775
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.31891706585884094,
+   "mean_abs": 0.28187307715415955,
+   "cos": 0.9482585787773132
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.32300031185150146,
+   "mean_abs": 0.28924795985221863,
+   "cos": 0.9469537734985352
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.33324822783470154,
+   "mean_abs": 0.2974786162376404,
+   "cos": 0.9435045123100281
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.3416507840156555,
+   "mean_abs": 0.29931169748306274,
+   "cos": 0.9408883452415466
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3558368682861328,
+   "mean_abs": 0.3094489276409149,
+   "cos": 0.9361246824264526
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

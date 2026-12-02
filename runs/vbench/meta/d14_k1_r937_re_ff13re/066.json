@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 66,
+  "src_line": 691,
+  "prompt_en": "A koala bear playing piano in the forest.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A koala bear playing a grand piano in a lush, dense forest. The koala has soft, grey fur and large, round ears. It sits upright on the piano bench, paws delicately placed on the keys, creating gentle melodies. The forest background is filled with tall eucalyptus trees, dappled sunlight filtering through the leaves, and a carpet of green moss beneath the piano. The scene is calm and serene, with the koala focused intently on its performance. Medium close-up shot, capturing the koala and part of the forest surroundings."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.654338538646698,
+   "mean_abs": 0.3691100478172302,
+   "cos": 0.7796971201896667
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6644619703292847,
+   "mean_abs": 0.47389650344848633,
+   "cos": 0.7689372301101685
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6830477714538574,
+   "mean_abs": 0.48066431283950806,
+   "cos": 0.7637186050415039
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6891371607780457,
+   "mean_abs": 0.48163020610809326,
+   "cos": 0.7655205726623535
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.6854797601699829,
+   "mean_abs": 0.47901245951652527,
+   "cos": 0.7685656547546387
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.7163229584693909,
+   "mean_abs": 0.49359098076820374,
+   "cos": 0.7495654821395874
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.7516608238220215,
+   "mean_abs": 0.5160686373710632,
+   "cos": 0.7264441847801208
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.2,
+ "n_slices": 7,
+ "seed": 0
+}

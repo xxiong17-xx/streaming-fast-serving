@@ -1,0 +1,39 @@
+{
+    "temporal_flickering": [
+        0.9723438123861949,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of alley-0.mp4",
+                "video_results": 0.9663602342792585
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of bar-0.mp4",
+                "video_results": 0.9783706552842084
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of indoor library-0.mp4",
+                "video_results": 0.9710646928525438
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of a bunch of grapes-0.mp4",
+                "video_results": 0.978472687216366
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of an exquisite mahogany dining table-0.mp4",
+                "video_results": 0.974295498343075
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape-0.mp4",
+                "video_results": 0.9677051544189453
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour-0.mp4",
+                "video_results": 0.9875743800518559
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h937_r833_re_ff13re/A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently-0.mp4",
+                "video_results": 0.9549071966433058
+            }
+        ]
+    ]
+}

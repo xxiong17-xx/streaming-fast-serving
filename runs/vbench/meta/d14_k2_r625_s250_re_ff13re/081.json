@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 81,
+  "src_line": 871,
+  "prompt_en": "a truck on the right of a bicycle, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front-view shot of a bicycle positioned to the left of a large truck, emphasizing the size difference between the two vehicles. The truck is parked with its front facing towards the viewer, showcasing its imposing grille and headlights. The bicycle is placed slightly off-center to the left, highlighting its smaller scale compared to the truck. Both the truck and bicycle are in clear focus, with the truck dominating the frame while the bicycle adds context and scale. The scene is set outdoors, possibly on a street or parking lot, with a clean and uncluttered background. Static shot, no camera movement."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.29263344407081604,
+   "mean_abs": 0.17746469378471375,
+   "cos": 0.9578919410705566
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2590740919113159,
+   "mean_abs": 0.2042018324136734,
+   "cos": 0.966401219367981
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2551857829093933,
+   "mean_abs": 0.19873709976673126,
+   "cos": 0.967928409576416
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.25854429602622986,
+   "mean_abs": 0.1958838850259781,
+   "cos": 0.9673264026641846
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2614983916282654,
+   "mean_abs": 0.1924726814031601,
+   "cos": 0.9667912721633911
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.26043370366096497,
+   "mean_abs": 0.18737243115901947,
+   "cos": 0.9670124053955078
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.26153266429901123,
+   "mean_abs": 0.18745000660419464,
+   "cos": 0.9666614532470703
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.0,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,81 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "d14_k2_r625",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27900460362434387,
+   "mean_abs": 0.15187270939350128,
+   "cos": 0.9611600637435913
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22778382897377014,
+   "mean_abs": 0.16415682435035706,
+   "cos": 0.9739857912063599
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.24263104796409607,
+   "mean_abs": 0.16291135549545288,
+   "cos": 0.9727972745895386
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2159479260444641,
+   "mean_abs": 0.15510159730911255,
+   "cos": 0.9767988920211792
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2539559006690979,
+   "mean_abs": 0.15520183742046356,
+   "cos": 0.9673165678977966
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.20047329366207123,
+   "mean_abs": 0.14514417946338654,
+   "cos": 0.9797869324684143
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.25586867332458496,
+   "mean_abs": 0.15835236012935638,
+   "cos": 0.9668952226638794
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 0,
+ "sec": 43.5,
+ "n_slices": 7,
+ "seed": 0
+}

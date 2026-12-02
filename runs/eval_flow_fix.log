@@ -1,0 +1,12 @@
+d14_k2_r250_re_ff13re    p000 warp=66.71 ratio=0.995 flow=0.48
+d14_k2_r250_re_ff13re    p001 warp=42.91 ratio=1.107 flow=5.45
+d14_k2_r250_re_ff13re    p002 warp=44.91 ratio=1.926 flow=3.40
+d14_k2_r400_re_ff13re    p000 warp=61.18 ratio=0.972 flow=0.51
+d14_k2_r400_re_ff13re    p001 warp=42.13 ratio=1.252 flow=5.55
+d14_k2_r400_re_ff13re    p002 warp=45.60 ratio=1.838 flow=3.43
+d14_k2_r400_re_ff13re_sn p000 warp=64.43 ratio=0.992 flow=0.40
+d14_k2_r400_re_ff13re_sn p001 warp=42.38 ratio=1.033 flow=5.68
+d14_k2_r400_re_ff13re_sn p002 warp=45.92 ratio=1.916 flow=3.39
+d14_k2_r625_re_ff13re    p000 warp=52.71 ratio=1.042 flow=0.64
+d14_k2_r625_re_ff13re    p001 warp=46.52 ratio=0.918 flow=6.79
+d14_k2_r625_re_ff13re    p002 warp=44.78 ratio=1.696 flow=3.54

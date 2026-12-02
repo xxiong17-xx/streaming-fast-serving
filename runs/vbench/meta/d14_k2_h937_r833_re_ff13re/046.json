@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 46,
+  "src_line": 474,
+  "prompt_en": "a white chair",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up view of a sleek, modern white chair in a minimalist room. The chair has clean lines and a simple design, with smooth, glossy surfaces reflecting ambient light. The chair is positioned in the center of the frame, with a neutral backdrop that emphasizes its simplicity and elegance. The camera remains static, focusing solely on the chair, highlighting its form and texture."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.24189092218875885,
+   "mean_abs": 0.14245131611824036,
+   "cos": 0.9703629016876221
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22829820215702057,
+   "mean_abs": 0.17976407706737518,
+   "cos": 0.9735716581344604
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.22676649689674377,
+   "mean_abs": 0.17701683938503265,
+   "cos": 0.9740151166915894
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.22755032777786255,
+   "mean_abs": 0.17339077591896057,
+   "cos": 0.9738182425498962
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.231417715549469,
+   "mean_abs": 0.17289403080940247,
+   "cos": 0.9731267690658569
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.23647665977478027,
+   "mean_abs": 0.17651215195655823,
+   "cos": 0.9719347357749939
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24590833485126495,
+   "mean_abs": 0.18590545654296875,
+   "cos": 0.9698351621627808
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.2,
+ "n_slices": 7,
+ "seed": 0
+}

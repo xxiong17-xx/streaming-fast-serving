@@ -1,0 +1,39 @@
+{
+    "temporal_flickering": [
+        0.985237659776912,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of alley-0.mp4",
+                "video_results": 0.9811108794866824
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of bar-0.mp4",
+                "video_results": 0.9912435709261427
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of indoor library-0.mp4",
+                "video_results": 0.9924237382178213
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of a bunch of grapes-0.mp4",
+                "video_results": 0.9870906998129452
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of an exquisite mahogany dining table-0.mp4",
+                "video_results": 0.9869792788636451
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape-0.mp4",
+                "video_results": 0.9859580264371984
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour-0.mp4",
+                "video_results": 0.9856598928862927
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base13/A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently-0.mp4",
+                "video_results": 0.9714351915845684
+            }
+        ]
+    ]
+}

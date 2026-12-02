@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 74,
+  "src_line": 786,
+  "prompt_en": "basement",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A dimly lit basement interior with exposed brick walls and pipes running along the ceiling. The space is cluttered with old furniture, boxes, and various household items scattered around. A flickering fluorescent light casts eerie shadows across the room. The floor is covered with a mix of tiles and exposed concrete, adding to the gloomy atmosphere. The camera captures the entire room in a wide shot, focusing on the messiness and the general desolate feel of the basement."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2546483874320984,
+   "mean_abs": 0.14664630591869354,
+   "cos": 0.9675155282020569
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22919973731040955,
+   "mean_abs": 0.17648793756961823,
+   "cos": 0.9735291004180908
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2357291579246521,
+   "mean_abs": 0.17882265150547028,
+   "cos": 0.972930371761322
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.24094973504543304,
+   "mean_abs": 0.17838308215141296,
+   "cos": 0.9717516303062439
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2519683837890625,
+   "mean_abs": 0.1796315759420395,
+   "cos": 0.9692274332046509
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.26090484857559204,
+   "mean_abs": 0.1789947748184204,
+   "cos": 0.9669002890586853
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.26579898595809937,
+   "mean_abs": 0.17700259387493134,
+   "cos": 0.9653464555740356
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

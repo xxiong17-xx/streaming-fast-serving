@@ -1,0 +1,114 @@
+[
+    {
+        "prompt_en": "a yellow bicycle",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "yellow"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a yellow bicycle-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a yellow umbrella",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "yellow"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a yellow umbrella-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a yellow suitcase",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "yellow"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a yellow suitcase-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a black suitcase",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "black"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a black suitcase-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a black bowl",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "black"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a black bowl-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a purple chair",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "purple"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a purple chair-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a white chair",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "white"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a white chair-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a blue vase",
+        "dimension": [
+            "color"
+        ],
+        "auxiliary_info": {
+            "color": {
+                "color": "blue"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/a blue vase-0.mp4"
+        ]
+    }
+]

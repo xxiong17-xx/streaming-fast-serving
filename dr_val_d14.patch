@@ -1,0 +1,233 @@
+diff -ruN v4/dr/sim.py v5/dr/sim.py
+--- v4/dr/sim.py	2026-11-04 04:31:56.434192205 -0600
++++ v5/dr/sim.py	2026-11-17 18:05:02.657579298 -0600
+@@ -20,6 +20,14 @@
+ 14B's x0 prediction after k steps (S_i), R_i the 1.3B's final output.
+ Pipeline at time t:  GPU1: S_t <- 14B, ctx per mode;  GPU0: R_{t-1} <- 1.3B(noise(S_{t-1}), ctx R_{t-2})
+ 14B context modes:   A: R_{i-1} (serial)   B: R_{i-2} + S_{i-1}   C: S_{i-1}
++
++14B-draft / 1.3B-refine ("d14"): the 14B makes a complete draft S_i in k steps
++(k=1: [1000]; k=2: [1000, 625]); the 1.3B re-noises S_i to a LOW t* and refines it
++in 1-2 steps (or not at all, t_star=0).  Each model keeps its own KV cache:
++  14B : own drafts S_{i-1}   (ctx C, fully parallel)  or  R_{i-1} (ctx A, serial reference)
++  1.3B: own refined R_{i-1}
++cache_t > 0 writes the 14B context re-noised to cache_t (Vidu-S2-style high-noise
++history; Krea was not trained for this) instead of as a clean frame.
+ """
+ import json
+ import time
+@@ -44,7 +52,8 @@
+     ff14: str = "reencode"    # first context frame on the 14B side: reencode (Krea) | raw
+     ff13: str = "raw"         # first context frame on the 1.3B side
+     polish: bool = True       # 14B adds Krea's final t=0 step (num_denoising_steps=5 default)
+-    k14: int = 0              # rv only: number of high-noise steps done by the 14B (1 or 2)
++    k14: int = 0              # rv / d14: number of steps done by the 14B (1 or 2)
++    cache_t: int = 0          # d14: timestep at which the 14B writes its context K/V (0 = clean, as trained)
+     exact_test: bool = False  # refine13 only: reuse init noise/step noise -> must equal base13 at t*=1000
+ 
+     def to_json(self):
+@@ -276,6 +285,34 @@
+                 store["R"][i] = R
+                 if decode:
+                     streams["R"].push(R)
++                stats.append(self._diff(S, R, i))
++        # ------------------------------------- 14B draft, 1.3B refine
++        elif v.kind == "d14":
++            sch14 = [self.full[0]] if v.k14 == 1 else [self.full[0], self.full[3]]
++            sch13 = self.full[T_STAR_INDEX[v.t_star]:] if v.t_star else None
++            tc = self.full[T_STAR_INDEX[v.cache_t]] if v.cache_t else 0.0
++            for i in range(n_slices):
++                refs = [] if i == 0 else ([("R", i - 1)] if v.ctx == "A" else [("D", i - 1)])
++                lats = self._ctx(refs, v.ff14, False, store, streams, d14)
++                e14.truncate(0)
++                pos = 0
++                for c in lats:
++                    if tc:
++                        xc = e14.add_noise(c, self._noise(d14, "cache", P, i)[:, :c.shape[1]], tc)
++                        e14.forward(xc, tc, pos, kind="prefill")
++                    else:
++                        e14.prefill(c, pos)
++                    pos += c.shape[1]
++                S = e14.denoise(self._noise(d14, "init", P, i), sch14, pos, ("step14", P, i))
++                store["D"][i] = S
++                if sch13:
++                    x = e13.add_noise(S.to(d13), self._noise(d13, "renoise", P, i), sch13[0])
++                    R = step13(i, x, sch13, [("R", i - 1)] if i >= 1 else [], step_key=("step13r", P, i))
++                else:
++                    R = S
++                store["R"][i] = R
++                if decode:
++                    streams["R"].push(R)
+                 stats.append(self._diff(S, R, i))
+         else:
+             raise ValueError(v.kind)
+diff -ruN v4/dr/variants.py v5/dr/variants.py
+--- v4/dr/variants.py	2026-11-04 04:31:56.434334644 -0600
++++ v5/dr/variants.py	2026-11-17 18:05:02.657662363 -0600
+@@ -10,6 +10,10 @@
+       _nopol  no extra t=0 step on the 14B (default: Krea's 5-entry schedule)
+       _ff13re 1.3B context first frame re-encoded too (default raw)
+     rv_<A|B|C>_k<1|2>   reverse split: 14B does the first k steps, 1.3B finishes
++    d14_k<1|2>[_r<625|833>][_cn<625|833>][_A]
++                        14B drafts a full slice in k steps (own cache), 1.3B refines from t*
++                        (_r, none = no refine); _cn = 14B context written re-noised to that
++                        timestep; _A = 14B context is the refined R_{i-1} (serial reference)
+ """
+ from .sim import Variant
+ 
+@@ -49,6 +53,21 @@
+         ctx, k = parts[1], parts[2]
+         assert ctx in ("A", "B", "C") and k.startswith("k") and not parts[3:], name
+         return Variant(name, "rv", ctx=ctx, k14=int(k[1:]), polish=False)
++    if parts[0] == "d14":
++        k = parts[1]
++        assert k in ("k1", "k2"), name
++        ts, cn, ctx = 0, 0, "C"
++        for f in parts[2:]:
++            if f.startswith("r") and f[1:].isdigit():
++                ts = int(f[1:])
++            elif f.startswith("cn") and f[2:].isdigit():
++                cn = int(f[2:])
++            elif f == "A":
++                ctx = "A"
++            else:
++                raise ValueError(f"unknown flag {f!r} in {name}")
++        assert ts in (0, 625, 833, 937) and cn in (0, 625, 833, 937), name
++        return Variant(name, "d14", ctx=ctx, k14=int(k[1:]), t_star=ts, cache_t=cn, polish=False)
+     raise ValueError(f"cannot parse variant name {name!r}")
+ 
+ 
+@@ -72,3 +91,11 @@
+ 
+ def rv_set():
+     return ["base13", "base14", "base14_nopol"] + [f"rv_{c}_k{k}" for c in ("A", "B", "C") for k in (1, 2)]
++
++
++def d14_set():
++    return ["base13", "base14",
++            "d14_k1", "d14_k1_cn625", "d14_k1_cn833",
++            "d14_k1_r625", "d14_k1_r833", "d14_k1_r625_cn625", "d14_k1_r625_cn833",
++            "d14_k2", "d14_k2_r625",
++            "d14_k1_r625_A"]
+diff -ruN v4/scripts/s2_grid.py v5/scripts/s2_grid.py
+--- v4/scripts/s2_grid.py	2026-11-04 04:31:56.434431281 -0600
++++ v5/scripts/s2_grid.py	2026-11-17 18:05:02.657709588 -0600
+@@ -25,13 +25,13 @@
+ from dr import env  # noqa: E402
+ from dr.sim import Runner  # noqa: E402
+ from dr.stack import build, load_embeds, load_prompts, mem_report  # noqa: E402
+-from dr.variants import parse, main_set, ablation_set, long_set, rv_set  # noqa: E402
++from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set  # noqa: E402
+ from dr.videoio import save_mp4, save_json  # noqa: E402
+ 
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "none"], default="main")
++    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "none"], default="main")
+     ap.add_argument("--best", nargs="*", default=[])
+     ap.add_argument("--variants", nargs="*", default=[])
+     ap.add_argument("--prompts", default="runs/prompts.json")
+@@ -54,6 +54,8 @@
+         names = ablation_set(a.best) + names
+     elif a.set == "rv":
+         names = rv_set() + names
++    elif a.set == "d14":
++        names = d14_set() + names
+     elif a.set == "long":
+         assert a.best, "--set long needs --best"
+         names = long_set(a.best) + names
+@@ -98,7 +100,7 @@
+         save_mp4(res["video"], out / "videos" / v.name / f"{pid:03d}.mp4")
+         (out / "latents" / v.name).mkdir(parents=True, exist_ok=True)
+         torch.save({"R": res["R"], "D": res["D"]}, out / "latents" / v.name / f"{pid:03d}.pt")
+-        if a.save_drafts and res["D"] is not None and v.kind in ("dr", "rv"):
++        if a.save_drafts and res["D"] is not None and v.kind in ("dr", "rv", "d14"):
+             from dr.sim import PixelStream
+             ps = PixelStream(vae)
+             for i in range(a.n_slices):
+diff -ruN v4/scripts/s2_summarize.py v5/scripts/s2_summarize.py
+--- v4/scripts/s2_summarize.py	2026-11-04 04:31:56.434601953 -0600
++++ v5/scripts/s2_summarize.py	2026-11-17 18:05:02.657788530 -0600
+@@ -113,8 +113,9 @@
+         dd, dd14 = vmean(v, "dynamic_degree", ps), vmean("base14", "dynamic_degree", ps) if "base14" in by_v else None
+         fm, fm14 = vmean(v, "flow_mag", ps), vmean("base14", "flow_mag", ps) if "base14" in by_v else None
+         ok = None
+-        is_dr = v.startswith(("dr_", "rv_"))
+-        serial = v.split("_")[1] in ("A", "A2") if is_dr else False
++        is_dr = v.startswith(("dr_", "rv_", "d14_"))
++        parts = v.split("_")
++        serial = (parts[1] in ("A", "A2") or (parts[0] == "d14" and "A" in parts[2:])) if is_dr else False
+         if is_dr and not serial and None not in (ret, brr):
+             ok = ret >= a.ret and brr <= a.bnd and (dd is None or dd14 is None or dd >= dd14 - a.dd_tol)
+         results[v] = dict(ret=ret, brr=brr, dd=dd, ok=ok, q=q)
+diff -ruN v4/scripts/s3_timing.py v5/scripts/s3_timing.py
+--- v4/scripts/s3_timing.py	2026-11-04 04:31:56.434626186 -0600
++++ v5/scripts/s3_timing.py	2026-11-17 18:05:02.657800612 -0600
+@@ -85,10 +85,31 @@
+                 first_ours=first_ours, first_base=first_base)
+ 
+ 
++def cost_model_d14(v, med):
++    """14B drafts in k steps with its own 1-slice context; 1.3B refines (1-2 steps) with its own.
++    Writing the context at a non-zero timestep costs the same forward as a clean write."""
++    m13 = {0: 0, 625: 1, 833: 2, 937: 3}[v.t_star]
++    reenc = (med["vae"] + med["enc"]) if v.ctx == "A" else 0.0   # decoded R context -> Krea re-encode
++    gpu1 = v.k14 * med["c_l[3]"] + med["write[anc=0]"] + reenc
++    gpu0 = (m13 * med["c_s[3]"] + med["sync[1sl,anc=0]"] if m13 else 0.0) + med["vae"]
++    serial = v.ctx == "A"
++    ours = (gpu0 + gpu1 + 2 * med["x"]) if serial else max(gpu0, gpu1) + med["x"]
++    base = (med["write[anc=0]"] + 4 * med["c_l[3]"] + med["vae"] + med["enc"]) / 2
++    krea = (med["write[anc=0]"] + 5 * med["c_l[3]"] + med["vae"] + med["enc"]) / 2
++    first_ours = v.k14 * med["c_l[0]"] + med["x"] + (m13 * med["c_s[0]"] if m13 else 0.0) + med["vae"]
++    first_base = 5 * med["c_l[0]"] + med["vae"]
++    return dict(variant=v.name, serial=serial, gpu0=gpu0, gpu1=gpu1,
++                bottleneck="GPU1" if gpu1 >= gpu0 else "GPU0", ours=ours, base=base, krea=krea,
++                speedup=base / ours, speedup_vs_krea=krea / ours, rt_ratio=ours / SLICE_SEC,
++                first_ours=first_ours, first_base=first_base)
++
++
+ def cost_model(v, med):
+     """Per steady-state slice times (s) for variant v from measured medians."""
+     if v.kind == "rv":
+         return cost_model_rv(v, med)
++    if v.kind == "d14":
++        return cost_model_d14(v, med)
+     anc = 3 if v.anchor else 0
+     m = {625: 1, 833: 2, 937: 3}[v.t_star]
+     pol = 1 if v.polish else 0
+@@ -218,6 +239,8 @@
+         if n.startswith("dr_"):
+             names += [n, n + "_anc", n + "_anc_skip", n + "_raw", n + "_raw_skip", n + "_nopol", n + "_raw_skip_nopol"]
+     names += [f"rv_{c}_k{k}" for c in ("A", "B", "C") for k in (1, 2)]
++    from dr.variants import d14_set
++    names += [n for n in d14_set() if n.startswith("d14_")]
+     rows = [model(parse(n)) for n in names]
+     hl = set(a.variants or [])
+     lines = ["# Step 3: measured per-op times (median, s)\n", "| op | median | p90 |", "|---|---|---|"]
+diff -ruN v4/tests/test_cpu_tiny.py v5/tests/test_cpu_tiny.py
+--- v4/tests/test_cpu_tiny.py	2026-11-04 04:31:56.435080309 -0600
++++ v5/tests/test_cpu_tiny.py	2026-11-17 18:05:02.657834383 -0600
+@@ -154,6 +154,22 @@
+     check(res["n_reencode"] == 0, "rv_C never re-encodes (context is the undecoded 14B x0)")
+     _, f = counts("rv_A_k2")
+     check(f["e14"] == {"denoise": 2 * n, "prefill": n - 1}, f"rv_A_k2 forwards {f}")
++    # 14B drafts in k steps with its own cache, 1.3B refines with its own
++    res, f = counts("d14_k1")
++    check(f["e14"] == {"denoise": n, "prefill": n - 1} and f["e13"] == {} and res["n_reencode"] == 0
++          and all(s["rel_l2"] == 0 for s in res["slice_stats"]), f"d14_k1 (no refine) {f}")
++    res, f = counts("d14_k1_r625")
++    check(f["e14"] == {"denoise": n, "prefill": n - 1} and f["e13"] == {"denoise": n, "prefill": n - 1},
++          f"d14_k1_r625 {f}")
++    base_R = res["R"]
++    res, f = counts("d14_k2_r625_cn833")
++    check(f["e14"] == {"denoise": 2 * n, "prefill": n - 1}, f"d14_k2_r625_cn833 {f}")
++    res2 = r.run(parse("d14_k1_r625_cn833"), cond, n, 0)
++    check(not torch.equal(res2["R"], base_R) and torch.equal(res2["R"][:, :3], base_R[:, :3]),
++          "noisy 14B cache changes slices >=1 only")
++    res, f = counts("d14_k1_r833_A")
++    check(f["e13"] == {"denoise": 2 * n, "prefill": n - 1} and res["n_reencode"] == n - 2,
++          f"d14 A: 14B context = refined R, re-encoded from slice 2 ({res['n_reencode']})")
+     try:
+         parse("dr_B_t625_skip")
+         check(False, "skip without anchor/raw should be rejected")

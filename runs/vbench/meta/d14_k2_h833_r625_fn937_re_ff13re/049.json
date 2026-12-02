@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 49,
+  "src_line": 513,
+  "prompt_en": "a shark is swimming in the ocean by Hokusai, in the style of Ukiyo",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "A majestic shark is swimming gracefully through the deep blue ocean, inspired by Katsushika Hokusai's style of Ukiyo-e. The shark's sleek body cuts through the water, revealing its powerful fins and sharp teeth. The scene is filled with swirling waves and splashes, capturing the dynamic movement of the ocean. In the background, distant sailboats and rolling sea waves evoke a sense of vastness and tranquility. The composition includes a traditional Ukiyo-e color palette and brushwork, with bold lines and flat areas of color. The camera captures the shark from a mid-shot angle, emphasizing the fluid motion and depth of the underwater world."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.29293909668922424,
+   "mean_abs": 0.17536234855651855,
+   "cos": 0.9568986892700195
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.299118310213089,
+   "mean_abs": 0.2138768434524536,
+   "cos": 0.9548702239990234
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2881118953227997,
+   "mean_abs": 0.20658190548419952,
+   "cos": 0.9582639932632446
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2787667214870453,
+   "mean_abs": 0.20199108123779297,
+   "cos": 0.9610862135887146
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.27928224205970764,
+   "mean_abs": 0.19997577369213104,
+   "cos": 0.9612065553665161
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2767293453216553,
+   "mean_abs": 0.19933855533599854,
+   "cos": 0.9617037177085876
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2758326828479767,
+   "mean_abs": 0.1977919340133667,
+   "cos": 0.9621081948280334
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

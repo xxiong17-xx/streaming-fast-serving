@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 37,
+  "src_line": 367,
+  "prompt_en": "a tennis racket",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A close-up of a high-end tennis racket with a sleek graphite frame, featuring modern technology such as string vibration dampeners and a breathable grip tape. The strings are tightly strung and show slight tension from recent use. The racket handle displays the brand logo prominently. The background is a blurred indoor tennis court, with faint lines and a net visible. The racket is gently swinging forward, showcasing a natural motion typical of a serve or a powerful stroke. Medium shot focusing on the racket in action."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.34618809819221497,
+   "mean_abs": 0.1906692385673523,
+   "cos": 0.9403949975967407
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.33748576045036316,
+   "mean_abs": 0.24099984765052795,
+   "cos": 0.9417206048965454
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.31694847345352173,
+   "mean_abs": 0.2383296638727188,
+   "cos": 0.9485991597175598
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.30434438586235046,
+   "mean_abs": 0.23424138128757477,
+   "cos": 0.9527141451835632
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.31350794434547424,
+   "mean_abs": 0.24140770733356476,
+   "cos": 0.9498308897018433
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.31680649518966675,
+   "mean_abs": 0.2433903068304062,
+   "cos": 0.9488269090652466
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3160250782966614,
+   "mean_abs": 0.2421172857284546,
+   "cos": 0.9491721391677856
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.2,
+ "n_slices": 7,
+ "seed": 0
+}

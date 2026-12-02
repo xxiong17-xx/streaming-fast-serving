@@ -1,0 +1,83 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27900460362434387,
+   "mean_abs": 0.15187270939350128,
+   "cos": 0.9611600637435913
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22778382897377014,
+   "mean_abs": 0.16415682435035706,
+   "cos": 0.9739857912063599
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.21222274005413055,
+   "mean_abs": 0.15674962103366852,
+   "cos": 0.9775298833847046
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.20440198481082916,
+   "mean_abs": 0.1519794762134552,
+   "cos": 0.9791831374168396
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2029818743467331,
+   "mean_abs": 0.1493709534406662,
+   "cos": 0.9794706106185913
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.20307087898254395,
+   "mean_abs": 0.14907434582710266,
+   "cos": 0.9793932437896729
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.20940768718719482,
+   "mean_abs": 0.14946208894252777,
+   "cos": 0.9781787991523743
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

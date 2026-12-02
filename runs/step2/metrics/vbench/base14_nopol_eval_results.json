@@ -1,0 +1,110 @@
+{
+    "subject_consistency": [
+        0.946285071844856,
+        [
+            {
+                "video_path": "runs/step2/videos/base14_nopol/000.mp4",
+                "video_results": 0.952299888804555
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/001.mp4",
+                "video_results": 0.9379555001854897
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/002.mp4",
+                "video_results": 0.9485998265445232
+            }
+        ]
+    ],
+    "background_consistency": [
+        0.9712320963541666,
+        [
+            {
+                "video_path": "runs/step2/videos/base14_nopol/000.mp4",
+                "video_results": 0.97010498046875,
+                "video_sim": 77.6083984375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/001.mp4",
+                "video_results": 0.97320556640625,
+                "video_sim": 77.8564453125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/002.mp4",
+                "video_results": 0.9703857421875,
+                "video_sim": 77.630859375,
+                "cnt_per_video": 80
+            }
+        ]
+    ],
+    "motion_smoothness": [
+        0.9866646507232923,
+        [
+            {
+                "video_path": "runs/step2/videos/base14_nopol/000.mp4",
+                "video_results": 0.9912589498589901
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/001.mp4",
+                "video_results": 0.9801771398780533
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/002.mp4",
+                "video_results": 0.9885578624328337
+            }
+        ]
+    ],
+    "aesthetic_quality": [
+        0.6453829407691956,
+        [
+            {
+                "video_path": "runs/step2/videos/base14_nopol/000.mp4",
+                "video_results": 0.5856167674064636
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/001.mp4",
+                "video_results": 0.6654570698738098
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/002.mp4",
+                "video_results": 0.6850749850273132
+            }
+        ]
+    ],
+    "imaging_quality": [
+        0.6669895438990966,
+        [
+            {
+                "video_path": "runs/step2/videos/base14_nopol/000.mp4",
+                "video_results": 56.6141360718527
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/001.mp4",
+                "video_results": 67.2264020472397
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/002.mp4",
+                "video_results": 76.25632505063658
+            }
+        ]
+    ],
+    "dynamic_degree": [
+        1.0,
+        [
+            {
+                "video_path": "runs/step2/videos/base14_nopol/000.mp4",
+                "video_results": true
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/001.mp4",
+                "video_results": true
+            },
+            {
+                "video_path": "runs/step2/videos/base14_nopol/002.mp4",
+                "video_results": true
+            }
+        ]
+    ]
+}

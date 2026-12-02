@@ -1,0 +1,87 @@
+{
+ "prompt": {
+  "id": 76,
+  "src_line": 822,
+  "prompt_en": "junkyard",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A wide-shot view of a bustling junkyard under a bright, sunny day. The scene is filled with various discarded items such as old cars, rusted machinery, and scattered tools. In the foreground, a worker in a blue overalls and a safety helmet is sorting through scrap metal with a large magnet attached to a crane. The background shows a towering pile of junked vehicles and industrial waste, with a dilapidated fence running along the perimeter. The atmosphere is gritty and industrious, capturing the essence of a chaotic yet organized junkyard environment."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999828338623047
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999869465827942
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999831318855286
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999834895133972
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999873042106628
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999850988388062
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999856352806091
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.1,
+ "n_slices": 7,
+ "seed": 0
+}

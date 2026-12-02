@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 15,
+  "src_line": 143,
+  "prompt_en": "a pizza and a tie",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A close-up, detailed shot of a delicious, freshly baked pizza with melted cheese and toppings, lying next to a neatly knotted necktie. The pizza has a golden crust with a bubbly surface and various colorful toppings such as pepperoni, mushrooms, and bell peppers. The tie is a classic striped pattern in shades of blue and red, hanging gracefully beside the pizza. Both items are set against a clean, white background, highlighting their textures and colors. The pizza appears inviting and ready to be enjoyed, while the tie adds a touch of sophistication. Static scene, no camera movement."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.12861455976963043,
+   "mean_abs": 0.09400894492864609,
+   "cos": 0.9917513728141785
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.10643832385540009,
+   "mean_abs": 0.09834794700145721,
+   "cos": 0.9943089485168457
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.10194187611341476,
+   "mean_abs": 0.09244091063737869,
+   "cos": 0.9947901964187622
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.10121122002601624,
+   "mean_abs": 0.09048184007406235,
+   "cos": 0.9948587417602539
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.10105885565280914,
+   "mean_abs": 0.0879800021648407,
+   "cos": 0.9948781728744507
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.10240838676691055,
+   "mean_abs": 0.08840546011924744,
+   "cos": 0.9947363138198853
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.10234393179416656,
+   "mean_abs": 0.08726479113101959,
+   "cos": 0.9947410821914673
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

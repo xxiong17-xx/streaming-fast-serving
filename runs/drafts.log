@@ -1,0 +1,15 @@
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[drafts] dr_B_t625/000: draft + side-by-side written
+[drafts] dr_B_t625/001: draft + side-by-side written
+[drafts] dr_B_t625/002: draft + side-by-side written
+[drafts] dr_A_t833/000: draft + side-by-side written
+[drafts] dr_A_t833/001: draft + side-by-side written
+[drafts] dr_A_t833/002: draft + side-by-side written
+[drafts] dr_C_t625/000: draft + side-by-side written
+[drafts] dr_C_t625/001: draft + side-by-side written
+[drafts] dr_C_t625/002: draft + side-by-side written

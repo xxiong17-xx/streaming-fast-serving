@@ -1,0 +1,85 @@
+{
+ "prompt": {
+  "id": 2,
+  "src_line": 89,
+  "cat": "camera",
+  "keywords": "camera moves,drone",
+  "text": "An FPV drone shot capturing a majestic castle perched on a rocky cliff. The camera moves swiftly, revealing intricate stone walls, towering towers, and detailed gargoyles. The castle is partially shrouded in mist, adding a sense of mystery and grandeur. The cliff backdrop features jagged rocks and lush greenery, with patches of sunlight breaking through the clouds. The overall scene has a vivid and dynamic feel, with the camera angle emphasizing the height and imposing presence of the castle."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re_tae",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "tae": true,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3306581974029541,
+   "mean_abs": 0.16864797472953796,
+   "cos": 0.9456022381782532
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27361956238746643,
+   "mean_abs": 0.18709240853786469,
+   "cos": 0.9622849225997925
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2548963725566864,
+   "mean_abs": 0.17578241229057312,
+   "cos": 0.967298686504364
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2460518330335617,
+   "mean_abs": 0.16738618910312653,
+   "cos": 0.969563901424408
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.24484607577323914,
+   "mean_abs": 0.16168463230133057,
+   "cos": 0.9699032306671143
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.25406038761138916,
+   "mean_abs": 0.16472738981246948,
+   "cos": 0.9676722884178162
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.25279808044433594,
+   "mean_abs": 0.16055764257907867,
+   "cos": 0.9679808616638184
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 43.9,
+ "n_slices": 7,
+ "seed": 0
+}

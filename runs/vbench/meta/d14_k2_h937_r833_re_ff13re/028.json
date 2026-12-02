@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 28,
+  "src_line": 295,
+  "prompt_en": "a bird soaring gracefully in the sky",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A majestic bird soaring gracefully through the clear blue sky, its wings spread wide as it glides effortlessly on the thermal currents. The bird's feathers shimmer in the sunlight, creating a striking contrast against the bright blue backdrop. The scene is captured from a mid-shot perspective, focusing on the bird's elegant flight path. The camera remains static, allowing viewers to appreciate the bird's fluid movements and the serene beauty of the sky."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.1890789270401001,
+   "mean_abs": 0.12415555119514465,
+   "cos": 0.9820007085800171
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.17925667762756348,
+   "mean_abs": 0.14251428842544556,
+   "cos": 0.9838043451309204
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.17765863239765167,
+   "mean_abs": 0.1294882595539093,
+   "cos": 0.984062135219574
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.17040333151817322,
+   "mean_abs": 0.12273872643709183,
+   "cos": 0.9853622913360596
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.17114147543907166,
+   "mean_abs": 0.12680374085903168,
+   "cos": 0.9852662682533264
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1717090755701065,
+   "mean_abs": 0.13258711993694305,
+   "cos": 0.9852468967437744
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.18940705060958862,
+   "mean_abs": 0.1421843022108078,
+   "cos": 0.9819196462631226
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

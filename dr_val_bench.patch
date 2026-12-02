@@ -1,0 +1,425 @@
+diff -ruN -x __pycache__ v12/dr/variants.py v13/dr/variants.py
+--- a/dr/variants.py	2026-11-20 15:59:42.796252523 -0600
++++ b/dr/variants.py	2026-11-20 16:50:57.105274981 -0600
+@@ -130,6 +130,12 @@
+     return out
+ 
+ 
++def bench_set():
++    """standard-benchmark run: both 14B baselines, the 1.3B baseline, the lossless main config and
++    the best-VisionReward config"""
++    return ["base13", "base14", "base14_nopol", "d14_k2_r625_re_ff13re", "d14_k2_r625_s250_re_ff13re"]
++
++
+ def d14_set():
+     return ["base13", "base14",
+             "d14_k1", "d14_k1_cn625", "d14_k1_cn833",
+diff -ruN -x __pycache__ v12/scripts/s0_vbench_prompts.py v13/scripts/s0_vbench_prompts.py
+--- a/scripts/s0_vbench_prompts.py	1969-12-31 18:00:00.000000000 -0600
++++ b/scripts/s0_vbench_prompts.py	2026-11-20 16:50:57.106925715 -0600
+@@ -0,0 +1,86 @@
++"""Stratified subset of the official VBench prompt suite (946 prompts, 16 dimensions).
++
++Generation uses the Wan-extended prompts that ship with Self-Forcing
++(prompts/vbench/all_dimension_extended.txt, line-aligned with all_dimension.txt), as in the
++Self-Forcing / LongLive VBench protocol; videos are named by the original short prompt so VBench's
++standard mode can find them.  Picks --k prompts per dimension (prompts that cover several
++dimensions count for each), deduplicates identical prompts, and writes a filtered
++VBench_full_info.json so the standard-mode evaluation only expects the selected prompts.
++
++  python scripts/s0_vbench_prompts.py --k 8          # -> 88 prompts, 8 per dimension
++Writes runs/vbench/prompts.json and runs/vbench/full_info_subset.json
++"""
++import argparse
++import collections
++import json
++import random
++import sys
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
++from dr import env  # noqa: E402
++
++
++def find_full_info(arg):
++    if arg:
++        return Path(arg)
++    try:
++        import vbench
++        base = Path(vbench.__file__).parent
++        for c in [base / "VBench_full_info.json", base.parent / "VBench_full_info.json"]:
++            if c.exists():
++                return c
++    except ImportError:
++        pass
++    raise SystemExit("VBench_full_info.json not found: pass --full_info (curl -sSLO "
++                     "https://raw.githubusercontent.com/Vchitect/VBench/master/vbench/VBench_full_info.json)")
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--k", type=int, default=8, help="prompts per VBench dimension")
++    ap.add_argument("--seed", type=int, default=0)
++    ap.add_argument("--full_info", default=None)
++    ap.add_argument("--src_dir", default=str(env.SF_DIR / "prompts" / "vbench"))
++    ap.add_argument("--out_dir", default="runs/vbench")
++    a = ap.parse_args()
++
++    info = json.load(open(find_full_info(a.full_info)))
++    short = [l.rstrip("\n") for l in open(Path(a.src_dir) / "all_dimension.txt", encoding="utf-8")]
++    ext = [l.rstrip("\n") for l in open(Path(a.src_dir) / "all_dimension_extended.txt", encoding="utf-8")]
++    assert len(info) == len(short) == len(ext), (len(info), len(short), len(ext))
++    assert all(s == e["prompt_en"] for s, e in zip(short, info)), "prompt files not aligned with VBench_full_info"
++
++    dims = sorted({d for e in info for d in e["dimension"]})
++    rng = random.Random(a.seed)
++    sel = set()
++    for dim in dims:  # fixed order + seed -> reproducible; reuse already-picked multi-dimension prompts
++        idx = [i for i, e in enumerate(info) if dim in e["dimension"]]
++        have = [i for i in idx if i in sel]
++        rest = [i for i in idx if i not in sel]
++        rng.shuffle(rest)
++        sel.update(rest[: max(0, a.k - len(have))])
++    # one video per unique short prompt (2 prompts appear twice in the suite with different dimensions)
++    by_prompt = collections.OrderedDict()
++    for i in sorted(sel):
++        by_prompt.setdefault(info[i]["prompt_en"], i)
++    prompts = []
++    for pid, (p, i) in enumerate(by_prompt.items()):
++        dimset = sorted({d for j, e in enumerate(info) if e["prompt_en"] == p and j in sel for d in e["dimension"]})
++        prompts.append(dict(id=pid, src_line=i, prompt_en=p, dimension=dimset, text=ext[i]))
++    keep = set(by_prompt)
++    subset = [e for e in info if e["prompt_en"] in keep]
++    cnt = collections.Counter(d for e in subset for d in e["dimension"])
++
++    out = Path(a.out_dir)
++    out.mkdir(parents=True, exist_ok=True)
++    (out / "prompts.json").write_text(json.dumps(dict(source="VBench all_dimension (+Self-Forcing extended)",
++                                                      k=a.k, seed=a.seed, prompts=prompts, long_ids=[]),
++                                                 indent=1, ensure_ascii=False))
++    (out / "full_info_subset.json").write_text(json.dumps(subset, indent=1, ensure_ascii=False))
++    print(f"{len(prompts)} prompts; per dimension: {dict(sorted(cnt.items()))}")
++    print(f"wrote {out/'prompts.json'} and {out/'full_info_subset.json'}")
++
++
++if __name__ == "__main__":
++    main()
+diff -ruN -x __pycache__ v12/scripts/s2_grid.py v13/scripts/s2_grid.py
+--- a/scripts/s2_grid.py	2026-11-20 15:59:42.796580194 -0600
++++ b/scripts/s2_grid.py	2026-11-20 16:50:57.106322923 -0600
+@@ -25,13 +25,13 @@
+ from dr import env  # noqa: E402
+ from dr.sim import Runner  # noqa: E402
+ from dr.stack import build, load_embeds, load_prompts, mem_report  # noqa: E402
+-from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set, opt_set, s13_set  # noqa: E402
++from dr.variants import parse, main_set, ablation_set, long_set, rv_set, d14_set, opt_set, s13_set, bench_set  # noqa: E402
+ from dr.videoio import save_mp4, save_json  # noqa: E402
+ 
+ 
+ def main():
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "opt", "s13", "none"], default="main")
++    ap.add_argument("--set", choices=["main", "ablate", "long", "rv", "d14", "opt", "s13", "bench", "none"], default="main")
+     ap.add_argument("--best", nargs="*", default=[])
+     ap.add_argument("--variants", nargs="*", default=[])
+     ap.add_argument("--prompts", default="runs/prompts.json")
+@@ -43,6 +43,7 @@
+     ap.add_argument("--layout", choices=["one", "split"], default="one")
+     ap.add_argument("--seed", type=int, default=0)
+     ap.add_argument("--save_drafts", action="store_true", help="also decode+save the draft stream videos")
++    ap.add_argument("--no_latents", action="store_true", help="do not save R/D latents (~8 MB per video)")
+     a = ap.parse_args()
+     env.setup()
+ 
+@@ -60,6 +61,8 @@
+         names = opt_set() + names
+     elif a.set == "s13":
+         names = s13_set() + names
++    elif a.set == "bench":
++        names = bench_set() + names
+     elif a.set == "long":
+         assert a.best, "--set long needs --best"
+         names = long_set(a.best) + names
+@@ -106,8 +109,9 @@
+         torch.cuda.synchronize()
+         dt = time.time() - t0
+         save_mp4(res["video"], out / "videos" / v.name / f"{pid:03d}.mp4")
+-        (out / "latents" / v.name).mkdir(parents=True, exist_ok=True)
+-        torch.save({"R": res["R"], "D": res["D"]}, out / "latents" / v.name / f"{pid:03d}.pt")
++        if not a.no_latents:
++            (out / "latents" / v.name).mkdir(parents=True, exist_ok=True)
++            torch.save({"R": res["R"], "D": res["D"]}, out / "latents" / v.name / f"{pid:03d}.pt")
+         if a.save_drafts and res["D"] is not None and v.kind in ("dr", "rv", "d14"):
+             from dr.sim import PixelStream
+             ps = PixelStream(vae)
+diff -ruN -x __pycache__ v12/scripts/s2_summarize.py v13/scripts/s2_summarize.py
+--- a/scripts/s2_summarize.py	2026-11-20 15:59:42.851855707 -0600
++++ b/scripts/s2_summarize.py	2026-11-20 16:50:57.106706895 -0600
+@@ -2,6 +2,7 @@
+ 
+ Pass rules (doc, thresholds adjustable):
+   1. quality retention  = (g - base13) / (base14 - base13) on VisionReward  >= --ret  (0.8)
++     (base14 = Krea native 4 steps + t=0 polish; "ret. vs 4-step" uses base14_nopol instead, shown only)
+   2. boundary warp ratio of g <= --bnd (1.1) x that of base14
+   3. dynamic degree of g >= base14's - --dd_tol (0.10)   [flow_mag ratio shown alongside]
+ All comparisons use the prompts every involved variant has finished (paired).
+@@ -98,7 +99,7 @@
+ 
+     # ----------------------------------------------------------- main table
+     lines.append("## Per-variant means\n")
+-    hdr = ["variant", "n", "VisionReward", "retention", "bnd ratio", "bnd/base14", "dyn deg", "flow mag",
++    hdr = ["variant", "n", "VisionReward", "retention", "ret. vs 4-step", "bnd ratio", "bnd/base14", "dyn deg", "flow mag",
+            "subj", "bg", "smooth", "aesth", "imaging", "‖R−D‖/‖D‖", "PASS"]
+     lines.append("| " + " | ".join(hdr) + " |")
+     lines.append("|" + "---|" * len(hdr))
+@@ -108,6 +109,8 @@
+         q = vmean(v, qkey, ps)
+         q13, q14 = vmean("base13", qkey, ps) if "base13" in by_v else None, vmean("base14", qkey, ps) if "base14" in by_v else None
+         ret = (q - q13) / (q14 - q13) if None not in (q, q13, q14) and abs(q14 - q13) > 1e-9 else None
++        q4 = vmean("base14_nopol", qkey, ps) if "base14_nopol" in by_v else None
++        ret4 = (q - q13) / (q4 - q13) if None not in (q, q13, q4) and abs(q4 - q13) > 1e-9 else None
+         br, br14 = vmean(v, "bratio", ps), vmean("base14", "bratio", ps) if "base14" in by_v else None
+         brr = br / br14 if None not in (br, br14) else None
+         dd, dd14 = vmean(v, "dynamic_degree", ps), vmean("base14", "dynamic_degree", ps) if "base14" in by_v else None
+@@ -121,7 +124,7 @@
+             ok = ret >= a.ret and brr <= a.bnd and dd >= dd14 - a.dd_tol
+         results[v] = dict(ret=ret, brr=brr, dd=dd, ok=ok, q=q)
+         lines.append("| " + " | ".join([
+-            f"`{v}`", str(len(ps)), fmt(q, 4), fmt(ret, 2), fmt(br), fmt(brr, 2), fmt(dd, 2),
++            f"`{v}`", str(len(ps)), fmt(q, 4), fmt(ret, 2), fmt(ret4, 2), fmt(br), fmt(brr, 2), fmt(dd, 2),
+             fmt(fm, 2) + (f" ({fm/fm14:.2f}×)" if fm and fm14 else ""),
+             *(fmt(vmean(v, k, ps)) for k in VB[:5]), fmt(vmean(v, "dr_rel_l2", ps)),
+             "ref (serial)" if serial else {True: "✅", False: "❌", None: ""}[ok]]) + " |")
+diff -ruN -x __pycache__ v12/scripts/s4_report.py v13/scripts/s4_report.py
+--- a/scripts/s4_report.py	1969-12-31 18:00:00.000000000 -0600
++++ b/scripts/s4_report.py	2026-11-20 16:50:57.107096118 -0600
+@@ -0,0 +1,96 @@
++"""Benchmark report for runs/vbench: VBench (standard, official Total/Quality/Semantic),
++VisionReward, boundary warp ratio, with retention against BOTH 14B baselines:
++  base14        Krea native, 4 steps + t=0 polish (5 forwards)
++  base14_nopol  plain 4 steps (4 forwards)
++
++  python scripts/s4_report.py --root runs/vbench
++Writes <root>/report.md
++"""
++import argparse
++import json
++from collections import defaultdict
++from pathlib import Path
++
++DIMS = ["subject_consistency", "background_consistency", "temporal_flickering", "motion_smoothness",
++        "dynamic_degree", "aesthetic_quality", "imaging_quality", "object_class", "multiple_objects",
++        "human_action", "color", "spatial_relationship", "scene", "appearance_style", "temporal_style",
++        "overall_consistency"]
++SHORT = dict(subject_consistency="subj", background_consistency="bg", temporal_flickering="flick",
++             motion_smoothness="smooth", dynamic_degree="dyn", aesthetic_quality="aesth", imaging_quality="img",
++             object_class="obj", multiple_objects="multi", human_action="action", color="color",
++             spatial_relationship="spatial", scene="scene", appearance_style="app.style",
++             temporal_style="tmp.style", overall_consistency="overall")
++
++
++def jl(paths):
++    out = []
++    for p in paths:
++        out += [json.loads(l) for l in Path(p).read_text().splitlines() if l.strip()]
++    return out
++
++
++def mean(xs):
++    xs = [x for x in xs if x is not None]
++    return sum(xs) / len(xs) if xs else None
++
++
++def f(x, nd=2, pct=False):
++    return "—" if x is None else (f"{100 * x:.{nd}f}" if pct else f"{x:.{nd}f}")
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--root", default="runs/vbench")
++    a = ap.parse_args()
++    root = Path(a.root)
++    m = root / "metrics"
++    vb = json.load(open(m / "vbench_std" / "scores.json")) if (m / "vbench_std" / "scores.json").exists() else {}
++    vr = defaultdict(dict)
++    for r in jl(sorted(m.glob("visionreward*.jsonl"))):
++        vr[r["variant"]][r["prompt"]] = r["score"]
++    br = defaultdict(dict)
++    for r in jl(sorted(m.glob("flow*.jsonl"))):
++        br[r["variant"]][r["prompt"]] = r["boundary_ratio"]
++    sec = defaultdict(list)
++    for fm in (root / "meta").glob("*/*.json"):
++        sec[fm.parent.name].append(json.load(open(fm)).get("sec"))
++    variants = sorted(set(vb) | set(vr) | set(br))
++    n_prompts = len(json.load(open(root / "prompts.json"))["prompts"])
++
++    def ret(v, base, key):
++        b13 = key("base13")
++        b, x = key(base), key(v)
++        return (x - b13) / (b - b13) if None not in (x, b, b13) and abs(b - b13) > 1e-9 else None
++    vbt = lambda v: vb.get(v, {}).get("total")
++    vrm = lambda v: mean(vr[v].values()) if vr.get(v) else None
++
++    L = [f"# Benchmark report — `{root}` ({n_prompts} VBench prompts, stratified, 1 sample each)\n",
++         "VBench scores are on a prompt subset (8 per dimension), so they are comparable *between rows* "
++         "but only roughly to leaderboard numbers (full suite, 5 samples).\n",
++         "## Main table\n",
++         "| variant | VBench Total | Quality | Semantic | VisionReward | ret. vs base14 (VR / VB) | "
++         "ret. vs 4-step (VR / VB) | bnd ratio | bnd / base14 | VR win vs base14 | sim sec/video |",
++         "|---|---|---|---|---|---|---|---|---|---|---|"]
++    for v in variants:
++        s = vb.get(v, {})
++        brv, br14 = mean(br[v].values()) if br.get(v) else None, mean(br["base14"].values()) if br.get("base14") else None
++        ps = [p for p in vr.get(v, {}) if p in vr.get("base14", {})]
++        win = sum(vr[v][p] > vr["base14"][p] for p in ps) / len(ps) if ps and v != "base14" else None
++        L.append("| " + " | ".join([
++            f"`{v}`", f(s.get("total"), pct=True), f(s.get("quality"), pct=True), f(s.get("semantic"), pct=True),
++            f(vrm(v), 4), f"{f(ret(v, 'base14', vrm))} / {f(ret(v, 'base14', vbt))}",
++            f"{f(ret(v, 'base14_nopol', vrm))} / {f(ret(v, 'base14_nopol', vbt))}",
++            f(brv, 3), f(brv / br14 if None not in (brv, br14) else None),
++            f(win), f(mean(sec.get(v, [])), 0)]) + " |")
++    L += ["\n## VBench dimensions (raw VBench units ×100)\n",
++          "| variant | " + " | ".join(SHORT[d] for d in DIMS) + " |", "|---|" + "---|" * len(DIMS)]
++    for v in variants:
++        dims = vb.get(v, {}).get("dims", {})
++        L.append("| " + " | ".join([f"`{v}`"] + [f(dims.get(d), 1, pct=True) for d in DIMS]) + " |")
++    (root / "report.md").write_text("\n".join(L) + "\n")
++    print("\n".join(L))
++    print(f"\nwrote {root/'report.md'}")
++
++
++if __name__ == "__main__":
++    main()
+diff -ruN -x __pycache__ v12/scripts/s4_vbench_std.py v13/scripts/s4_vbench_std.py
+--- a/scripts/s4_vbench_std.py	1969-12-31 18:00:00.000000000 -0600
++++ b/scripts/s4_vbench_std.py	2026-11-20 16:50:57.107082706 -0600
+@@ -0,0 +1,116 @@
++"""VBench standard mode (all 16 dimensions) on the stratified prompt subset, plus the official
++Quality / Semantic / Total aggregation (normalisation + weights from VBench scripts/constant.py).
++
++Run in the eval env (dreval).  The 4 GRiT dimensions (object_class, multiple_objects, color,
++spatial_relationship) need detectron2:
++  pip install 'git+https://github.com/facebookresearch/detectron2.git'
++Each (variant, dimension) is evaluated separately and cached, so a missing dependency only
++blanks that dimension and a rerun resumes.
++
++  python scripts/s4_vbench_std.py --root runs/vbench [--variants ...] [--dims ...]
++Writes <root>/metrics/vbench_std/<variant>__<dim>_eval_results.json and <root>/metrics/vbench_std/scores.json
++"""
++import argparse
++import json
++import os
++import sys
++import traceback
++from pathlib import Path
++
++# --- VBench scripts/constant.py (Vchitect/VBench master) ---------------------------------
++NORMALIZE = {
++    "subject_consistency": (0.1462, 1.0), "background_consistency": (0.2615, 1.0),
++    "temporal_flickering": (0.6293, 1.0), "motion_smoothness": (0.706, 0.9975),
++    "dynamic_degree": (0.0, 1.0), "aesthetic_quality": (0.0, 1.0), "imaging_quality": (0.0, 1.0),
++    "object_class": (0.0, 1.0), "multiple_objects": (0.0, 1.0), "human_action": (0.0, 1.0),
++    "color": (0.0, 1.0), "spatial_relationship": (0.0, 1.0), "scene": (0.0, 0.8222),
++    "appearance_style": (0.0009, 0.2855), "temporal_style": (0.0, 0.364), "overall_consistency": (0.0, 0.364)}
++WEIGHT = {k: (0.5 if k == "dynamic_degree" else 1.0) for k in NORMALIZE}
++QUALITY = ["subject_consistency", "background_consistency", "temporal_flickering", "motion_smoothness",
++           "aesthetic_quality", "imaging_quality", "dynamic_degree"]
++SEMANTIC = ["object_class", "multiple_objects", "human_action", "color", "spatial_relationship", "scene",
++            "appearance_style", "temporal_style", "overall_consistency"]
++Q_W, S_W = 4, 1
++
++
++def aggregate(raw):
++    """raw: dim -> mean score (VBench units). Returns normalised group scores (None if a dim is missing)."""
++    norm = {d: (raw[d] - lo) / (hi - lo) * WEIGHT[d] for d, (lo, hi) in NORMALIZE.items() if raw.get(d) is not None}
++
++    def group(ds):
++        if any(d not in norm for d in ds):
++            return None
++        return sum(norm[d] for d in ds) / sum(WEIGHT[d] for d in ds)
++    q, s = group(QUALITY), group(SEMANTIC)
++    tot = (q * Q_W + s * S_W) / (Q_W + S_W) if None not in (q, s) else None
++    return dict(quality=q, semantic=s, total=tot)
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--root", default="runs/vbench")
++    ap.add_argument("--variants", nargs="*", default=None)
++    ap.add_argument("--dims", nargs="*", default=QUALITY + SEMANTIC)
++    ap.add_argument("--device", default="cuda")
++    a = ap.parse_args()
++    import torch
++    from vbench import VBench
++
++    root = Path(a.root)
++    prompts = json.load(open(root / "prompts.json"))["prompts"]
++    full_info = str((root / "full_info_subset.json").resolve())
++    out = root / "metrics" / "vbench_std"
++    out.mkdir(parents=True, exist_ok=True)
++    variants = sorted(p.name for p in (root / "videos").iterdir() if p.is_dir())
++    if a.variants:
++        variants = [v for v in variants if v in a.variants]
++    bench = None
++    for v in variants:
++        # VBench standard naming: "<original short prompt>-<sample idx>.mp4"
++        link = root / "vbench_links" / v
++        link.mkdir(parents=True, exist_ok=True)
++        n = 0
++        for p in prompts:
++            src = (root / "videos" / v / f"{p['id']:03d}.mp4").resolve()
++            dst = link / f"{p['prompt_en']}-0.mp4"
++            if src.exists():
++                n += 1
++                if not dst.exists():
++                    os.symlink(src, dst)
++        if n < len(prompts):
++            print(f"[vbench_std] {v}: only {n}/{len(prompts)} videos -- skipped (finish generation first)")
++            continue
++        for dim in a.dims:
++            res = out / f"{v}__{dim}_eval_results.json"
++            if res.exists():
++                continue
++            print(f"[vbench_std] {v} / {dim}", flush=True)
++            if bench is None:
++                bench = VBench(torch.device(a.device), full_info, str(out))
++            try:
++                bench.evaluate(videos_path=str(link), name=f"{v}__{dim}", dimension_list=[dim],
++                               local=False, read_frame=False, mode="vbench_standard")
++            except Exception:
++                traceback.print_exc()
++                print(f"[vbench_std] {v} / {dim} FAILED (left blank; fix the dependency and rerun)")
++    # ---------------------------------------------------------------- aggregate everything on disk
++    scores = {}
++    for f in sorted(out.glob("*__*_eval_results.json")):
++        v, dim = f.name[: -len("_eval_results.json")].split("__", 1)
++        r = json.load(open(f))
++        if dim in r:
++            scores.setdefault(v, {"dims": {}})["dims"][dim] = float(r[dim][0])
++    for v, s in scores.items():
++        s.update(aggregate(s["dims"]))
++    (out / "scores.json").write_text(json.dumps(scores, indent=1))
++    hdr = ["variant", "Total", "Quality", "Semantic"] + QUALITY + SEMANTIC
++    print("| " + " | ".join(hdr) + " |\n|" + "---|" * len(hdr))
++    pct = lambda x: "—" if x is None else f"{100 * x:.2f}"
++    for v, s in scores.items():
++        print("| " + " | ".join([f"`{v}`", pct(s["total"]), pct(s["quality"]), pct(s["semantic"])]
++                                + [pct(s["dims"].get(d)) for d in QUALITY + SEMANTIC]) + " |")
++    print(f"wrote {out/'scores.json'}")
++
++
++if __name__ == "__main__":
++    main()
+diff -ruN -x __pycache__ v12/setup/install_eval.sh v13/setup/install_eval.sh
+--- a/setup/install_eval.sh	2026-11-20 15:59:42.852893666 -0600
++++ b/setup/install_eval.sh	2026-11-20 16:50:57.107400960 -0600
+@@ -16,6 +16,9 @@
+   pip install vbench pyiqa imageio imageio-ffmpeg "numpy<2"
+   pip install "setuptools<70"   # OpenAI CLIP (used by VBench/pyiqa) still imports pkg_resources.packaging
+   # VBench downloads its own weights (DINO, CLIP, AMT, RAFT, LAION aesthetic, MUSIQ) on first use
++  # full VBench (object_class / multiple_objects / color / spatial_relationship use GRiT -> detectron2)
++  pip install --no-build-isolation 'git+https://github.com/facebookresearch/detectron2.git' \
++    || echo "detectron2 failed: the 4 GRiT dimensions will be blank in s4_vbench_std.py"
+   python -c "import vbench, pyiqa, torchvision; print('dreval OK')"
+   conda deactivate
+ fi

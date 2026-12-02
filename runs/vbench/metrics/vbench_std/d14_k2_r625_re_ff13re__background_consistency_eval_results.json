@@ -1,0 +1,55 @@
+{
+    "background_consistency": [
+        0.9605064392089844,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/arch-0.mp4",
+                "video_results": 0.9760040283203125,
+                "video_sim": 78.080322265625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/bakery shop-0.mp4",
+                "video_results": 0.951910400390625,
+                "video_sim": 76.15283203125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/basement-0.mp4",
+                "video_results": 0.938916015625,
+                "video_sim": 75.11328125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/highway-0.mp4",
+                "video_results": 0.9807373046875,
+                "video_sim": 78.458984375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/junkyard-0.mp4",
+                "video_results": 0.9377960205078125,
+                "video_sim": 75.023681640625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/indoor library-0.mp4",
+                "video_results": 0.9737457275390625,
+                "video_sim": 77.899658203125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/office-0.mp4",
+                "video_results": 0.9537078857421875,
+                "video_sim": 76.296630859375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/waterfall-0.mp4",
+                "video_results": 0.971234130859375,
+                "video_sim": 77.69873046875,
+                "cnt_per_video": 80
+            }
+        ]
+    ]
+}

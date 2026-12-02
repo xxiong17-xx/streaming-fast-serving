@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 23,
+  "src_line": 250,
+  "prompt_en": "A person is counting money",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A close-up shot of a middle-aged man carefully counting a large pile of cash on a wooden table. He has a focused expression, running his fingers methodically through the bills. His face shows concentration, with slight creases forming around his eyes as he counts each dollar. The lighting is soft, casting gentle shadows on the table and highlighting the texture of the money. The background is blurred but shows a simple, modest home interior. The man continues to count the money steadily, occasionally glancing up as if checking for accuracy. Medium close-up, static shot."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.33380383253097534,
+   "mean_abs": 0.17333023250102997,
+   "cos": 0.9449570178985596
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3001619875431061,
+   "mean_abs": 0.2004685401916504,
+   "cos": 0.9547417163848877
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2801804840564728,
+   "mean_abs": 0.1889384686946869,
+   "cos": 0.9607591032981873
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.26875948905944824,
+   "mean_abs": 0.1832197904586792,
+   "cos": 0.9636883735656738
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2598363161087036,
+   "mean_abs": 0.1780526489019394,
+   "cos": 0.9661299586296082
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2680928707122803,
+   "mean_abs": 0.18236355483531952,
+   "cos": 0.9638717770576477
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.261055588722229,
+   "mean_abs": 0.17689932882785797,
+   "cos": 0.9657695889472961
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

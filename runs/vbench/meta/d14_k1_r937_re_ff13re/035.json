@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 35,
+  "src_line": 355,
+  "prompt_en": "a handbag",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A luxurious designer handbag in a close-up shot, showcasing its intricate details. The handbag is made of high-quality leather, with gold-tone hardware and a distinctive logo embossed on the front. It features a structured shape, multiple compartments, and a sleek handle. The camera focuses closely on the bag, capturing the smooth texture of the leather and the reflective shine of the hardware. The background is blurred, highlighting the focus on the handbag. Static shot."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.7359307408332825,
+   "mean_abs": 0.3583599030971527,
+   "cos": 0.7197898030281067
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.7639269828796387,
+   "mean_abs": 0.45700788497924805,
+   "cos": 0.7041952013969421
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.7539853453636169,
+   "mean_abs": 0.46613481640815735,
+   "cos": 0.7095359563827515
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.7457593083381653,
+   "mean_abs": 0.48321449756622314,
+   "cos": 0.7048148512840271
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.7269912362098694,
+   "mean_abs": 0.48962855339050293,
+   "cos": 0.7152042984962463
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6607341766357422,
+   "mean_abs": 0.46168994903564453,
+   "cos": 0.7618707418441772
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6389815211296082,
+   "mean_abs": 0.45357534289360046,
+   "cos": 0.7790990471839905
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.2,
+ "n_slices": 7,
+ "seed": 0
+}

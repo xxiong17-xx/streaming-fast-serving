@@ -1,0 +1,55 @@
+{
+    "multiple_objects": [
+        0.875,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a sports ball and a kite-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a boat and an airplane-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a bicycle and a car-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a fork and a potted plant-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a bowl and a remote-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/an orange and a clock-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/broccoli and a backpack-0.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a pizza and a tie-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            }
+        ]
+    ]
+}

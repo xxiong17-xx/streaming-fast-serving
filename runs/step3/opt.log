@@ -1,0 +1,31 @@
+[opt] WARNING: load average 43.3 -- timings will be inflated; run on an idle machine
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (3s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (5s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+[opt] vae {'dec3': 0.885, 'dec1': 0.295, 'dec2': 0.592, 'clone_cache': 0.006, 'enc': 0.054, 'x': 0.0, 'tae_dec3': 0.048, 'tae_dec1': 0.016, 'tae_dec1_wall': 0.016} {'dec_1plus2_shape_ok': True, 'dec_1plus2_maxdiff': 0.0, 'dec1_frames': 4}
+[opt] fwd {'dec3': 0.885, 'dec1': 0.295, 'dec2': 0.592, 'clone_cache': 0.006, 'enc': 0.054, 'x': 0.0, 'tae_dec3': 0.048, 'tae_dec1': 0.016, 'tae_dec1_wall': 0.016, 'write3': 1.519, 'c_l': 1.701, 'write1': 0.532, 'move2': 0.033, 'write13': 0.254, 'c_s': 0.294}
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (5s)
+[opt] dev0 memory with 14B copy: {'alloc_gib': 36.8, 'peak_gib': 40.28, 'reserved_gib': 39.59, 'total_gib': 47.4}
+[opt] piped {'serial_wall': 3.287, 'piped_wall': 1.779} {'dec_1plus2_shape_ok': True, 'dec_1plus2_maxdiff': 0.0, 'dec1_frames': 4, 'piped_maxdiff': 0.0, 'piped_rel': 0.0}
+
+| config | 14B chain (s) | GPU0 busy (s) | per slice (s) | vs Krea 1-GPU | vs 14B 2-GPU ideal |
+|---|---|---|---|---|---|
+| now | 5.86 | 1.49 | 5.86 | 1.87x | 0.79x |
+| A | 5.27 | 2.08 | 5.27 | 2.08x | 0.88x |
+| A+B | 4.32 | 2.08 | 4.32 | 2.54x | 1.07x |
+| A+F | 3.83 | 3.89 | 3.89 | 2.82x | 1.19x |
+| A+C+F | 3.55 | 3.05 | 3.55 | 3.09x | 1.30x |
+| C | 4.99 | 1.53 | 4.99 | 2.20x | 0.93x |
+baselines: {'krea_1gpu': 10.96, 'base14_1gpu': 9.26, 'base14_2gpu_ideal': 4.63}
+checks: {'dec_1plus2_shape_ok': True, 'dec_1plus2_maxdiff': 0.0, 'dec1_frames': 4, 'piped_maxdiff': 0.0, 'piped_rel': 0.0}
+wrote runs/step3/opt.json

@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 10,
+  "src_line": 117,
+  "prompt_en": "a bicycle and a car",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A serene morning scene featuring a bicycle and a car parked side by side on a quiet suburban street. The bicycle is a classic red model with a small basket attached to the front, while the car is a sleek modern sedan in silver. Both are parked under a row of tall trees with lush green leaves casting dappled shadows on the pavement. The background showcases a well-manicured lawn and a quaint house with a white picket fence. The camera captures a medium shot, focusing on the two vehicles in a static frame, emphasizing their contrasting styles and presence."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3273318409919739,
+   "mean_abs": 0.17513631284236908,
+   "cos": 0.9463133811950684
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2983442544937134,
+   "mean_abs": 0.20187240839004517,
+   "cos": 0.9550186395645142
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2799970507621765,
+   "mean_abs": 0.19143763184547424,
+   "cos": 0.9608026742935181
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2691853642463684,
+   "mean_abs": 0.18559737503528595,
+   "cos": 0.9638059139251709
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.25881993770599365,
+   "mean_abs": 0.17754220962524414,
+   "cos": 0.9664061665534973
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2543235421180725,
+   "mean_abs": 0.1748482584953308,
+   "cos": 0.9676074981689453
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.253368616104126,
+   "mean_abs": 0.17667871713638306,
+   "cos": 0.9678178429603577
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

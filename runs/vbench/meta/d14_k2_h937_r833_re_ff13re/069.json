@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 69,
+  "src_line": 727,
+  "prompt_en": "Pacific coast, carmel by the sea ocean and waves.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A serene Pacific coast scene featuring the picturesque town of Carmel-by-the-Sea. The video opens with a wide shot of the vast ocean, showcasing rolling waves crashing against the rocky shoreline. The camera then pans right, revealing the sandy beach dotted with seagulls and a few lone figures walking along the water's edge. In the background, the charming coastal architecture of Carmel-by-the-Sea can be seen, with quaint houses and colorful cottages lining the streets. The sky is a mix of soft pastel hues, reflecting the tranquility of the scene. The overall atmosphere is calm and peaceful, with a gentle breeze blowing over the waves."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.4827190041542053,
+   "mean_abs": 0.24497617781162262,
+   "cos": 0.8813341856002808
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.44162699580192566,
+   "mean_abs": 0.2896044850349426,
+   "cos": 0.8991562724113464
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.4204387366771698,
+   "mean_abs": 0.28148800134658813,
+   "cos": 0.9085336327552795
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.41818082332611084,
+   "mean_abs": 0.28087007999420166,
+   "cos": 0.9093506336212158
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.41849252581596375,
+   "mean_abs": 0.28115469217300415,
+   "cos": 0.9097064137458801
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.4214831292629242,
+   "mean_abs": 0.28184017539024353,
+   "cos": 0.9093151092529297
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.4243457615375519,
+   "mean_abs": 0.28716668486595154,
+   "cos": 0.9078532457351685
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.2,
+ "n_slices": 7,
+ "seed": 0
+}

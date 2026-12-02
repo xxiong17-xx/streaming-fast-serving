@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 27,
+  "src_line": 293,
+  "prompt_en": "a boat slowing down to stop",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A small wooden sailboat gradually slows down as it approaches a dock, with the water gently lapping against its sides. The boat's sails are partially furled, and the crew, consisting of two people, are adjusting the ropes and preparing to moor the vessel. The sun is setting, casting a warm golden glow over the scene, reflecting off the calm waters. The background shows a picturesque harbor with other boats at anchor and distant buildings. The camera captures the motion of the boat decelerating smoothly from a moving shot to a static scene as it comes to a halt. Medium shot focusing on the boat and immediate surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3795120418071747,
+   "mean_abs": 0.20699556171894073,
+   "cos": 0.9288718700408936
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.33484020829200745,
+   "mean_abs": 0.23015999794006348,
+   "cos": 0.9436109662055969
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.31033098697662354,
+   "mean_abs": 0.21979625523090363,
+   "cos": 0.9516104459762573
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2937617897987366,
+   "mean_abs": 0.21309542655944824,
+   "cos": 0.95699542760849
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.27903375029563904,
+   "mean_abs": 0.20516803860664368,
+   "cos": 0.9611213207244873
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.27704769372940063,
+   "mean_abs": 0.20310543477535248,
+   "cos": 0.9618884921073914
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.27814000844955444,
+   "mean_abs": 0.19837942719459534,
+   "cos": 0.9616965651512146
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 51.9,
+ "n_slices": 7,
+ "seed": 0
+}

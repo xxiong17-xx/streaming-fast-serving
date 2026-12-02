@@ -1,0 +1,24 @@
+{
+ "variant": {
+  "name": "base13",
+  "kind": "base13",
+  "ctx": "B",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": true,
+  "exact_test": false
+ },
+ "slice_stats": [],
+ "forwards": {
+  "e13": {
+   "denoise": 28,
+   "prefill": 6
+  },
+  "e14": {}
+ },
+ "n_reencode": 0,
+ "sec": 16.6
+}

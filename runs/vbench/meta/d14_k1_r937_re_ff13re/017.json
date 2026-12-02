@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 17,
+  "src_line": 179,
+  "prompt_en": "A person is laughing",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A joyful person is laughing heartily, with a broad smile and crinkled eyes, conveying pure happiness. They are standing upright with arms spread wide, as if embracing the world around them. The scene is set outdoors in a sunny park, surrounded by lush greenery and blooming flowers. The background includes a clear blue sky with fluffy clouds, adding to the cheerful atmosphere. Medium shot capturing the full body of the person, focusing on their animated facial expressions and gestures."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5829435586929321,
+   "mean_abs": 0.36944580078125,
+   "cos": 0.8258727192878723
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.5592118501663208,
+   "mean_abs": 0.4696653187274933,
+   "cos": 0.8394021987915039
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.5574977397918701,
+   "mean_abs": 0.46327030658721924,
+   "cos": 0.8462663888931274
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.5781698226928711,
+   "mean_abs": 0.47121936082839966,
+   "cos": 0.8396773338317871
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.627590000629425,
+   "mean_abs": 0.5002829432487488,
+   "cos": 0.813880980014801
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6210004687309265,
+   "mean_abs": 0.4933076798915863,
+   "cos": 0.8107610940933228
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6136587262153625,
+   "mean_abs": 0.4856429696083069,
+   "cos": 0.8123441338539124
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.1,
+ "n_slices": 7,
+ "seed": 0
+}

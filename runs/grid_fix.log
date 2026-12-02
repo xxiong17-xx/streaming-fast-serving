@@ -1,0 +1,27 @@
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[grid] 4 variants x 3 prompts, shard 0/1: 12 pairs, 12 to run: ['d14_k2_r625_re_ff13re', 'd14_k2_r400_re_ff13re', 'd14_k2_r250_re_ff13re', 'd14_k2_r400_re_ff13re_sn']
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (3s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (5s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+[grid] memory after load: {'alloc_gib': 6.11, 'peak_gib': 6.38, 'reserved_gib': 6.99, 'total_gib': 47.4}
+[grid] 1/12 d14_k2_r625_re_ff13re    p000   49.3s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 9 min
+[grid] 2/12 d14_k2_r400_re_ff13re    p000   49.7s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 8 min
+[grid] 3/12 d14_k2_r250_re_ff13re    p000   49.8s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 8 min
+[grid] 4/12 d14_k2_r400_re_ff13re_sn p000   50.0s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 7 min
+[grid] 5/12 d14_k2_r625_re_ff13re    p001   50.1s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 6 min
+[grid] 6/12 d14_k2_r400_re_ff13re    p001   50.2s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 5 min
+[grid] 7/12 d14_k2_r250_re_ff13re    p001   50.1s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 4 min
+[grid] 8/12 d14_k2_r400_re_ff13re_sn p001   50.2s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 3 min
+[grid] 9/12 d14_k2_r625_re_ff13re    p002   50.1s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 3 min
+[grid] 10/12 d14_k2_r400_re_ff13re    p002   50.2s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 2 min
+[grid] 11/12 d14_k2_r250_re_ff13re    p002   50.2s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 1 min
+[grid] 12/12 d14_k2_r400_re_ff13re_sn p002   50.2s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 0 min
+[grid] done; peak memory: {'alloc_gib': 6.23, 'peak_gib': 13.69, 'reserved_gib': 15.7, 'total_gib': 47.4}

@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 34,
+  "src_line": 339,
+  "prompt_en": "a fire hydrant",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A detailed, realistic depiction of a classic red fire hydrant set against a quiet suburban street background. The fire hydrant stands tall with visible nuts and bolts, indicating its functional purpose. A small patch of grass and a few scattered pebbles surround the base. The hydrant is in good condition with no signs of rust or damage. The scene is early morning, with soft sunlight casting gentle shadows. Wide shot, static camera, capturing the hydrant as the focal point."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3449418246746063,
+   "mean_abs": 0.1773485243320465,
+   "cos": 0.9415788650512695
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.31020405888557434,
+   "mean_abs": 0.20340509712696075,
+   "cos": 0.9517202973365784
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2993466258049011,
+   "mean_abs": 0.1981397122144699,
+   "cos": 0.9552622437477112
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.29580435156822205,
+   "mean_abs": 0.1955655962228775,
+   "cos": 0.9565222859382629
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.29776984453201294,
+   "mean_abs": 0.19537115097045898,
+   "cos": 0.9559478759765625
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.30452674627304077,
+   "mean_abs": 0.1943395882844925,
+   "cos": 0.953711211681366
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3098427951335907,
+   "mean_abs": 0.19417963922023773,
+   "cos": 0.9522149562835693
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

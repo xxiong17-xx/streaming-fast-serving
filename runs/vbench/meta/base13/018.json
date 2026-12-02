@@ -1,0 +1,42 @@
+{
+ "prompt": {
+  "id": 18,
+  "src_line": 180,
+  "prompt_en": "A person is digging",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A person is digging in a sunny, rural field. They are wearing a brown work jacket, blue jeans, and a straw hat to protect themselves from the sun. Their face is covered with sweat, and they have a determined look as they focus intently on the task. The person uses a shovel with strong, repetitive motions, throwing dirt to the side. The field has tall grass and scattered wildflowers in the background. The scene is captured in a mid-shot, focusing on the person's upper body and the immediate area where they are digging. The camera remains static to highlight the continuous action of digging."
+ },
+ "variant": {
+  "name": "base13",
+  "kind": "base13",
+  "ctx": "B",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": true,
+  "k14": 0,
+  "cache_t": 0,
+  "dec_draft": false,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [],
+ "forwards": {
+  "e13": {
+   "denoise": 28,
+   "prefill": 6
+  },
+  "e14": {}
+ },
+ "n_reencode": 0,
+ "sec": 16.1,
+ "n_slices": 7,
+ "seed": 0
+}

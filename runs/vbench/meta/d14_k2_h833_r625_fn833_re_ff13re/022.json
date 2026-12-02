@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 22,
+  "src_line": 227,
+  "prompt_en": "A person is crawling baby",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A close-up of a baby crawling on a soft, carpeted floor. The baby is on all fours, with chubby arms and legs pushing and pulling themselves forward. They have a curious expression, with their head tilted upwards as they explore their surroundings. The baby is dressed in a bright, colorful onesie. The camera remains static, focusing solely on the baby's movements and facial expressions, capturing each small step and moment of discovery."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27377551794052124,
+   "mean_abs": 0.15316782891750336,
+   "cos": 0.9626938104629517
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.25040721893310547,
+   "mean_abs": 0.18187695741653442,
+   "cos": 0.9684876203536987
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23432552814483643,
+   "mean_abs": 0.17337346076965332,
+   "cos": 0.9724193215370178
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.22670917212963104,
+   "mean_abs": 0.1676611453294754,
+   "cos": 0.9743689298629761
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.22199572622776031,
+   "mean_abs": 0.16327734291553497,
+   "cos": 0.9757319092750549
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21710912883281708,
+   "mean_abs": 0.15998362004756927,
+   "cos": 0.9764938354492188
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2213044911623001,
+   "mean_abs": 0.16204221546649933,
+   "cos": 0.9754580855369568
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

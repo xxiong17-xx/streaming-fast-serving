@@ -1,0 +1,82 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.27900460362434387,
+   "mean_abs": 0.15187270939350128,
+   "cos": 0.9611600637435913
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22778382897377014,
+   "mean_abs": 0.16415682435035706,
+   "cos": 0.9739857912063599
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.21565629541873932,
+   "mean_abs": 0.16081483662128448,
+   "cos": 0.976703941822052
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2102782130241394,
+   "mean_abs": 0.15788327157497406,
+   "cos": 0.9778237342834473
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21175280213356018,
+   "mean_abs": 0.15797853469848633,
+   "cos": 0.9775084257125854
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21091894805431366,
+   "mean_abs": 0.1561567187309265,
+   "cos": 0.9776989221572876
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2176617532968521,
+   "mean_abs": 0.15675725042819977,
+   "cos": 0.9763494729995728
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 49.8,
+ "n_slices": 7,
+ "seed": 0
+}

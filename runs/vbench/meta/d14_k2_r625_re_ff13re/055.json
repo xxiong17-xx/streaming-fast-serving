@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 55,
+  "src_line": 580,
+  "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, animated style",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "Animated style, snow-covered rocky mountain peaks surrounding deep, shadow-filled canyons. The canyons twist and bend through the high-elevated terrain. Snow blankets the rugged rocks and cliffs, creating a serene yet dramatic landscape. The peaks tower above, casting long shadows into the winding canyons below. A sweeping camera movement captures the vastness and intricate details of the mountainous terrain from a high aerial perspective."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.31766656041145325,
+   "mean_abs": 0.18011149764060974,
+   "cos": 0.9496436715126038
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2819649875164032,
+   "mean_abs": 0.19356796145439148,
+   "cos": 0.9601107835769653
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2759905159473419,
+   "mean_abs": 0.18300926685333252,
+   "cos": 0.9615675210952759
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2803533673286438,
+   "mean_abs": 0.18021541833877563,
+   "cos": 0.9603096842765808
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2846728265285492,
+   "mean_abs": 0.17914018034934998,
+   "cos": 0.9591740965843201
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.28614911437034607,
+   "mean_abs": 0.17841780185699463,
+   "cos": 0.9586090445518494
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2909189462661743,
+   "mean_abs": 0.17828845977783203,
+   "cos": 0.9570553302764893
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

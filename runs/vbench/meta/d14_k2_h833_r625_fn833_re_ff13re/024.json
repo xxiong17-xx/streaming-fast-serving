@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 24,
+  "src_line": 271,
+  "prompt_en": "a car accelerating to gain speed",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A sleek, modern sports car accelerating rapidly down a straight, empty road, gaining speed with each passing second. The car's engine roars as it speeds up, tires leaving occasional smoke trails on the asphalt. The exterior of the car is a shiny metallic silver with minimalistic design elements. The background showcases a scenic countryside with rolling hills and a clear blue sky. The camera follows the car from a slight distance, capturing the intense acceleration and speed from a dynamic tracking shot."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2697256803512573,
+   "mean_abs": 0.14266134798526764,
+   "cos": 0.9636163115501404
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2499263435602188,
+   "mean_abs": 0.17214243113994598,
+   "cos": 0.968532919883728
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.23024660348892212,
+   "mean_abs": 0.16507895290851593,
+   "cos": 0.9734811186790466
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.22151759266853333,
+   "mean_abs": 0.16365690529346466,
+   "cos": 0.9754436016082764
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21810725331306458,
+   "mean_abs": 0.1643650382757187,
+   "cos": 0.9763253331184387
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21248391270637512,
+   "mean_abs": 0.16041810810565948,
+   "cos": 0.9774805307388306
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.20317751169204712,
+   "mean_abs": 0.15647703409194946,
+   "cos": 0.9795339107513428
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

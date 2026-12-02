@@ -1,0 +1,86 @@
+{
+ "prompt": {
+  "id": 39,
+  "src_line": 375,
+  "prompt_en": "a banana",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A single ripe banana lying on a wooden kitchen countertop. The banana has a bright yellow peel with brown spots indicating it is just starting to become overripe. It is positioned lengthwise with its curved shape fully visible. In the background, there are subtle shadows cast from an unseen light source, adding depth to the scene. The banana is still, but the prompt emphasizes the natural texture and color of the fruit. Medium close-up shot focusing on the banana."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999871253967285
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999902248382568
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.99998939037323
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999873042106628
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999866485595703
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999860525131226
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999858140945435
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.1,
+ "n_slices": 7,
+ "seed": 0
+}

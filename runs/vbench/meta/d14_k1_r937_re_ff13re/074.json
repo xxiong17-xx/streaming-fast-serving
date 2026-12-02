@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 74,
+  "src_line": 786,
+  "prompt_en": "basement",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A dimly lit basement interior with exposed brick walls and pipes running along the ceiling. The space is cluttered with old furniture, boxes, and various household items scattered around. A flickering fluorescent light casts eerie shadows across the room. The floor is covered with a mix of tiles and exposed concrete, adding to the gloomy atmosphere. The camera captures the entire room in a wide shot, focusing on the messiness and the general desolate feel of the basement."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5936137437820435,
+   "mean_abs": 0.3588446080684662,
+   "cos": 0.8119387030601501
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.5617011785507202,
+   "mean_abs": 0.4594971835613251,
+   "cos": 0.8303802609443665
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.550592303276062,
+   "mean_abs": 0.45815274119377136,
+   "cos": 0.8389531970024109
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.5578362941741943,
+   "mean_abs": 0.4561178684234619,
+   "cos": 0.8385178446769714
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.5760744214057922,
+   "mean_abs": 0.4587585926055908,
+   "cos": 0.832952082157135
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6150388717651367,
+   "mean_abs": 0.4770864248275757,
+   "cos": 0.8104091882705688
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6317058801651001,
+   "mean_abs": 0.4674125909805298,
+   "cos": 0.7986526489257812
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.3,
+ "n_slices": 7,
+ "seed": 0
+}

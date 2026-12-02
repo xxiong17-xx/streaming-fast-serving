@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 11,
+  "src_line": 132,
+  "prompt_en": "a fork and a potted plant",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A close-up shot of a shiny silver fork next to a potted plant with lush green leaves. The fork lies flat on a wooden table, reflecting subtle light, while the plant sits in a small ceramic pot with soil visible at the top. The leaves of the plant are arranged naturally, some hanging over the edge of the pot, adding a touch of life to the still scene. The background is blurred, focusing attention on the objects in the foreground. The scene is static, capturing the everyday simplicity of a fork and plant together on a tabletop."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.6762102842330933,
+   "mean_abs": 0.3573080599308014,
+   "cos": 0.7614108324050903
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6795942187309265,
+   "mean_abs": 0.4687553644180298,
+   "cos": 0.7535139322280884
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6577978730201721,
+   "mean_abs": 0.46156537532806396,
+   "cos": 0.7730053663253784
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6424142122268677,
+   "mean_abs": 0.4623919725418091,
+   "cos": 0.7897512912750244
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.6399304866790771,
+   "mean_abs": 0.473747581243515,
+   "cos": 0.7936792969703674
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6263024806976318,
+   "mean_abs": 0.4722529351711273,
+   "cos": 0.8056820631027222
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.632481038570404,
+   "mean_abs": 0.4885586202144623,
+   "cos": 0.8015530705451965
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.1,
+ "n_slices": 7,
+ "seed": 0
+}

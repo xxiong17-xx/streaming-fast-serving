@@ -1,0 +1,42 @@
+{
+ "prompt": {
+  "id": 6,
+  "src_line": 59,
+  "prompt_en": "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene scene featuring several Art Deco lampposts lined up along a quiet street at dusk. Each lamppost is adorned with intricate geometric patterns and features frosted glass shades, casting a soft, warm glow. The lampposts create a sense of vintage glamour and elegance against a backdrop of blurred, early evening cityscape with muted tones of blue and orange. The camera remains static, capturing the timeless beauty of the lampposts in medium shot."
+ },
+ "variant": {
+  "name": "base13",
+  "kind": "base13",
+  "ctx": "B",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": true,
+  "k14": 0,
+  "cache_t": 0,
+  "dec_draft": false,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [],
+ "forwards": {
+  "e13": {
+   "denoise": 28,
+   "prefill": 6
+  },
+  "e14": {}
+ },
+ "n_reencode": 0,
+ "sec": 16.0,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 13,
+  "src_line": 139,
+  "prompt_en": "an orange and a clock",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.13756197690963745,
+   "mean_abs": 0.08033831417560577,
+   "cos": 0.990612268447876
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.1151251494884491,
+   "mean_abs": 0.08652041107416153,
+   "cos": 0.9933634996414185
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.10803002864122391,
+   "mean_abs": 0.08284931629896164,
+   "cos": 0.9941854476928711
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.10343388468027115,
+   "mean_abs": 0.07976486533880234,
+   "cos": 0.9946674704551697
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.10012433677911758,
+   "mean_abs": 0.07801885902881622,
+   "cos": 0.9950008392333984
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.09826646000146866,
+   "mean_abs": 0.07704569399356842,
+   "cos": 0.9951829314231873
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.09833285212516785,
+   "mean_abs": 0.07662491500377655,
+   "cos": 0.9951680302619934
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

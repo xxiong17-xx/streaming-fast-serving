@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 26,
+  "src_line": 289,
+  "prompt_en": "a truck stuck in traffic during rush hour",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.28905102610588074,
+   "mean_abs": 0.16727511584758759,
+   "cos": 0.9583999514579773
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2661631405353546,
+   "mean_abs": 0.19920462369918823,
+   "cos": 0.9645088911056519
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2512812614440918,
+   "mean_abs": 0.192100390791893,
+   "cos": 0.9687538743019104
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2463756948709488,
+   "mean_abs": 0.1903398036956787,
+   "cos": 0.9700566530227661
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.24118292331695557,
+   "mean_abs": 0.18565838038921356,
+   "cos": 0.9715039730072021
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.24043509364128113,
+   "mean_abs": 0.1820240616798401,
+   "cos": 0.971457839012146
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2386968731880188,
+   "mean_abs": 0.18177232146263123,
+   "cos": 0.972038984298706
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

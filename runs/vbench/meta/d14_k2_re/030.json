@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 30,
+  "src_line": 313,
+  "prompt_en": "a cow bending down to drink water from a river",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A serene countryside scene featuring a large brown cow bending down to drink water from a gently flowing river. The cow has a calm and content expression, with its head lowered towards the water. The river is clear, reflecting the surrounding greenery and the cloudy sky above. The landscape includes lush grasslands, tall trees, and a few distant hills creating a peaceful backdrop. The cow’s fur is soft and well-groomed, and its posture is relaxed as it drinks. The scene is captured in a medium close-up shot, focusing on the cow and the river, with minimal camera movement to maintain tranquility."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999984622001648
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999889135360718
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999988853931427
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.99998939037323
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999898672103882
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999902844429016
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999886155128479
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.2,
+ "n_slices": 7,
+ "seed": 0
+}

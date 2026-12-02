@@ -1,0 +1,86 @@
+{
+ "prompt": {
+  "id": 36,
+  "src_line": 365,
+  "prompt_en": "a skateboard",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A vibrant, action-packed scene featuring a young, athletic teenager performing an impressive skateboarding trick. The skateboarder is mid-air, doing a kickflip, with their legs extended and arms outstretched for balance. They wear a black hoodie with white graphics, baggy jeans, and sneakers. The skateboard is brightly colored with a mix of neon green and orange. The urban setting includes a concrete skate park with graffiti-covered walls and spectators cheering on the sides. The camera captures the skateboarder from a dynamic angle, following the arc of the jump as they soar through the air. Medium shot focusing on the skateboarder and the immediate surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999837875366211
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999989926815033
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999881982803345
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999874234199524
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999885559082031
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999898076057434
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999894499778748
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.1,
+ "n_slices": 7,
+ "seed": 0
+}

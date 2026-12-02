@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 33,
+  "src_line": 335,
+  "prompt_en": "a train",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A detailed and realistic animation of a steam locomotive pulling a series of passenger cars through a scenic countryside. The train is depicted in vibrant colors with intricate details on the engine and cars, including smoke billowing from the stack and wheels turning smoothly. The landscape includes rolling hills, lush green forests, and small villages in the distance. The camera follows the train as it moves, capturing the dynamic motion and detailing the interactions between the train and the surrounding environment. Wide shot to showcase the entire train and its surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.34394097328186035,
+   "mean_abs": 0.18086060881614685,
+   "cos": 0.940581738948822
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3016546964645386,
+   "mean_abs": 0.20196689665317535,
+   "cos": 0.9537353515625
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.27827244997024536,
+   "mean_abs": 0.19629088044166565,
+   "cos": 0.9606513977050781
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2611200511455536,
+   "mean_abs": 0.19180235266685486,
+   "cos": 0.9654161334037781
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2485254555940628,
+   "mean_abs": 0.18646226823329926,
+   "cos": 0.9687994122505188
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.24251405894756317,
+   "mean_abs": 0.18390287458896637,
+   "cos": 0.970363438129425
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24066804349422455,
+   "mean_abs": 0.18265146017074585,
+   "cos": 0.970829963684082
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

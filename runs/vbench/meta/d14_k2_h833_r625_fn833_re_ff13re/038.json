@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 38,
+  "src_line": 370,
+  "prompt_en": "a cup",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A detailed close-up of a ceramic coffee cup, with a warm, golden-brown liquid inside, steam gently rising from the surface. The cup has a classic handle and a smooth, matte finish. The background is softly blurred, with hints of a cozy wooden table and a few scattered items like a spoon and sugar bowl. The camera focuses on the intricate patterns formed by the coffee swirls, capturing the rich aroma and warmth of the beverage. Close-up shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.22647960484027863,
+   "mean_abs": 0.12200300395488739,
+   "cos": 0.9743708968162537
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2112559974193573,
+   "mean_abs": 0.14874199032783508,
+   "cos": 0.9774560332298279
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1955917775630951,
+   "mean_abs": 0.14324188232421875,
+   "cos": 0.9807432293891907
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.19123810529708862,
+   "mean_abs": 0.14361396431922913,
+   "cos": 0.9816814661026001
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.19159607589244843,
+   "mean_abs": 0.14645187556743622,
+   "cos": 0.9816796779632568
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.18727460503578186,
+   "mean_abs": 0.14614902436733246,
+   "cos": 0.9825446605682373
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.18698273599147797,
+   "mean_abs": 0.14579078555107117,
+   "cos": 0.9825909733772278
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

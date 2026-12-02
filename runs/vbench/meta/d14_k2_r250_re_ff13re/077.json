@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 77,
+  "src_line": 824,
+  "prompt_en": "indoor library",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "An indoor library scene in a warm and inviting atmosphere. The room is filled with tall wooden bookshelves reaching up to the ceiling, overflowing with books of various sizes and colors. Soft ambient lighting from antique lamps creates a cozy ambiance. A large wooden desk sits near a window, covered with a few scattered books, a quill pen, and a candle. The walls are adorned with vintage posters and framed prints. In the center of the room, a comfortable reading nook with plush armchairs and a small table invites visitors to relax and read. The floor is carpeted with a rich, deep brown rug. Static wide shot capturing the entire library interior."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.16984446346759796,
+   "mean_abs": 0.09520434588193893,
+   "cos": 0.9856793880462646
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.13498246669769287,
+   "mean_abs": 0.0936247855424881,
+   "cos": 0.9908724427223206
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1255292445421219,
+   "mean_abs": 0.08459428697824478,
+   "cos": 0.9921244382858276
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.12421592324972153,
+   "mean_abs": 0.08225110173225403,
+   "cos": 0.9922845363616943
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.12434481084346771,
+   "mean_abs": 0.08127894252538681,
+   "cos": 0.9922634959220886
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.12411189079284668,
+   "mean_abs": 0.08076871931552887,
+   "cos": 0.9922882318496704
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.12355908006429672,
+   "mean_abs": 0.08092250674962997,
+   "cos": 0.9923536777496338
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

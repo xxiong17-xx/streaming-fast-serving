@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 31,
+  "src_line": 321,
+  "prompt_en": "a bear climbing a tree",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.4016839861869812,
+   "mean_abs": 0.19890668988227844,
+   "cos": 0.9193971157073975
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3463872969150543,
+   "mean_abs": 0.21941202878952026,
+   "cos": 0.9394354820251465
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.34007126092910767,
+   "mean_abs": 0.21539045870304108,
+   "cos": 0.9416279196739197
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.3410423696041107,
+   "mean_abs": 0.21263845264911652,
+   "cos": 0.9409463405609131
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.3504215478897095,
+   "mean_abs": 0.21944251656532288,
+   "cos": 0.9376538991928101
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.35132279992103577,
+   "mean_abs": 0.22072887420654297,
+   "cos": 0.9371013641357422
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3570162057876587,
+   "mean_abs": 0.22272805869579315,
+   "cos": 0.9348185658454895
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 51.9,
+ "n_slices": 7,
+ "seed": 0
+}

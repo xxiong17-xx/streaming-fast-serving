@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 7,
+  "src_line": 68,
+  "prompt_en": "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene scene of an old wooden park bench under the shade of a solitary oak tree. The bench is weathered, with slight cracks and faded paint, inviting viewers to imagine a peaceful afternoon. The oak tree stands tall with broad leaves providing ample shade, and its trunk is sturdy and gnarled. Soft dappled sunlight filters through the leaves, casting gentle shadows on the ground. The background features a gently rolling green lawn dotted with wildflowers, and a clear blue sky overhead. The scene is static, capturing the tranquility of nature and solitude. Medium shot focusing on the bench and the base of the tree."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3103642463684082,
+   "mean_abs": 0.1900620013475418,
+   "cos": 0.951501190662384
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27450650930404663,
+   "mean_abs": 0.21191787719726562,
+   "cos": 0.9619590640068054
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.26185688376426697,
+   "mean_abs": 0.20107033848762512,
+   "cos": 0.9656858444213867
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2589018642902374,
+   "mean_abs": 0.1982233226299286,
+   "cos": 0.9667729139328003
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.25690165162086487,
+   "mean_abs": 0.19650229811668396,
+   "cos": 0.967079758644104
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.25770458579063416,
+   "mean_abs": 0.1972445696592331,
+   "cos": 0.9668967127799988
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2587032914161682,
+   "mean_abs": 0.1971205770969391,
+   "cos": 0.9667173624038696
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

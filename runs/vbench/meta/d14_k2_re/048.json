@@ -1,0 +1,86 @@
+{
+ "prompt": {
+  "id": 48,
+  "src_line": 511,
+  "prompt_en": "a shark is swimming in the ocean, Van Gogh style",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "A great white shark is swimming gracefully through the vast ocean, inspired by Vincent van Gogh's distinctive post-impressionist style. The shark's sleek body, covered in smooth, iridescent scales, glimmers under the sun's rays as it cuts through the water. The ocean is filled with swirling blues and greens, capturing the essence of Van Gogh's turbulent brushstrokes. The background showcases a vibrant, starry night sky with swirling patterns and bright stars, contrasting beautifully with the deep blue sea. The scene is dynamic, with the shark moving forward, emphasizing its fluid motion. Medium shot, capturing the shark from the side, showcasing both the shark and the dramatic ocean backdrop."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999987781047821
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999987006187439
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999892711639404
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999879002571106
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999880194664001
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999884963035583
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999878406524658
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.1,
+ "n_slices": 7,
+ "seed": 0
+}

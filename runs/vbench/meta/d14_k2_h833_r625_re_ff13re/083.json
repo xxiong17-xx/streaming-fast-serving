@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 83,
+  "src_line": 901,
+  "prompt_en": "a hair drier on the right of a toothbrush, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A front view of a toothbrush on the left and a hair dryer on the right. Both items are placed on a clean, white countertop, creating a neat and organized arrangement. The toothbrush has a sleek, modern design with soft bristles, while the hair dryer is a compact, contemporary model with a metallic finish. The background is a simple, neutral wall with minimal clutter. The scene is captured in a static shot, emphasizing the symmetry and proximity of the two household items. Front view, close-up."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.17586453258991241,
+   "mean_abs": 0.10100414603948593,
+   "cos": 0.9844653010368347
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.15190927684307098,
+   "mean_abs": 0.11679565906524658,
+   "cos": 0.9883716106414795
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.14603666961193085,
+   "mean_abs": 0.11221511662006378,
+   "cos": 0.9892548322677612
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.1431407928466797,
+   "mean_abs": 0.10796420276165009,
+   "cos": 0.9896894693374634
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.14139768481254578,
+   "mean_abs": 0.10624897480010986,
+   "cos": 0.9899380207061768
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1422463059425354,
+   "mean_abs": 0.10753636807203293,
+   "cos": 0.9898141622543335
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.14471086859703064,
+   "mean_abs": 0.10900964587926865,
+   "cos": 0.9894620776176453
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

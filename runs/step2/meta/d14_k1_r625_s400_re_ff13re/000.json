@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 0,
+  "src_line": 737,
+  "cat": "slow",
+  "keywords": "gentle,gently,peaceful,slowly",
+  "text": "A single ice cube, pristine and clear, is placed in a warm drink, creating a cozy and inviting scene. As the ice cube slowly melts, it sends gentle ripples through the liquid, causing tiny waves to spread outwards. The background shows a warm, amber-colored liquid, with hints of steam rising gently. The camera captures a close-up view, emphasizing the subtle transformation and the delicate movement of the ripples. The overall atmosphere is peaceful and comforting, with a soft focus on the melting ice cube."
+ },
+ "variant": {
+  "name": "d14_k1_r625_s400_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   400
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3056993782520294,
+   "mean_abs": 0.1698848009109497,
+   "cos": 0.9532727003097534
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2894629240036011,
+   "mean_abs": 0.20899121463298798,
+   "cos": 0.9577599167823792
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2580474615097046,
+   "mean_abs": 0.19501030445098877,
+   "cos": 0.9665610194206238
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.24645499885082245,
+   "mean_abs": 0.19485227763652802,
+   "cos": 0.9693320989608765
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.24078159034252167,
+   "mean_abs": 0.19656138122081757,
+   "cos": 0.9706389307975769
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2440907210111618,
+   "mean_abs": 0.20156949758529663,
+   "cos": 0.9698246717453003
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24414758384227753,
+   "mean_abs": 0.20152412354946136,
+   "cos": 0.9698153138160706
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 39.5,
+ "n_slices": 7,
+ "seed": 0
+}

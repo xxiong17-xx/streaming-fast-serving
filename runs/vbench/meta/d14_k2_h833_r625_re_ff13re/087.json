@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 87,
+  "src_line": 925,
+  "prompt_en": "an orange on the bottom of a carrot, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A close-up front view of an orange placed at the bottom of a carrot. The orange is bright and round, with a smooth surface and vibrant color. The carrot is long and slender, with a rich orange hue and a slightly tapered end. The orange sits prominently below the carrot, creating a playful and contrasting composition. Ensure the background is clean and minimal to focus attention on the two fruits. The scene should be static, emphasizing the arrangement of the objects."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.17890207469463348,
+   "mean_abs": 0.12664344906806946,
+   "cos": 0.9839165210723877
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.16201087832450867,
+   "mean_abs": 0.14950847625732422,
+   "cos": 0.986761748790741
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1546141356229782,
+   "mean_abs": 0.1428598016500473,
+   "cos": 0.9879567623138428
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.1546504944562912,
+   "mean_abs": 0.14367501437664032,
+   "cos": 0.9879636764526367
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.15607808530330658,
+   "mean_abs": 0.14359858632087708,
+   "cos": 0.9877364635467529
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1599607765674591,
+   "mean_abs": 0.14602746069431305,
+   "cos": 0.9871203899383545
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.15997417271137238,
+   "mean_abs": 0.1456179916858673,
+   "cos": 0.9871141314506531
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

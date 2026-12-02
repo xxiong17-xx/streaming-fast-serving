@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 61,
+  "src_line": 660,
+  "prompt_en": "A couple in formal evening wear going home get caught in a heavy downpour with umbrellas, with an intense shaking effect",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "A couple dressed in elegant formal evening wear walks hand in hand down a busy city street as a sudden heavy downpour begins. They quickly pull out their umbrellas and continue walking, but the rain is so intense that they appear to be visibly shaken. The scene is captured with an intense shaky cam effect to convey the urgency and force of the rain. Both the man and woman are wearing stylish suits and dresses, their faces illuminated by the city lights as they navigate the stormy night. Wide shot, with the focus shifting between the couple and the cascading rain."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.21133537590503693,
+   "mean_abs": 0.11359523236751556,
+   "cos": 0.9777097702026367
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.1818036288022995,
+   "mean_abs": 0.11930502951145172,
+   "cos": 0.9834336042404175
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1644413322210312,
+   "mean_abs": 0.1138913556933403,
+   "cos": 0.9864906072616577
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.15078845620155334,
+   "mean_abs": 0.10965339839458466,
+   "cos": 0.9886404275894165
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.15412981808185577,
+   "mean_abs": 0.11035950481891632,
+   "cos": 0.9881660342216492
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1484166383743286,
+   "mean_abs": 0.1061769425868988,
+   "cos": 0.9890280961990356
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.15107427537441254,
+   "mean_abs": 0.10293698310852051,
+   "cos": 0.9886208772659302
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,45 @@
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[grid] 12 variants x 3 prompts, shard 0/1: 36 pairs, 30 to run: ['base13', 'base14', 'd14_k1', 'd14_k1_cn625', 'd14_k1_cn833', 'd14_k1_r625', 'd14_k1_r833', 'd14_k1_r625_cn625', 'd14_k1_r625_cn833', 'd14_k2', 'd14_k2_r625', 'd14_k1_r625_A']
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (4s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (13s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+[grid] memory after load: {'alloc_gib': 6.11, 'peak_gib': 6.38, 'reserved_gib': 6.99, 'total_gib': 47.4}
+[grid] 1/30 d14_k1                   p000   27.3s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 14 min
+[grid] 2/30 d14_k1_cn625             p000   27.4s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 13 min
+[grid] 3/30 d14_k1_cn833             p000   27.6s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 13 min
+[grid] 4/30 d14_k1_r625              p000   31.2s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 13 min
+[grid] 5/30 d14_k1_r833              p000   33.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 13 min
+[grid] 6/30 d14_k1_r625_cn625        p000   31.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 12 min
+[grid] 7/30 d14_k1_r625_cn833        p000   31.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 12 min
+[grid] 8/30 d14_k2                   p000   39.9s  fwd={'e13': {}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 12 min
+[grid] 9/30 d14_k2_r625              p000   43.5s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 12 min
+[grid] 10/30 d14_k1_r625_A            p000   31.7s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 11 min
+[grid] 11/30 d14_k1                   p001   27.7s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 10 min
+[grid] 12/30 d14_k1_cn625             p001   27.8s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 10 min
+[grid] 13/30 d14_k1_cn833             p001   27.8s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 9 min
+[grid] 14/30 d14_k1_r625              p001   31.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 9 min
+[grid] 15/30 d14_k1_r833              p001   33.4s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 8 min
+[grid] 16/30 d14_k1_r625_cn625        p001   31.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 8 min
+[grid] 17/30 d14_k1_r625_cn833        p001   31.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 7 min
+[grid] 18/30 d14_k2                   p001   39.9s  fwd={'e13': {}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 7 min
+[grid] 19/30 d14_k2_r625              p001   43.5s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 6 min
+[grid] 20/30 d14_k1_r625_A            p001   31.6s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 6 min
+[grid] 21/30 d14_k1                   p002   27.7s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 5 min
+[grid] 22/30 d14_k1_cn625             p002   27.7s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 4 min
+[grid] 23/30 d14_k1_cn833             p002   27.8s  fwd={'e13': {}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 4 min
+[grid] 24/30 d14_k1_r625              p002   31.4s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 3 min
+[grid] 25/30 d14_k1_r833              p002   33.4s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 3 min
+[grid] 26/30 d14_k1_r625_cn625        p002   31.3s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 2 min
+[grid] 27/30 d14_k1_r625_cn833        p002   31.3s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 2 min
+[grid] 28/30 d14_k2                   p002   39.8s  fwd={'e13': {}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 1 min
+[grid] 29/30 d14_k2_r625              p002   43.5s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 1 min
+[grid] 30/30 d14_k1_r625_A            p002   31.6s  fwd={'e13': {'denoise': 7, 'prefill': 6}, 'e14': {'denoise': 7, 'prefill': 6}}  ETA 0 min
+[grid] done; peak memory: {'alloc_gib': 6.23, 'peak_gib': 11.93, 'reserved_gib': 14.12, 'total_gib': 47.4}

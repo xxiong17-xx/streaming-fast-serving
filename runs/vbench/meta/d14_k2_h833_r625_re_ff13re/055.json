@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 55,
+  "src_line": 580,
+  "prompt_en": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks, animated style",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "Animated style, snow-covered rocky mountain peaks surrounding deep, shadow-filled canyons. The canyons twist and bend through the high-elevated terrain. Snow blankets the rugged rocks and cliffs, creating a serene yet dramatic landscape. The peaks tower above, casting long shadows into the winding canyons below. A sweeping camera movement captures the vastness and intricate details of the mountainous terrain from a high aerial perspective."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3034948706626892,
+   "mean_abs": 0.17652948200702667,
+   "cos": 0.9539749622344971
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27407917380332947,
+   "mean_abs": 0.1954348087310791,
+   "cos": 0.9620088338851929
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.26541754603385925,
+   "mean_abs": 0.18706128001213074,
+   "cos": 0.9643428325653076
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2599737048149109,
+   "mean_abs": 0.18181924521923065,
+   "cos": 0.9658001661300659
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2594150900840759,
+   "mean_abs": 0.17963279783725739,
+   "cos": 0.9661422371864319
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.25814300775527954,
+   "mean_abs": 0.1789812594652176,
+   "cos": 0.9663263559341431
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2585378885269165,
+   "mean_abs": 0.17805108428001404,
+   "cos": 0.9661782383918762
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

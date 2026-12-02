@@ -1,0 +1,88 @@
+{
+ "prompt": {
+  "id": 38,
+  "src_line": 370,
+  "prompt_en": "a cup",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A detailed close-up of a ceramic coffee cup, with a warm, golden-brown liquid inside, steam gently rising from the surface. The cup has a classic handle and a smooth, matte finish. The background is softly blurred, with hints of a cozy wooden table and a few scattered items like a spoon and sugar bowl. The camera focuses on the intricate patterns formed by the coffee swirls, capturing the rich aroma and warmth of the beverage. Close-up shot, static scene."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2534154951572418,
+   "mean_abs": 0.1330438256263733,
+   "cos": 0.9680649042129517
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.22823460400104523,
+   "mean_abs": 0.15470415353775024,
+   "cos": 0.973720908164978
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.21279338002204895,
+   "mean_abs": 0.15100228786468506,
+   "cos": 0.9772744178771973
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.20862999558448792,
+   "mean_abs": 0.1504407823085785,
+   "cos": 0.9782625436782837
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2104160338640213,
+   "mean_abs": 0.15348245203495026,
+   "cos": 0.9779770970344543
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.20653021335601807,
+   "mean_abs": 0.15366731584072113,
+   "cos": 0.978905975818634
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.20708604156970978,
+   "mean_abs": 0.15489350259304047,
+   "cos": 0.9786829948425293
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

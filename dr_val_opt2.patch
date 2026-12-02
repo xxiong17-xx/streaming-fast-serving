@@ -1,0 +1,95 @@
+diff -ruN -x __pycache__ v9/scripts/s3_opt_bench.py v10/scripts/s3_opt_bench.py
+--- a/scripts/s3_opt_bench.py	2026-11-19 21:38:41.768920265 -0600
++++ b/scripts/s3_opt_bench.py	2026-11-19 23:09:47.363595207 -0600
+@@ -20,6 +20,7 @@
+ import os
+ import statistics
+ import sys
++import threading
+ import time
+ from pathlib import Path
+ 
+@@ -147,6 +148,12 @@
+         torch.cuda.reset_peak_memory_stats(d0)
+         mw = load_generator("krea14", d0)
+         ew = SliceEngine(mw, make_scheduler(), 3, "krea14w", d0)
++        # a layer's K/V is only needed inside that layer and is copied to dev1 right after it
++        # (same stream -> the copy finishes before the next layer overwrites), so all 40 layers
++        # share one 3-frame buffer: ~90 MB instead of 3.6 GB on dev0
++        for c in ew.kv[1:]:
++            c["k"], c["v"] = ew.kv[0]["k"], ew.kv[0]["v"]
++        torch.cuda.empty_cache()
+         ew.set_prompt(cond)
+         mem["dev0_with_14B_copy"] = mem_report(d0)
+         print("[opt] dev0 memory with 14B copy:", mem["dev0_with_14B_copy"], flush=True)
+@@ -160,28 +167,44 @@
+             return e14.forward(xn, 1000.0, 3)
+ 
+         def piped():
++            """GPU0 thread writes the cache layer by layer; GPU1 (side stream s1) waits per layer.
++            Every cross-device copy_ also makes dev1's *current* stream wait for it, so s1 must be
++            synchronised with dev1's default stream BEFORE any copy is issued -- otherwise s1 ends
++            up waiting for all 40 copies and nothing overlaps (first version of this bench)."""
+             evs = [torch.cuda.Event() for _ in range(L)]
++            ready = [threading.Event() for _ in range(L)]  # CPU side: event l has been recorded
++            s1.wait_stream(torch.cuda.current_stream(d1))
++            err = []
+ 
+             def post(l):
+                 def h(mod, inp, out):
+                     for key in ("k", "v"):
+                         e14.kv[l][key][:, :3 * FS].copy_(ew.kv[l][key][:, :3 * FS], non_blocking=True)
+                     evs[l].record(torch.cuda.current_stream(d0))
++                    ready[l].set()
+                 return h
+ 
+             def pre(l):
+                 def h(mod, inp):
++                    ready[l].wait()  # waiting on a not-yet-recorded CUDA event would be a no-op
+                     torch.cuda.current_stream(d1).wait_event(evs[l])
+                 return h
+-            hs = [b.register_forward_hook(post(l)) for l, b in enumerate(ew.model.blocks)]
+-            try:
+-                ew.truncate(0)
+-                ew.prefill(ctx0, 0)  # enqueued on dev0; kernels run asynchronously
+-            finally:
+-                for h in hs:
+-                    h.remove()
++
++            def gpu0():
++                hs = [b.register_forward_hook(post(l)) for l, b in enumerate(ew.model.blocks)]
++                try:
++                    ew.truncate(0)
++                    ew.prefill(ctx0, 0)
++                except Exception as e:  # unblock GPU1 and re-raise in the main thread
++                    err.append(e)
++                    for r in ready:
++                        r.set()
++                finally:
++                    for h in hs:
++                        h.remove()
++            th = threading.Thread(target=gpu0)
++            th.start()
+             e14.truncate(3)
+-            s1.wait_stream(torch.cuda.current_stream(d1))
+             hs = [b.register_forward_pre_hook(pre(l)) for l, b in enumerate(e14.model.blocks)]
+             try:
+                 with torch.cuda.stream(s1):
+@@ -189,6 +212,9 @@
+             finally:
+                 for h in hs:
+                     h.remove()
++            th.join()
++            if err:
++                raise err[0]
+             torch.cuda.current_stream(d1).wait_stream(s1)
+             return out
+ 
+@@ -200,6 +226,7 @@
+         chk["piped_rel"] = ((got.float() - ref.float()).norm() / ref.float().norm()).item()
+         T["serial_wall"] = wall_timer(serial, [d0, d1], it, wu)
+         T["piped_wall"] = wall_timer(piped, [d0, d1], it, wu)
++        T["write_wall_dev0"] = wall_timer(lambda: (ew.truncate(0), ew.prefill(ctx0, 0)), [d0], it, wu)
+         print("[opt] piped", {k: round(T[k], 3) for k in ("serial_wall", "piped_wall")}, chk, flush=True)
+ 
+     # ------------------------------------------------------------ projections (seconds per slice)

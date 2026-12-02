@@ -1,0 +1,104 @@
+nohup: ignoring input
+Warning: Could not load sageattention: DISABLE_SAGEATTENTION is set
+flash attn 2 available False
+flash attn 3 available False
+sage attn available False
+SAGEATTN_AVAILABLE: False
+[dr.env] krea code: /home/xxiong17/dev/test/dr_val/third_party/krea_rt  attention backend: sdpa
+[grid] 1 variants x 88 prompts, shard 0/1: 88 pairs, 88 to run: ['d14_k2_h937_r833_re_ff13re']
+[load] self_forcing_dmd.pt [generator_ema]
+[load] sf13: 1.42B params, arch dim=1536 layers=30 (3s)
+[stack] sf13 on cuda:0, KV 3.21 GiB (12 frames)
+[load] krea-realtime-video-14b.safetensors
+[load] krea14: 14.29B params, arch dim=5120 layers=40 (5s)
+[stack] krea14 on cuda:1, KV 10.71 GiB (9 frames)
+[grid] memory after load: {'alloc_gib': 6.11, 'peak_gib': 6.38, 'reserved_gib': 6.99, 'total_gib': 47.4}
+[grid] 1/88 d14_k2_h937_r833_re_ff13re p000   51.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 76 min
+[grid] 2/88 d14_k2_h937_r833_re_ff13re p001   51.7s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 75 min
+[grid] 3/88 d14_k2_h937_r833_re_ff13re p002   51.9s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 74 min
+[grid] 4/88 d14_k2_h937_r833_re_ff13re p003   52.0s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 73 min
+[grid] 5/88 d14_k2_h937_r833_re_ff13re p004   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 73 min
+[grid] 6/88 d14_k2_h937_r833_re_ff13re p005   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 72 min
+[grid] 7/88 d14_k2_h937_r833_re_ff13re p006   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 71 min
+[grid] 8/88 d14_k2_h937_r833_re_ff13re p007   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 70 min
+[grid] 9/88 d14_k2_h937_r833_re_ff13re p008   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 69 min
+[grid] 10/88 d14_k2_h937_r833_re_ff13re p009   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 68 min
+[grid] 11/88 d14_k2_h937_r833_re_ff13re p010   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 68 min
+[grid] 12/88 d14_k2_h937_r833_re_ff13re p011   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 67 min
+[grid] 13/88 d14_k2_h937_r833_re_ff13re p012   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 66 min
+[grid] 14/88 d14_k2_h937_r833_re_ff13re p013   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 65 min
+[grid] 15/88 d14_k2_h937_r833_re_ff13re p014   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 64 min
+[grid] 16/88 d14_k2_h937_r833_re_ff13re p015   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 63 min
+[grid] 17/88 d14_k2_h937_r833_re_ff13re p016   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 62 min
+[grid] 18/88 d14_k2_h937_r833_re_ff13re p017   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 62 min
+[grid] 19/88 d14_k2_h937_r833_re_ff13re p018   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 61 min
+[grid] 20/88 d14_k2_h937_r833_re_ff13re p019   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 60 min
+[grid] 21/88 d14_k2_h937_r833_re_ff13re p020   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 59 min
+[grid] 22/88 d14_k2_h937_r833_re_ff13re p021   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 58 min
+[grid] 23/88 d14_k2_h937_r833_re_ff13re p022   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 57 min
+[grid] 24/88 d14_k2_h937_r833_re_ff13re p023   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 56 min
+[grid] 25/88 d14_k2_h937_r833_re_ff13re p024   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 55 min
+[grid] 26/88 d14_k2_h937_r833_re_ff13re p025   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 55 min
+[grid] 27/88 d14_k2_h937_r833_re_ff13re p026   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 54 min
+[grid] 28/88 d14_k2_h937_r833_re_ff13re p027   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 53 min
+[grid] 29/88 d14_k2_h937_r833_re_ff13re p028   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 52 min
+[grid] 30/88 d14_k2_h937_r833_re_ff13re p029   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 51 min
+[grid] 31/88 d14_k2_h937_r833_re_ff13re p030   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 50 min
+[grid] 32/88 d14_k2_h937_r833_re_ff13re p031   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 49 min
+[grid] 33/88 d14_k2_h937_r833_re_ff13re p032   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 48 min
+[grid] 34/88 d14_k2_h937_r833_re_ff13re p033   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 48 min
+[grid] 35/88 d14_k2_h937_r833_re_ff13re p034   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 47 min
+[grid] 36/88 d14_k2_h937_r833_re_ff13re p035   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 46 min
+[grid] 37/88 d14_k2_h937_r833_re_ff13re p036   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 45 min
+[grid] 38/88 d14_k2_h937_r833_re_ff13re p037   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 44 min
+[grid] 39/88 d14_k2_h937_r833_re_ff13re p038   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 43 min
+[grid] 40/88 d14_k2_h937_r833_re_ff13re p039   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 42 min
+[grid] 41/88 d14_k2_h937_r833_re_ff13re p040   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 41 min
+[grid] 42/88 d14_k2_h937_r833_re_ff13re p041   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 41 min
+[grid] 43/88 d14_k2_h937_r833_re_ff13re p042   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 40 min
+[grid] 44/88 d14_k2_h937_r833_re_ff13re p043   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 39 min
+[grid] 45/88 d14_k2_h937_r833_re_ff13re p044   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 38 min
+[grid] 46/88 d14_k2_h937_r833_re_ff13re p045   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 37 min
+[grid] 47/88 d14_k2_h937_r833_re_ff13re p046   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 36 min
+[grid] 48/88 d14_k2_h937_r833_re_ff13re p047   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 35 min
+[grid] 49/88 d14_k2_h937_r833_re_ff13re p048   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 34 min
+[grid] 50/88 d14_k2_h937_r833_re_ff13re p049   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 33 min
+[grid] 51/88 d14_k2_h937_r833_re_ff13re p050   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 33 min
+[grid] 52/88 d14_k2_h937_r833_re_ff13re p051   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 32 min
+[grid] 53/88 d14_k2_h937_r833_re_ff13re p052   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 31 min
+[grid] 54/88 d14_k2_h937_r833_re_ff13re p053   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 30 min
+[grid] 55/88 d14_k2_h937_r833_re_ff13re p054   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 29 min
+[grid] 56/88 d14_k2_h937_r833_re_ff13re p055   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 28 min
+[grid] 57/88 d14_k2_h937_r833_re_ff13re p056   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 27 min
+[grid] 58/88 d14_k2_h937_r833_re_ff13re p057   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 26 min
+[grid] 59/88 d14_k2_h937_r833_re_ff13re p058   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 26 min
+[grid] 60/88 d14_k2_h937_r833_re_ff13re p059   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 25 min
+[grid] 61/88 d14_k2_h937_r833_re_ff13re p060   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 24 min
+[grid] 62/88 d14_k2_h937_r833_re_ff13re p061   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 23 min
+[grid] 63/88 d14_k2_h937_r833_re_ff13re p062   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 22 min
+[grid] 64/88 d14_k2_h937_r833_re_ff13re p063   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 21 min
+[grid] 65/88 d14_k2_h937_r833_re_ff13re p064   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 20 min
+[grid] 66/88 d14_k2_h937_r833_re_ff13re p065   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 19 min
+[grid] 67/88 d14_k2_h937_r833_re_ff13re p066   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 19 min
+[grid] 68/88 d14_k2_h937_r833_re_ff13re p067   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 18 min
+[grid] 69/88 d14_k2_h937_r833_re_ff13re p068   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 17 min
+[grid] 70/88 d14_k2_h937_r833_re_ff13re p069   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 16 min
+[grid] 71/88 d14_k2_h937_r833_re_ff13re p070   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 15 min
+[grid] 72/88 d14_k2_h937_r833_re_ff13re p071   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 14 min
+[grid] 73/88 d14_k2_h937_r833_re_ff13re p072   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 13 min
+[grid] 74/88 d14_k2_h937_r833_re_ff13re p073   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 12 min
+[grid] 75/88 d14_k2_h937_r833_re_ff13re p074   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 11 min
+[grid] 76/88 d14_k2_h937_r833_re_ff13re p075   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 11 min
+[grid] 77/88 d14_k2_h937_r833_re_ff13re p076   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 10 min
+[grid] 78/88 d14_k2_h937_r833_re_ff13re p077   52.0s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 9 min
+[grid] 79/88 d14_k2_h937_r833_re_ff13re p078   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 8 min
+[grid] 80/88 d14_k2_h937_r833_re_ff13re p079   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 7 min
+[grid] 81/88 d14_k2_h937_r833_re_ff13re p080   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 6 min
+[grid] 82/88 d14_k2_h937_r833_re_ff13re p081   52.1s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 5 min
+[grid] 83/88 d14_k2_h937_r833_re_ff13re p082   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 4 min
+[grid] 84/88 d14_k2_h937_r833_re_ff13re p083   52.3s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 4 min
+[grid] 85/88 d14_k2_h937_r833_re_ff13re p084   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 3 min
+[grid] 86/88 d14_k2_h937_r833_re_ff13re p085   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 2 min
+[grid] 87/88 d14_k2_h937_r833_re_ff13re p086   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 1 min
+[grid] 88/88 d14_k2_h937_r833_re_ff13re p087   52.2s  fwd={'e13': {'denoise': 14, 'prefill': 6}, 'e14': {'denoise': 14, 'prefill': 6}}  ETA 0 min
+[grid] done; peak memory: {'alloc_gib': 6.23, 'peak_gib': 13.69, 'reserved_gib': 15.7, 'total_gib': 47.4}

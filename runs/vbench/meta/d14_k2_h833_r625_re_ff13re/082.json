@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 82,
+  "src_line": 873,
+  "prompt_en": "a cat on the right of a dog, front view",
+  "dimension": [
+   "spatial_relationship"
+  ],
+  "text": "A close-up front view of a cat positioned to the right of a dog. Both animals are facing forward, with the cat looking slightly towards the camera, exhibiting curious and alert expressions. The dog has a calm demeanor with its ears perked up. The scene focuses on their facial features and body language, emphasizing their interaction and proximity to each other. The background is blurred to maintain focus on the animals."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.26958414912223816,
+   "mean_abs": 0.14494788646697998,
+   "cos": 0.9635071158409119
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.24043557047843933,
+   "mean_abs": 0.1735672950744629,
+   "cos": 0.9706680774688721
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.22720737755298615,
+   "mean_abs": 0.16481053829193115,
+   "cos": 0.973954439163208
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2201443910598755,
+   "mean_abs": 0.16246144473552704,
+   "cos": 0.975620448589325
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21875996887683868,
+   "mean_abs": 0.16319724917411804,
+   "cos": 0.9759632349014282
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21474240720272064,
+   "mean_abs": 0.1617804616689682,
+   "cos": 0.9767715930938721
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21441489458084106,
+   "mean_abs": 0.16229015588760376,
+   "cos": 0.9768744707107544
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

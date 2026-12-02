@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 30,
+  "src_line": 313,
+  "prompt_en": "a cow bending down to drink water from a river",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A serene countryside scene featuring a large brown cow bending down to drink water from a gently flowing river. The cow has a calm and content expression, with its head lowered towards the water. The river is clear, reflecting the surrounding greenery and the cloudy sky above. The landscape includes lush grasslands, tall trees, and a few distant hills creating a peaceful backdrop. The cow’s fur is soft and well-groomed, and its posture is relaxed as it drinks. The scene is captured in a medium close-up shot, focusing on the cow and the river, with minimal camera movement to maintain tranquility."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.18764635920524597,
+   "mean_abs": 0.10282201319932938,
+   "cos": 0.9823952913284302
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.14872922003269196,
+   "mean_abs": 0.10410185903310776,
+   "cos": 0.9888981580734253
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.14137862622737885,
+   "mean_abs": 0.09875988215208054,
+   "cos": 0.9899891018867493
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.13943611085414886,
+   "mean_abs": 0.09734690189361572,
+   "cos": 0.9902664422988892
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.13681897521018982,
+   "mean_abs": 0.09569656848907471,
+   "cos": 0.9906365275382996
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.13522785902023315,
+   "mean_abs": 0.09571351855993271,
+   "cos": 0.9908477067947388
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.1322127729654312,
+   "mean_abs": 0.09338434040546417,
+   "cos": 0.9912549257278442
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

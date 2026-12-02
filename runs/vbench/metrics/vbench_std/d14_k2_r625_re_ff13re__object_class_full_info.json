@@ -1,0 +1,114 @@
+[
+    {
+        "prompt_en": "a car",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "car"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a car-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a train",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "train"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a train-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a fire hydrant",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "fire hydrant"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a fire hydrant-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a handbag",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "handbag"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a handbag-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a skateboard",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "skateboard"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a skateboard-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a tennis racket",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "tennis racket"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a tennis racket-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a cup",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "cup"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a cup-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a banana",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "banana"
+            }
+        },
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/a banana-0.mp4"
+        ]
+    }
+]

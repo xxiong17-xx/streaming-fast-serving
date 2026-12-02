@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 16,
+  "src_line": 164,
+  "prompt_en": "A person is eating watermelon",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A person with a friendly and joyful expression is eating a juicy watermelon outdoors on a sunny day. They are seated comfortably on a picnic blanket under a large tree, surrounded by lush green grass and colorful flowers. The person is holding a slice of watermelon with both hands, their mouth partially open as they savor the sweet fruit. Droplets of juice are visible at the corners of their mouth. The background includes patches of sunlight filtering through the leaves, casting dappled shadows on the ground. Medium close-up shot focusing on the person's face and hands."
+ },
+ "variant": {
+  "name": "d14_k2_r625_s250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "t13_extra": [
+   250
+  ],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3164042532444,
+   "mean_abs": 0.19346900284290314,
+   "cos": 0.950310230255127
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27508410811424255,
+   "mean_abs": 0.2235175222158432,
+   "cos": 0.9620107412338257
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.27006712555885315,
+   "mean_abs": 0.21791280806064606,
+   "cos": 0.9634511470794678
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.26924675703048706,
+   "mean_abs": 0.21470169723033905,
+   "cos": 0.9637992978096008
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.27252233028411865,
+   "mean_abs": 0.21341779828071594,
+   "cos": 0.9629844427108765
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2752809226512909,
+   "mean_abs": 0.21103443205356598,
+   "cos": 0.9625002145767212
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2767978012561798,
+   "mean_abs": 0.21074992418289185,
+   "cos": 0.9620222449302673
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.0,
+ "n_slices": 7,
+ "seed": 0
+}

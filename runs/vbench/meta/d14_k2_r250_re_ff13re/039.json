@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 39,
+  "src_line": 375,
+  "prompt_en": "a banana",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A single ripe banana lying on a wooden kitchen countertop. The banana has a bright yellow peel with brown spots indicating it is just starting to become overripe. It is positioned lengthwise with its curved shape fully visible. In the background, there are subtle shadows cast from an unseen light source, adding depth to the scene. The banana is still, but the prompt emphasizes the natural texture and color of the fruit. Medium close-up shot focusing on the banana."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.14467979967594147,
+   "mean_abs": 0.08428188413381577,
+   "cos": 0.989597737789154
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.122504323720932,
+   "mean_abs": 0.0899537056684494,
+   "cos": 0.9924727082252502
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.11561509221792221,
+   "mean_abs": 0.08561838418245316,
+   "cos": 0.9933302402496338
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.11163914948701859,
+   "mean_abs": 0.0836491510272026,
+   "cos": 0.9937725067138672
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.10752922296524048,
+   "mean_abs": 0.08117213100194931,
+   "cos": 0.9942161440849304
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.10512366890907288,
+   "mean_abs": 0.07949725538492203,
+   "cos": 0.994490921497345
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.1040349006652832,
+   "mean_abs": 0.0793287605047226,
+   "cos": 0.9946016669273376
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

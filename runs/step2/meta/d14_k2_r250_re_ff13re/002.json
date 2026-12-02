@@ -1,0 +1,83 @@
+{
+ "prompt": {
+  "id": 2,
+  "src_line": 89,
+  "cat": "camera",
+  "keywords": "camera moves,drone",
+  "text": "An FPV drone shot capturing a majestic castle perched on a rocky cliff. The camera moves swiftly, revealing intricate stone walls, towering towers, and detailed gargoyles. The castle is partially shrouded in mist, adding a sense of mystery and grandeur. The cliff backdrop features jagged rocks and lush greenery, with patches of sunlight breaking through the clouds. The overall scene has a vivid and dynamic feel, with the camera angle emphasizing the height and imposing presence of the castle."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.1855132132768631,
+   "mean_abs": 0.09767605364322662,
+   "cos": 0.9828320741653442
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.14240948855876923,
+   "mean_abs": 0.09943996369838715,
+   "cos": 0.989836573600769
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.13116523623466492,
+   "mean_abs": 0.09249132126569748,
+   "cos": 0.9913824796676636
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.12821108102798462,
+   "mean_abs": 0.0894746258854866,
+   "cos": 0.9917699098587036
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.12920930981636047,
+   "mean_abs": 0.08837349712848663,
+   "cos": 0.9916411638259888
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.13178470730781555,
+   "mean_abs": 0.08860579878091812,
+   "cos": 0.9913095831871033
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.1336105316877365,
+   "mean_abs": 0.08776640892028809,
+   "cos": 0.9910667538642883
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

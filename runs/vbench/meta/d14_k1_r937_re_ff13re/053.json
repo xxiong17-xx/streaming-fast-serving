@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 53,
+  "src_line": 558,
+  "prompt_en": "A couple in formal evening wear going home get caught in a heavy downpour with umbrellas by Hokusai, in the style of Ukiyo",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "In the style of Ukiyo-e by Katsushika Hokusai, a formally dressed couple consisting of a man in a black tuxedo and a woman in a flowing red evening gown, are walking together under umbrellas during a sudden heavy rainstorm. They are slightly hunched over, holding their umbrellas tightly as raindrops pour down around them. The background features a bustling Edo-period street with traditional wooden buildings and other pedestrians seeking shelter. The scene captures the vibrant colors and detailed brushwork characteristic of Hokusai's work. Medium shot, capturing the couple from the waist up, emphasizing their elegant attire and the dynamic motion of the rain."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.8846771121025085,
+   "mean_abs": 0.45631271600723267,
+   "cos": 0.6277287006378174
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.8584335446357727,
+   "mean_abs": 0.5713980197906494,
+   "cos": 0.6191818118095398
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.8172225952148438,
+   "mean_abs": 0.5798247456550598,
+   "cos": 0.6445001363754272
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.8262782692909241,
+   "mean_abs": 0.6023737192153931,
+   "cos": 0.6410442590713501
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.8325219750404358,
+   "mean_abs": 0.6265984177589417,
+   "cos": 0.6356260180473328
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.8223798274993896,
+   "mean_abs": 0.6347296833992004,
+   "cos": 0.6330601572990417
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.8124377727508545,
+   "mean_abs": 0.639116108417511,
+   "cos": 0.6411454081535339
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.2,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 9,
+  "src_line": 116,
+  "prompt_en": "a boat and an airplane",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A serene coastal landscape featuring a small wooden boat gently bobbing in the water and a sleek airplane flying high in the sky. The boat has a traditional design with a white hull and a blue canopy, anchored near the shore where soft waves lap against the sandy beach. In the background, the airplane is seen from a distance, its wings extended and propeller spinning as it soars through the clear blue sky. The scene includes lush green foliage along the shoreline and a bright, sunny day with fluffy clouds. The video captures both the boat and airplane in a wide shot, maintaining their spatial relationship and emphasizing their peaceful coexistence."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.42406123876571655,
+   "mean_abs": 0.25089678168296814,
+   "cos": 0.9071760177612305
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3998476266860962,
+   "mean_abs": 0.3015536069869995,
+   "cos": 0.9168440103530884
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.38912129402160645,
+   "mean_abs": 0.29629483819007874,
+   "cos": 0.9213557839393616
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.38778865337371826,
+   "mean_abs": 0.2933192849159241,
+   "cos": 0.9220971465110779
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.3989330530166626,
+   "mean_abs": 0.3000796437263489,
+   "cos": 0.9180650115013123
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.41215217113494873,
+   "mean_abs": 0.30788853764533997,
+   "cos": 0.911792516708374
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.42287132143974304,
+   "mean_abs": 0.31150197982788086,
+   "cos": 0.9071286916732788
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.1,
+ "n_slices": 7,
+ "seed": 0
+}

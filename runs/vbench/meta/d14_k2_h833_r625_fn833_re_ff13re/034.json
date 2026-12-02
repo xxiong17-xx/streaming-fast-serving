@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 34,
+  "src_line": 339,
+  "prompt_en": "a fire hydrant",
+  "dimension": [
+   "object_class"
+  ],
+  "text": "A detailed, realistic depiction of a classic red fire hydrant set against a quiet suburban street background. The fire hydrant stands tall with visible nuts and bolts, indicating its functional purpose. A small patch of grass and a few scattered pebbles surround the base. The hydrant is in good condition with no signs of rust or damage. The scene is early morning, with soft sunlight casting gentle shadows. Wide shot, static camera, capturing the hydrant as the focal point."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3027457892894745,
+   "mean_abs": 0.16307711601257324,
+   "cos": 0.9540657997131348
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27323129773139954,
+   "mean_abs": 0.1897037774324417,
+   "cos": 0.9622907638549805
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.25578829646110535,
+   "mean_abs": 0.18102924525737762,
+   "cos": 0.9670897722244263
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2515592575073242,
+   "mean_abs": 0.178084596991539,
+   "cos": 0.9684838056564331
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2503959536552429,
+   "mean_abs": 0.17692123353481293,
+   "cos": 0.9686905145645142
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.25217205286026,
+   "mean_abs": 0.17423734068870544,
+   "cos": 0.9682450294494629
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2518269717693329,
+   "mean_abs": 0.17268739640712738,
+   "cos": 0.9683309197425842
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

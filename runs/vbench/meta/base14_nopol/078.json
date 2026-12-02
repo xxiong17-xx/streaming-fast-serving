@@ -1,0 +1,43 @@
+{
+ "prompt": {
+  "id": 78,
+  "src_line": 835,
+  "prompt_en": "office",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A modern office environment with employees engaged in their daily tasks. The room features large windows allowing natural light to pour in, creating a bright and airy atmosphere. Employees are sitting at cubicles equipped with computers, taking notes, and talking on phones. A few individuals are standing near a meeting table discussing project plans. The space is decorated with motivational posters and green plants, adding a touch of vibrancy. The background includes rows of desks, filing cabinets, and a water cooler. The scene captures a typical morning workflow in a bustling office setting. Medium shot capturing the entire office layout."
+ },
+ "variant": {
+  "name": "base14_nopol",
+  "kind": "base14",
+  "ctx": "B",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 0,
+  "cache_t": 0,
+  "dec_draft": false,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 28,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 64.2,
+ "n_slices": 7,
+ "seed": 0
+}

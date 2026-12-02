@@ -1,0 +1,86 @@
+{
+ "prompt": {
+  "id": 56,
+  "src_line": 586,
+  "prompt_en": "A beautiful coastal beach in spring, waves lapping on sand, pan left",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "A beautiful coastal beach during springtime, featuring soft golden sand and clear turquoise waters. The sun is shining brightly, casting a warm glow over the landscape. Waves gently lap at the shore, creating a soothing sound as they roll onto the sandy beach. In the background, lush green palm trees sway gently in the breeze. The scene starts with a wide shot focusing on the serene beach, then gradually pans left to reveal more of the coastline and the vast, clear blue ocean stretching out beyond. Medium to wide shot."
+ },
+ "variant": {
+  "name": "d14_k2_re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 0,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999884963035583
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999815225601196
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999816417694092
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999833106994629
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.999981701374054
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.9999820590019226
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.0,
+   "mean_abs": 0.0,
+   "cos": 0.99997878074646
+  }
+ ],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 46.1,
+ "n_slices": 7,
+ "seed": 0
+}

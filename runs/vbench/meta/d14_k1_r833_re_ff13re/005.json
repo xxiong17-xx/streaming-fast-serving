@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 5,
+  "src_line": 43,
+  "prompt_en": "In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A still frame capturing the majestic Doric columns of the Parthenon standing in serene solitude atop the Acropolis. The columns are perfectly aligned, their white marble gleaming under the soft sunlight. The background showcases the tranquil Athenian landscape with rolling hills and distant cityscapes, adding depth and context to the ancient structure. The sky is a clear blue, enhancing the classical beauty of the scene. Wide shot, emphasizing the grandeur and historical significance of the Parthenon."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.39416852593421936,
+   "mean_abs": 0.23395699262619019,
+   "cos": 0.9207913279533386
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.37765660881996155,
+   "mean_abs": 0.28958678245544434,
+   "cos": 0.9264742136001587
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.3721420466899872,
+   "mean_abs": 0.28201034665107727,
+   "cos": 0.9295696020126343
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.3690958023071289,
+   "mean_abs": 0.2847873866558075,
+   "cos": 0.9304060935974121
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.3785492181777954,
+   "mean_abs": 0.2948877215385437,
+   "cos": 0.926441490650177
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.38548097014427185,
+   "mean_abs": 0.30231282114982605,
+   "cos": 0.9236979484558105
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.3930596113204956,
+   "mean_abs": 0.3145512044429779,
+   "cos": 0.9202426671981812
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.1,
+ "n_slices": 7,
+ "seed": 0
+}

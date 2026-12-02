@@ -1,0 +1,85 @@
+{
+ "prompt": {
+  "id": 0,
+  "src_line": 737,
+  "cat": "slow",
+  "keywords": "gentle,gently,peaceful,slowly",
+  "text": "A single ice cube, pristine and clear, is placed in a warm drink, creating a cozy and inviting scene. As the ice cube slowly melts, it sends gentle ripples through the liquid, causing tiny waves to spread outwards. The background shows a warm, amber-colored liquid, with hints of steam rising gently. The camera captures a close-up view, emphasizing the subtle transformation and the delicate movement of the ripples. The overall atmosphere is peaceful and comforting, with a soft focus on the melting ice cube."
+ },
+ "variant": {
+  "name": "d14_k2_r625_re_ff13re_tae",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "tae": true,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2861506938934326,
+   "mean_abs": 0.14927871525287628,
+   "cos": 0.9590781927108765
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2656216323375702,
+   "mean_abs": 0.18064557015895844,
+   "cos": 0.9644781351089478
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.24161452054977417,
+   "mean_abs": 0.1654544621706009,
+   "cos": 0.9710466265678406
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.24822452664375305,
+   "mean_abs": 0.1685139536857605,
+   "cos": 0.9694812893867493
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.24195297062397003,
+   "mean_abs": 0.16464385390281677,
+   "cos": 0.9709157347679138
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.2461153119802475,
+   "mean_abs": 0.16789835691452026,
+   "cos": 0.9698437452316284
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24673272669315338,
+   "mean_abs": 0.16914574801921844,
+   "cos": 0.9697030186653137
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 43.5,
+ "n_slices": 7,
+ "seed": 0
+}

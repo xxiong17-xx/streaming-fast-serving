@@ -1,0 +1,55 @@
+{
+    "background_consistency": [
+        0.9587024688720703,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/arch-0.mp4",
+                "video_results": 0.967791748046875,
+                "video_sim": 77.42333984375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/bakery shop-0.mp4",
+                "video_results": 0.9484100341796875,
+                "video_sim": 75.872802734375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/basement-0.mp4",
+                "video_results": 0.9603790283203125,
+                "video_sim": 76.830322265625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/highway-0.mp4",
+                "video_results": 0.9743011474609375,
+                "video_sim": 77.944091796875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/junkyard-0.mp4",
+                "video_results": 0.924951171875,
+                "video_sim": 73.99609375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/indoor library-0.mp4",
+                "video_results": 0.96336669921875,
+                "video_sim": 77.0693359375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/office-0.mp4",
+                "video_results": 0.95946044921875,
+                "video_sim": 76.7568359375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_s250_re_ff13re/waterfall-0.mp4",
+                "video_results": 0.97095947265625,
+                "video_sim": 77.6767578125,
+                "cnt_per_video": 80
+            }
+        ]
+    ]
+}

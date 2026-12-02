@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 50,
+  "src_line": 525,
+  "prompt_en": "A panda drinking coffee in a cafe in Paris, in cyberpunk style",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "In a cyberpunk-styled café in Paris, a panda sits at a sleek, metallic table, sipping from a steaming cup of coffee. The panda has a curious, slightly puzzled expression as it holds the cup delicately with its front paw. The café is dimly lit, with neon lights casting a vibrant glow on the futuristic decor, including holographic advertisements and glowing plants. The background showcases the iconic Parisian architecture with a cybernetic twist, blending modern technology with old-world charm. The panda remains stationary, focusing intently on its drink. Medium close-up shot."
+ },
+ "variant": {
+  "name": "d14_k2_h937_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 937,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5078250169754028,
+   "mean_abs": 0.2960975468158722,
+   "cos": 0.8689367175102234
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.49227654933929443,
+   "mean_abs": 0.3610672652721405,
+   "cos": 0.8751811385154724
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.47930145263671875,
+   "mean_abs": 0.3495669662952423,
+   "cos": 0.8829835653305054
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.4769768714904785,
+   "mean_abs": 0.34517577290534973,
+   "cos": 0.8864706754684448
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.4661789834499359,
+   "mean_abs": 0.33595576882362366,
+   "cos": 0.891084611415863
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.4684315025806427,
+   "mean_abs": 0.3352556526660919,
+   "cos": 0.8909603357315063
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.4675479531288147,
+   "mean_abs": 0.33307167887687683,
+   "cos": 0.891508936882019
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 52.1,
+ "n_slices": 7,
+ "seed": 0
+}

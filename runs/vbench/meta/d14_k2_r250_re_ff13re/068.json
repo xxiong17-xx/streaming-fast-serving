@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 68,
+  "src_line": 702,
+  "prompt_en": "a drone flying over a snowy forest.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A drone flying smoothly over a snowy forest, capturing aerial footage from a high vantage point. The forest is covered in a thick blanket of snow, with tall pine trees reaching towards the bright winter sky. The branches are laden with snow, and the ground is pristine and untouched. The camera slowly pans across the landscape, revealing the serene beauty of the snowy expanse. The scene is bathed in soft, diffused light, creating a tranquil and peaceful atmosphere. Wide shot, aerial view."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.1365547478199005,
+   "mean_abs": 0.09158237278461456,
+   "cos": 0.9906551241874695
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.11670293658971786,
+   "mean_abs": 0.09895896166563034,
+   "cos": 0.993153989315033
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.11711212992668152,
+   "mean_abs": 0.09682556241750717,
+   "cos": 0.9931141138076782
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.12315699458122253,
+   "mean_abs": 0.09761378914117813,
+   "cos": 0.9923898577690125
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.12766507267951965,
+   "mean_abs": 0.0975818783044815,
+   "cos": 0.9918278455734253
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1329384297132492,
+   "mean_abs": 0.09851567447185516,
+   "cos": 0.9911530017852783
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.14019793272018433,
+   "mean_abs": 0.09967787563800812,
+   "cos": 0.9901671409606934
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

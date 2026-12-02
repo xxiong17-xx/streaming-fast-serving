@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 25,
+  "src_line": 274,
+  "prompt_en": "a motorcycle slowing down to stop",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A motorcycle gradually slows down as it approaches a stop. The rider, wearing a black helmet and leather jacket, leans slightly forward with one hand on the brake lever and the other on the handlebar. The bike's engine revs decrease steadily, and the rear wheel begins to gently skid on the asphalt. In the background, there are blurred images of urban street signs and parked cars. The scene is captured in a slow-motion shot from a low-angle perspective, focusing on the motorcycle's front wheel and the rider's determined face."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5577545166015625,
+   "mean_abs": 0.31679409742355347,
+   "cos": 0.8485580682754517
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.5012785196304321,
+   "mean_abs": 0.3878665268421173,
+   "cos": 0.8761146664619446
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.47180575132369995,
+   "mean_abs": 0.37760788202285767,
+   "cos": 0.8896434903144836
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.4483206272125244,
+   "mean_abs": 0.3700290620326996,
+   "cos": 0.8987197875976562
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.45467206835746765,
+   "mean_abs": 0.36595022678375244,
+   "cos": 0.8948153853416443
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.4764922261238098,
+   "mean_abs": 0.3763696551322937,
+   "cos": 0.8883561491966248
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.4929351806640625,
+   "mean_abs": 0.38761210441589355,
+   "cos": 0.8817853927612305
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.2,
+ "n_slices": 7,
+ "seed": 0
+}

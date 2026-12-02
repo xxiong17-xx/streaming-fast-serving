@@ -1,0 +1,90 @@
+[
+    {
+        "prompt_en": "a car accelerating to gain speed",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a car accelerating to gain speed-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a motorcycle slowing down to stop",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a motorcycle slowing down to stop-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a truck stuck in traffic during rush hour",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a truck stuck in traffic during rush hour-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a boat slowing down to stop",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a boat slowing down to stop-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a bird soaring gracefully in the sky",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a bird soaring gracefully in the sky-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a cat running happily",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a cat running happily-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a cow bending down to drink water from a river",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a cow bending down to drink water from a river-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a bear climbing a tree",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k1_r937_re_ff13re/a bear climbing a tree-0.mp4"
+        ]
+    }
+]

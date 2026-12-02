@@ -1,0 +1,55 @@
+{
+    "background_consistency": [
+        0.9591464996337891,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/arch-0.mp4",
+                "video_results": 0.9603240966796875,
+                "video_sim": 76.825927734375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/bakery shop-0.mp4",
+                "video_results": 0.9539398193359375,
+                "video_sim": 76.315185546875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/basement-0.mp4",
+                "video_results": 0.9399749755859375,
+                "video_sim": 75.197998046875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/highway-0.mp4",
+                "video_results": 0.98001708984375,
+                "video_sim": 78.4013671875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/junkyard-0.mp4",
+                "video_results": 0.939154052734375,
+                "video_sim": 75.13232421875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/indoor library-0.mp4",
+                "video_results": 0.9521209716796875,
+                "video_sim": 76.169677734375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/office-0.mp4",
+                "video_results": 0.9732818603515625,
+                "video_sim": 77.862548828125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/waterfall-0.mp4",
+                "video_results": 0.974359130859375,
+                "video_sim": 77.94873046875,
+                "cnt_per_video": 80
+            }
+        ]
+    ]
+}

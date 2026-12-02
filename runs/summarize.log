@@ -1,0 +1,46 @@
+# Step 2 summary — `runs/step2`
+
+> **Pilot (3 prompts):** read only large gaps and the per-prompt paired table; a borderline PASS/FAIL here is a reason to add prompts, not a verdict.
+
+## Per-variant means
+
+| variant | n | VisionReward | retention | bnd ratio | bnd/base14 | dyn deg | flow mag | subj | bg | smooth | aesth | imaging | ‖R−D‖/‖D‖ | PASS |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `base13` | 3 | 0.0941 | 0.00 | 1.601 | 1.24 | 1.00 | 6.73 (1.40×) | 0.922 | 0.934 | 0.981 | 0.630 | 68.789 | — |  |
+| `base14` | 3 | 0.1634 | 1.00 | 1.296 | 1.00 | 1.00 | 4.81 (1.00×) | 0.946 | 0.972 | 0.987 | 0.646 | 66.622 | — |  |
+| `base14_nopol` | 3 | 0.1412 | 0.68 | 1.378 | 1.06 | 1.00 | 4.71 (0.98×) | 0.946 | 0.971 | 0.987 | 0.645 | 66.699 | — |  |
+| `dr_A_t625` | 3 | 0.1043 | 0.15 | 1.666 | 1.29 | 1.00 | 7.99 (1.66×) | 0.930 | 0.951 | 0.981 | 0.641 | 70.575 | 0.248 | ref (serial) |
+| `dr_A_t833` | 3 | 0.1453 | 0.74 | 1.367 | 1.06 | 1.00 | 9.02 (1.88×) | 0.920 | 0.940 | 0.979 | 0.626 | 71.652 | 0.384 | ref (serial) |
+| `dr_A_t937` | 3 | 0.1282 | 0.49 | 1.632 | 1.26 | 1.00 | 5.12 (1.07×) | 0.937 | 0.950 | 0.985 | 0.639 | 70.935 | 0.486 | ref (serial) |
+| `dr_B_t625` | 3 | 0.1071 | 0.19 | 1.530 | 1.18 | 1.00 | 7.95 (1.65×) | 0.923 | 0.953 | 0.982 | 0.624 | 70.244 | 0.267 | ❌ |
+| `dr_B_t833` | 3 | 0.1080 | 0.20 | 1.659 | 1.28 | 1.00 | 9.37 (1.95×) | 0.926 | 0.947 | 0.977 | 0.636 | 69.939 | 0.470 | ❌ |
+| `dr_B_t937` | 3 | 0.1143 | 0.29 | 1.405 | 1.08 | 1.00 | 8.60 (1.79×) | 0.925 | 0.940 | 0.977 | 0.620 | 70.943 | 0.716 | ❌ |
+| `dr_C_t625` | 3 | 0.0974 | 0.05 | 1.654 | 1.28 | 1.00 | 7.12 (1.48×) | 0.924 | 0.948 | 0.982 | 0.630 | 69.427 | 0.269 | ❌ |
+| `dr_C_t833` | 3 | 0.0953 | 0.02 | 1.535 | 1.18 | 1.00 | 7.69 (1.60×) | 0.926 | 0.944 | 0.981 | 0.644 | 70.054 | 0.473 | ❌ |
+| `dr_C_t937` | 3 | 0.1273 | 0.48 | 1.355 | 1.05 | 1.00 | 8.21 (1.71×) | 0.925 | 0.939 | 0.979 | 0.620 | 69.974 | 0.729 | ❌ |
+
+## Reading A / B / C per refine strength
+
+- **t*=625** (14B steps 1): retention A/B/C = 0.15 / 0.19 / 0.05; boundary A/B/C = 1.29 / 1.18 / 1.28. C clearly worse, B ≈ A → the one-slice-late sync in the original plan is needed.
+- **t*=833** (14B steps 2): retention A/B/C = 0.74 / 0.20 / 0.02; boundary A/B/C = 1.06 / 1.28 / 1.18. B also clearly worse than A → at this refine strength the two models cannot run in parallel.
+- **t*=937** (14B steps 3): retention A/B/C = 0.49 / 0.29 / 0.48; boundary A/B/C = 1.26 / 1.08 / 1.05. C ≈ A → the draft does not need to wait for refined slices (simplest system).
+
+**Passing groups:** none
+
+## Paired vs base14 (per prompt)
+
+| variant | n | mean Δvr | win rate | worst Δ |
+|---|---|---|---|---|
+| `base13` | 3 | -0.0693 | 0.00 | -0.1309 |
+| `base14_nopol` | 3 | -0.0222 | 0.00 | -0.0363 |
+| `dr_A_t625` | 3 | -0.0590 | 0.00 | -0.0817 |
+| `dr_A_t833` | 3 | -0.0180 | 0.33 | -0.0430 |
+| `dr_A_t937` | 3 | -0.0351 | 0.00 | -0.0473 |
+| `dr_B_t625` | 3 | -0.0562 | 0.00 | -0.0776 |
+| `dr_B_t833` | 3 | -0.0554 | 0.00 | -0.0708 |
+| `dr_B_t937` | 3 | -0.0491 | 0.00 | -0.0704 |
+| `dr_C_t625` | 3 | -0.0659 | 0.00 | -0.1209 |
+| `dr_C_t833` | 3 | -0.0681 | 0.00 | -0.1088 |
+| `dr_C_t937` | 3 | -0.0360 | 0.00 | -0.0658 |
+
+wrote runs/step2/summary.md and runs/step2/summary_per_video.csv

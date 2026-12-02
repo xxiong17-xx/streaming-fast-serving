@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 79,
+  "src_line": 860,
+  "prompt_en": "waterfall",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A majestic waterfall cascading down a rocky cliff face, surrounded by lush greenery and vibrant flowers. The water flows rapidly, creating a misty spray at the bottom where it meets a tranquil pool. Sunlight filters through the dense foliage, casting dappled shadows on the rocks and water. The scene is serene and peaceful, with the sound of rushing water filling the air. Wide shot, capturing the full height and width of the waterfall and its surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3336721956729889,
+   "mean_abs": 0.19185665249824524,
+   "cos": 0.9442004561424255
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.29770463705062866,
+   "mean_abs": 0.21671530604362488,
+   "cos": 0.9553455114364624
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.28011825680732727,
+   "mean_abs": 0.20270733535289764,
+   "cos": 0.9607849717140198
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.276287317276001,
+   "mean_abs": 0.19711795449256897,
+   "cos": 0.9618111252784729
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2773033380508423,
+   "mean_abs": 0.19306103885173798,
+   "cos": 0.961618959903717
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.28543129563331604,
+   "mean_abs": 0.19440419971942902,
+   "cos": 0.9594151973724365
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2814546823501587,
+   "mean_abs": 0.19032029807567596,
+   "cos": 0.9604175090789795
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.0,
+ "n_slices": 7,
+ "seed": 0
+}

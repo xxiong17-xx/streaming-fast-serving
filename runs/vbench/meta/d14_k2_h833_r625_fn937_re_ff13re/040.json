@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 40,
+  "src_line": 411,
+  "prompt_en": "a yellow bicycle",
+  "dimension": [
+   "color"
+  ],
+  "text": "A vibrant yellow bicycle parked on a sunny street, surrounded by lush green grass and colorful flowers. The bicycle has a classic design with a small basket attached to the front handlebars. It has shiny chrome rims and a comfortable saddle. The background includes a white picket fence and a quaint wooden house with a red door. The scene is captured in a cheerful, picturesque style with soft lighting. Medium shot focusing on the bicycle."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2964499592781067,
+   "mean_abs": 0.18035995960235596,
+   "cos": 0.9564899802207947
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.27438417077064514,
+   "mean_abs": 0.20951880514621735,
+   "cos": 0.9622337818145752
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.26317012310028076,
+   "mean_abs": 0.20338037610054016,
+   "cos": 0.9655981063842773
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2591163218021393,
+   "mean_abs": 0.20055967569351196,
+   "cos": 0.9665157198905945
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.260984867811203,
+   "mean_abs": 0.20084364712238312,
+   "cos": 0.9661633372306824
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.25820955634117126,
+   "mean_abs": 0.19630342721939087,
+   "cos": 0.9668058156967163
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2579171657562256,
+   "mean_abs": 0.19584499299526215,
+   "cos": 0.9665607213973999
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

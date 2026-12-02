@@ -1,0 +1,91 @@
+{
+ "prompt": {
+  "id": 68,
+  "src_line": 702,
+  "prompt_en": "a drone flying over a snowy forest.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A drone flying smoothly over a snowy forest, capturing aerial footage from a high vantage point. The forest is covered in a thick blanket of snow, with tall pine trees reaching towards the bright winter sky. The branches are laden with snow, and the ground is pristine and untouched. The camera slowly pans across the landscape, revealing the serene beauty of the snowy expanse. The scene is bathed in soft, diffused light, creating a tranquil and peaceful atmosphere. Wide shot, aerial view."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.22721551358699799,
+   "mean_abs": 0.1473136693239212,
+   "cos": 0.9739508628845215
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.202604278922081,
+   "mean_abs": 0.17075589299201965,
+   "cos": 0.979239821434021
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.19729028642177582,
+   "mean_abs": 0.16446301341056824,
+   "cos": 0.9803524613380432
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.20886531472206116,
+   "mean_abs": 0.16478274762630463,
+   "cos": 0.9779972434043884
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.22645671665668488,
+   "mean_abs": 0.16680748760700226,
+   "cos": 0.9741815328598022
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.23693393170833588,
+   "mean_abs": 0.1681499481201172,
+   "cos": 0.9717622995376587
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24010901153087616,
+   "mean_abs": 0.16775472462177277,
+   "cos": 0.9709961414337158
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

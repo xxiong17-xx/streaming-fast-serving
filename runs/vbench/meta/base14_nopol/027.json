@@ -1,0 +1,44 @@
+{
+ "prompt": {
+  "id": 27,
+  "src_line": 293,
+  "prompt_en": "a boat slowing down to stop",
+  "dimension": [
+   "dynamic_degree",
+   "motion_smoothness",
+   "subject_consistency"
+  ],
+  "text": "A small wooden sailboat gradually slows down as it approaches a dock, with the water gently lapping against its sides. The boat's sails are partially furled, and the crew, consisting of two people, are adjusting the ropes and preparing to moor the vessel. The sun is setting, casting a warm golden glow over the scene, reflecting off the calm waters. The background shows a picturesque harbor with other boats at anchor and distant buildings. The camera captures the motion of the boat decelerating smoothly from a moving shot to a static scene as it comes to a halt. Medium shot focusing on the boat and immediate surroundings."
+ },
+ "variant": {
+  "name": "base14_nopol",
+  "kind": "base14",
+  "ctx": "B",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 0,
+  "cache_t": 0,
+  "dec_draft": false,
+  "share_noise": false,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [],
+ "forwards": {
+  "e13": {},
+  "e14": {
+   "denoise": 28,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 64.2,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,39 @@
+{
+    "temporal_flickering": [
+        0.9730432283644583,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of alley-0.mp4",
+                "video_results": 0.9745749323975806
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of bar-0.mp4",
+                "video_results": 0.9786545734779507
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of indoor library-0.mp4",
+                "video_results": 0.9682266945932426
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of a bunch of grapes-0.mp4",
+                "video_results": 0.9812933510425044
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of an exquisite mahogany dining table-0.mp4",
+                "video_results": 0.9796275905534333
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape-0.mp4",
+                "video_results": 0.9635479272580614
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour-0.mp4",
+                "video_results": 0.9807825892579322
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_r625_re_ff13re/A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently-0.mp4",
+                "video_results": 0.957638168334961
+            }
+        ]
+    ]
+}

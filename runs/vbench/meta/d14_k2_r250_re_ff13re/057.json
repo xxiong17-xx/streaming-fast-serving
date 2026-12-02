@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 57,
+  "src_line": 602,
+  "prompt_en": "The bund Shanghai, racking focus",
+  "dimension": [
+   "temporal_style"
+  ],
+  "text": "A time-lapse video of The Bund in Shanghai, starting with a wide shot of the iconic waterfront area at dusk. The scene gradually shifts focus from the bustling crowd and buildings in the foreground to the serene Huangpu River and the illuminated skyline of Pudong in the background. The camera maintains a static position, emphasizing the dynamic flow of people and vehicles as well as the reflective surfaces of the water. The transition between different focal points highlights the changing atmosphere and lights of the city."
+ },
+ "variant": {
+  "name": "d14_k2_r250_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 250,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.16157402098178864,
+   "mean_abs": 0.10305652767419815,
+   "cos": 0.9869442582130432
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.13694578409194946,
+   "mean_abs": 0.10701025277376175,
+   "cos": 0.9905969500541687
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.1329706460237503,
+   "mean_abs": 0.1038096472620964,
+   "cos": 0.9911283254623413
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.13162852823734283,
+   "mean_abs": 0.10246411710977554,
+   "cos": 0.9913012981414795
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.12832249701023102,
+   "mean_abs": 0.10043109208345413,
+   "cos": 0.9917412400245667
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.12164328992366791,
+   "mean_abs": 0.09718330204486847,
+   "cos": 0.9925675392150879
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.11815351992845535,
+   "mean_abs": 0.09604262560606003,
+   "cos": 0.99298095703125
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

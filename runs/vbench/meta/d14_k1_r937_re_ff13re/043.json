@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 43,
+  "src_line": 455,
+  "prompt_en": "a black suitcase",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up of a sleek black leather suitcase with a silver handle and lock. The suitcase has a polished surface with subtle scratches and scuffs, giving it a well-traveled look. It sits on a plain tiled floor in a dimly lit hallway, casting a soft shadow. The camera remains static, focusing solely on the suitcase, emphasizing its sturdy construction and worn exterior. Medium shot."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.5821313858032227,
+   "mean_abs": 0.3177313804626465,
+   "cos": 0.8229758739471436
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.557910680770874,
+   "mean_abs": 0.4042870104312897,
+   "cos": 0.8368873596191406
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.5562410950660706,
+   "mean_abs": 0.40389519929885864,
+   "cos": 0.8395754098892212
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.5757699012756348,
+   "mean_abs": 0.4103628695011139,
+   "cos": 0.832468569278717
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.6032297611236572,
+   "mean_abs": 0.42659473419189453,
+   "cos": 0.8170539140701294
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6128832101821899,
+   "mean_abs": 0.4394456148147583,
+   "cos": 0.8133126497268677
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6187112927436829,
+   "mean_abs": 0.44874680042266846,
+   "cos": 0.809056282043457
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.2,
+ "n_slices": 7,
+ "seed": 0
+}

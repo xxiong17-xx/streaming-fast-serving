@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 4,
+  "prompt_en": "A tranquil tableau of bar",
+  "dimension": [
+   "temporal_flickering"
+  ],
+  "text": "A serene and tranquil tableau of an old-fashioned bar at dusk. The interior is dimly lit with warm amber lights casting soft shadows on the wooden floors and vintage furnishings. A bartender stands behind the counter, attentively mixing a cocktail, with a calm and focused expression. Behind him, rows of bottles gleam under the gentle glow of neon signs. In the background, patrons sit at worn leather stools, engrossed in quiet conversations. The bar is adorned with antique mirrors and framed photographs, adding to its nostalgic charm. The scene is captured in a medium-wide shot, emphasizing the cozy ambiance and the subtle movements of the bartender."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.7099001407623291,
+   "mean_abs": 0.403102308511734,
+   "cos": 0.7446581125259399
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6945931911468506,
+   "mean_abs": 0.5057529807090759,
+   "cos": 0.7554025650024414
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.7080106139183044,
+   "mean_abs": 0.524032711982727,
+   "cos": 0.7522271871566772
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.7249917387962341,
+   "mean_abs": 0.5428678393363953,
+   "cos": 0.7477291822433472
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.721601665019989,
+   "mean_abs": 0.5462307333946228,
+   "cos": 0.7478306889533997
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.7621899247169495,
+   "mean_abs": 0.5778102874755859,
+   "cos": 0.7188225984573364
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.7274399399757385,
+   "mean_abs": 0.5444069504737854,
+   "cos": 0.7423625588417053
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 41.8,
+ "n_slices": 7,
+ "seed": 0
+}

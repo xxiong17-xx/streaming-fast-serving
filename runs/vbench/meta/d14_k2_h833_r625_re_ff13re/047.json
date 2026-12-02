@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 47,
+  "src_line": 486,
+  "prompt_en": "a blue vase",
+  "dimension": [
+   "color"
+  ],
+  "text": "A beautifully crafted blue ceramic vase placed on a wooden table. The vase has a sleek, modern design with smooth, curved lines and a glossy finish that reflects the ambient light. Surrounding the vase are a few scattered books and a small potted plant. The room is softly lit with natural sunlight filtering through a nearby window, casting gentle shadows on the table. The background features a blurred view of a bookshelf and a cozy living room. The vase remains stationary, but the camera slowly pans around it to showcase its elegant form from various angles. Medium close-up shot."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2672158479690552,
+   "mean_abs": 0.15078963339328766,
+   "cos": 0.9642427563667297
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.23561090230941772,
+   "mean_abs": 0.1711965948343277,
+   "cos": 0.9719297885894775
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.22288434207439423,
+   "mean_abs": 0.1599332094192505,
+   "cos": 0.9749852418899536
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.22292886674404144,
+   "mean_abs": 0.1570339947938919,
+   "cos": 0.9749484658241272
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2142575979232788,
+   "mean_abs": 0.1494547575712204,
+   "cos": 0.9768856167793274
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.21016715466976166,
+   "mean_abs": 0.1494206190109253,
+   "cos": 0.9778314828872681
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.20040805637836456,
+   "mean_abs": 0.1477181315422058,
+   "cos": 0.9798098206520081
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

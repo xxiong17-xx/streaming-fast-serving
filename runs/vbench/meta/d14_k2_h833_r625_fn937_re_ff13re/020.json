@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 20,
+  "src_line": 186,
+  "prompt_en": "A person is push up",
+  "dimension": [
+   "human_action"
+  ],
+  "text": "A person performing push-ups on a gym mat. They are wearing athletic clothing - a black sports bra and matching leggings. Their muscles are flexing as they move up and down, maintaining a steady rhythm. The scene focuses on their upper body, capturing each repetition clearly. The lighting is bright and even, highlighting the effort and determination on their face. Medium close-up shot, static camera angle, emphasizing the fluid motion of the exercise."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 937,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.24675258994102478,
+   "mean_abs": 0.13135142624378204,
+   "cos": 0.9694751501083374
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.25895413756370544,
+   "mean_abs": 0.168018639087677,
+   "cos": 0.9663807153701782
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.22452591359615326,
+   "mean_abs": 0.15439161658287048,
+   "cos": 0.9749897718429565
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2106751799583435,
+   "mean_abs": 0.14590544998645782,
+   "cos": 0.9781051874160767
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.21192049980163574,
+   "mean_abs": 0.142741858959198,
+   "cos": 0.9778008460998535
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.20572976768016815,
+   "mean_abs": 0.13955801725387573,
+   "cos": 0.979118824005127
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.21393591165542603,
+   "mean_abs": 0.14578019082546234,
+   "cos": 0.9773961305618286
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

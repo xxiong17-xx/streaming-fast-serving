@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 45,
+  "src_line": 471,
+  "prompt_en": "a purple chair",
+  "dimension": [
+   "color"
+  ],
+  "text": "A detailed, close-up view of a luxurious purple armchair in a modern living room. The chair is plush with intricate stitching along the edges, and it sits invitingly in the center of the frame. The fabric is smooth and shiny, reflecting soft ambient light. The background includes parts of a minimalist wall with a sleek, white coffee table and a few decorative items. The camera angle captures the chair from a slightly elevated perspective, highlighting its elegant design and vibrant color. Static scene."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.20667403936386108,
+   "mean_abs": 0.13735584914684296,
+   "cos": 0.9785973429679871
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.19641408324241638,
+   "mean_abs": 0.16273733973503113,
+   "cos": 0.9805910587310791
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.18816731870174408,
+   "mean_abs": 0.15245430171489716,
+   "cos": 0.9823489785194397
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.1842358261346817,
+   "mean_abs": 0.14630359411239624,
+   "cos": 0.9832776784896851
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.18292264640331268,
+   "mean_abs": 0.14178013801574707,
+   "cos": 0.9834798574447632
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.1800462156534195,
+   "mean_abs": 0.1378713697195053,
+   "cos": 0.9838991165161133
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.18035797774791718,
+   "mean_abs": 0.1364959478378296,
+   "cos": 0.983691394329071
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

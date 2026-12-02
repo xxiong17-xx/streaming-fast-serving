@@ -1,0 +1,92 @@
+{
+ "prompt": {
+  "id": 66,
+  "src_line": 691,
+  "prompt_en": "A koala bear playing piano in the forest.",
+  "dimension": [
+   "aesthetic_quality",
+   "imaging_quality",
+   "overall_consistency"
+  ],
+  "text": "A koala bear playing a grand piano in a lush, dense forest. The koala has soft, grey fur and large, round ears. It sits upright on the piano bench, paws delicately placed on the keys, creating gentle melodies. The forest background is filled with tall eucalyptus trees, dappled sunlight filtering through the leaves, and a carpet of green moss beneath the piano. The scene is calm and serene, with the koala focused intently on its performance. Medium close-up shot, capturing the koala and part of the forest surroundings."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3317214250564575,
+   "mean_abs": 0.1795114129781723,
+   "cos": 0.9447420835494995
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.3029167652130127,
+   "mean_abs": 0.21165421605110168,
+   "cos": 0.9535760879516602
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2806760370731354,
+   "mean_abs": 0.1958906054496765,
+   "cos": 0.9603069424629211
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2780184745788574,
+   "mean_abs": 0.19321581721305847,
+   "cos": 0.9609358310699463
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.28149276971817017,
+   "mean_abs": 0.19407010078430176,
+   "cos": 0.9600073099136353
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.27952954173088074,
+   "mean_abs": 0.19178694486618042,
+   "cos": 0.9605176448822021
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.2851457893848419,
+   "mean_abs": 0.19470080733299255,
+   "cos": 0.9587723016738892
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.1,
+ "n_slices": 7,
+ "seed": 0
+}

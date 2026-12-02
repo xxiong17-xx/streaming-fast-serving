@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 10,
+  "src_line": 117,
+  "prompt_en": "a bicycle and a car",
+  "dimension": [
+   "multiple_objects"
+  ],
+  "text": "A serene morning scene featuring a bicycle and a car parked side by side on a quiet suburban street. The bicycle is a classic red model with a small basket attached to the front, while the car is a sleek modern sedan in silver. Both are parked under a row of tall trees with lush green leaves casting dappled shadows on the pavement. The background showcases a well-manicured lawn and a quaint house with a white picket fence. The camera captures a medium shot, focusing on the two vehicles in a static frame, emphasizing their contrasting styles and presence."
+ },
+ "variant": {
+  "name": "d14_k2_h833_r625_fn833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 2,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "fn13": 833,
+  "h14": 833,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3273318409919739,
+   "mean_abs": 0.17513631284236908,
+   "cos": 0.9463133811950684
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2942425012588501,
+   "mean_abs": 0.199004128575325,
+   "cos": 0.9561547040939331
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.27656981348991394,
+   "mean_abs": 0.18901045620441437,
+   "cos": 0.9616111516952515
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.26645636558532715,
+   "mean_abs": 0.18362179398536682,
+   "cos": 0.9644539952278137
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.25468775629997253,
+   "mean_abs": 0.17482280731201172,
+   "cos": 0.9673964381217957
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.24996435642242432,
+   "mean_abs": 0.17191369831562042,
+   "cos": 0.9686273336410522
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.24801033735275269,
+   "mean_abs": 0.17304137349128723,
+   "cos": 0.9690778255462646
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 14,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 50.2,
+ "n_slices": 7,
+ "seed": 0
+}

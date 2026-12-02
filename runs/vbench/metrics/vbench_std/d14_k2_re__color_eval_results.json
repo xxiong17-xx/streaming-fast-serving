@@ -1,0 +1,42 @@
+{
+    "color": [
+        0.9821428571428571,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a yellow bicycle-0.mp4",
+                "video_results": 1.0,
+                "cur_success_frame_rate": 1.0
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a yellow umbrella-0.mp4",
+                "video_results": 0.9375,
+                "cur_success_frame_rate": 0.9375
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a yellow suitcase-0.mp4",
+                "video_results": 0.9375,
+                "cur_success_frame_rate": 0.9375
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a black suitcase-0.mp4",
+                "video_results": 1.0,
+                "cur_success_frame_rate": 1.0
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a black bowl-0.mp4",
+                "video_results": 1.0,
+                "cur_success_frame_rate": 1.0
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a white chair-0.mp4",
+                "video_results": 1.0,
+                "cur_success_frame_rate": 1.0
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/d14_k2_re/a blue vase-0.mp4",
+                "video_results": 1.0,
+                "cur_success_frame_rate": 1.0
+            }
+        ]
+    ]
+}

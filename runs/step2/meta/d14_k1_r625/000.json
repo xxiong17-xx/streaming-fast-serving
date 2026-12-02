@@ -1,0 +1,81 @@
+{
+ "prompt": {
+  "id": 0,
+  "src_line": 737,
+  "cat": "slow",
+  "keywords": "gentle,gently,peaceful,slowly",
+  "text": "A single ice cube, pristine and clear, is placed in a warm drink, creating a cozy and inviting scene. As the ice cube slowly melts, it sends gentle ripples through the liquid, causing tiny waves to spread outwards. The background shows a warm, amber-colored liquid, with hints of steam rising gently. The camera captures a close-up view, emphasizing the subtle transformation and the delicate movement of the ripples. The overall atmosphere is peaceful and comforting, with a soft focus on the melting ice cube."
+ },
+ "variant": {
+  "name": "d14_k1_r625",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 625,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2820802330970764,
+   "mean_abs": 0.15568028390407562,
+   "cos": 0.9601998925209045
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2604929804801941,
+   "mean_abs": 0.18740783631801605,
+   "cos": 0.9657116532325745
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.2794194519519806,
+   "mean_abs": 0.16572441160678864,
+   "cos": 0.9603137969970703
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.23794972896575928,
+   "mean_abs": 0.15303637087345123,
+   "cos": 0.9726872444152832
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.2175402045249939,
+   "mean_abs": 0.15645591914653778,
+   "cos": 0.9764537811279297
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.27049124240875244,
+   "mean_abs": 0.17525610327720642,
+   "cos": 0.9640870094299316
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.22782965004444122,
+   "mean_abs": 0.15257960557937622,
+   "cos": 0.9748964309692383
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 7,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 0,
+ "sec": 31.2,
+ "n_slices": 7,
+ "seed": 0
+}

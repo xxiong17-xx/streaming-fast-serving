@@ -1,0 +1,74 @@
+[
+    {
+        "prompt_en": "A tranquil tableau of alley",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of alley-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A tranquil tableau of bar",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of bar-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A tranquil tableau of indoor library",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of indoor library-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A tranquil tableau of a bunch of grapes",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of a bunch of grapes-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A tranquil tableau of an exquisite mahogany dining table",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of an exquisite mahogany dining table-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/In a still frame, the Parthenon's majestic Doric columns stand in serene solitude atop the Acropolis, framed by the tranquil Athenian landscape-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of the lampposts were adorned with Art Deco motifs, their geometric shapes and frosted glass creating a sense of vintage glamour-0.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "runs/vbench/vbench_links/d14_k2_h833_r625_fn937_re_ff13re/A tranquil tableau of beneath the shade of a solitary oak tree, an old wooden park bench sat patiently-0.mp4"
+        ]
+    }
+]

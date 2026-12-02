@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 48,
+  "src_line": 511,
+  "prompt_en": "a shark is swimming in the ocean, Van Gogh style",
+  "dimension": [
+   "appearance_style"
+  ],
+  "text": "A great white shark is swimming gracefully through the vast ocean, inspired by Vincent van Gogh's distinctive post-impressionist style. The shark's sleek body, covered in smooth, iridescent scales, glimmers under the sun's rays as it cuts through the water. The ocean is filled with swirling blues and greens, capturing the essence of Van Gogh's turbulent brushstrokes. The background showcases a vibrant, starry night sky with swirling patterns and bright stars, contrasting beautifully with the deep blue sea. The scene is dynamic, with the shark moving forward, emphasizing its fluid motion. Medium shot, capturing the shark from the side, showcasing both the shark and the dramatic ocean backdrop."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.7055210471153259,
+   "mean_abs": 0.4517626166343689,
+   "cos": 0.7523038387298584
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.7210420966148376,
+   "mean_abs": 0.5500789880752563,
+   "cos": 0.7341537475585938
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6995342373847961,
+   "mean_abs": 0.5461186170578003,
+   "cos": 0.746778666973114
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.7068822383880615,
+   "mean_abs": 0.5578334927558899,
+   "cos": 0.7392292022705078
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.7166956663131714,
+   "mean_abs": 0.5725700855255127,
+   "cos": 0.7304564118385315
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.7326576709747314,
+   "mean_abs": 0.5831794142723083,
+   "cos": 0.7179304361343384
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.7530926465988159,
+   "mean_abs": 0.60321444272995,
+   "cos": 0.6986368894577026
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.1,
+ "n_slices": 7,
+ "seed": 0
+}

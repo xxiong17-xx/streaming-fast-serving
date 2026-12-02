@@ -1,0 +1,39 @@
+{
+    "aesthetic_quality": [
+        0.6633158773183823,
+        [
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/A storm trooper vacuuming the beach.-0.mp4",
+                "video_results": 0.7570114135742188
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/A fat rabbit wearing a purple robe walking through a fantasy landscape.-0.mp4",
+                "video_results": 0.7587367296218872
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/A koala bear playing piano in the forest.-0.mp4",
+                "video_results": 0.6085399389266968
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/An animated painting of fluffy white clouds moving in sky.-0.mp4",
+                "video_results": 0.5753597021102905
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/a drone flying over a snowy forest.-0.mp4",
+                "video_results": 0.5964587926864624
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/Pacific coast, carmel by the sea ocean and waves.-0.mp4",
+                "video_results": 0.6609076261520386
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/A raccoon is playing the electronic guitar.-0.mp4",
+                "video_results": 0.6222279667854309
+            },
+            {
+                "video_path": "runs/vbench/vbench_links/base14_nopol/A raccoon dressed in suit playing the trumpet, stage background-0.mp4",
+                "video_results": 0.727284848690033
+            }
+        ]
+    ]
+}

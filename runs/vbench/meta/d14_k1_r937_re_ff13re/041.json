@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 41,
+  "src_line": 442,
+  "prompt_en": "a yellow umbrella",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up of a bright yellow, compact foldable umbrella standing upright on a rainy day sidewalk. The umbrella is fully opened, revealing its vibrant color and intricate patterns on the canopy. Raindrops fall gently, highlighting the water-resistant fabric. The background shows blurred figures of pedestrians walking past in the rain, adding to the lively urban atmosphere. The camera remains static, focusing solely on the detailed textures and vibrant hues of the yellow umbrella."
+ },
+ "variant": {
+  "name": "d14_k1_r937_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 937,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.6531165838241577,
+   "mean_abs": 0.39604052901268005,
+   "cos": 0.7823957204818726
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6601877808570862,
+   "mean_abs": 0.507057249546051,
+   "cos": 0.7753655910491943
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6416501402854919,
+   "mean_abs": 0.4996524155139923,
+   "cos": 0.7864773273468018
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6427078247070312,
+   "mean_abs": 0.5048567056655884,
+   "cos": 0.7895328998565674
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.6543549299240112,
+   "mean_abs": 0.5135999917984009,
+   "cos": 0.7854561805725098
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.6461424827575684,
+   "mean_abs": 0.5165460109710693,
+   "cos": 0.7874585390090942
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.6613128185272217,
+   "mean_abs": 0.5373081564903259,
+   "cos": 0.7737178206443787
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 21,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 42.3,
+ "n_slices": 7,
+ "seed": 0
+}

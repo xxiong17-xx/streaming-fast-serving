@@ -1,0 +1,79 @@
+{
+ "prompt": {
+  "id": 1,
+  "src_line": 64,
+  "cat": "fast",
+  "keywords": "gallops",
+  "text": "A cinematic scene from a classic western movie, featuring a rugged man riding a powerful horse through the vast Gobi Desert at sunset. The man, dressed in a dusty cowboy hat and a worn leather jacket, reins tightly on the horse's neck as he gallops across the golden sands. The sun sets dramatically behind them, casting long shadows and warm hues across the landscape. The background is filled with rolling dunes and sparse, rocky outcrops, emphasizing the harsh beauty of the desert. A dynamic wide shot from a low angle, capturing both the man and the expansive desert vista."
+ },
+ "variant": {
+  "name": "dr_B_t833",
+  "kind": "dr",
+  "ctx": "B",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "raw",
+  "polish": true,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.3955722749233246,
+   "mean_abs": 0.22501979768276215,
+   "cos": 0.918877899646759
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.39938825368881226,
+   "mean_abs": 0.2923690974712372,
+   "cos": 0.9173257946968079
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.40460076928138733,
+   "mean_abs": 0.2921413481235504,
+   "cos": 0.9154877066612244
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.4290817975997925,
+   "mean_abs": 0.2982952296733856,
+   "cos": 0.9058253765106201
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.4374311566352844,
+   "mean_abs": 0.3062398135662079,
+   "cos": 0.901975691318512
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.45128703117370605,
+   "mean_abs": 0.31402304768562317,
+   "cos": 0.8964224457740784
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.4645595848560333,
+   "mean_abs": 0.3164788782596588,
+   "cos": 0.8926321864128113
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 28,
+   "prefill": 11
+  },
+  "e14": {
+   "denoise": 21,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 5,
+ "sec": 63.3,
+ "n_slices": 7,
+ "seed": 0
+}

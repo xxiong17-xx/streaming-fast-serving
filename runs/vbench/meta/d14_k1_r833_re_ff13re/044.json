@@ -1,0 +1,89 @@
+{
+ "prompt": {
+  "id": 44,
+  "src_line": 464,
+  "prompt_en": "a black bowl",
+  "dimension": [
+   "color"
+  ],
+  "text": "A close-up shot of a sleek, glossy black ceramic bowl. The bowl is centered in the frame, with its smooth surface reflecting ambient light subtly. The bowl has a simple, elegant shape with gentle curves and a slightly rounded bottom. The background is a soft gradient of muted tones, ensuring the focus remains on the bowl itself. The camera angle is slightly tilted to show the depth and curvature of the bowl, capturing its refined texture and form. The scene is static, emphasizing the bowl's pristine appearance."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.2351716011762619,
+   "mean_abs": 0.14704178273677826,
+   "cos": 0.9719783663749695
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.2187957912683487,
+   "mean_abs": 0.19411589205265045,
+   "cos": 0.9763933420181274
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.21329088509082794,
+   "mean_abs": 0.19361735880374908,
+   "cos": 0.9770652055740356
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.2177845686674118,
+   "mean_abs": 0.20227420330047607,
+   "cos": 0.9760940670967102
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.22509509325027466,
+   "mean_abs": 0.20965133607387543,
+   "cos": 0.974341869354248
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.22925615310668945,
+   "mean_abs": 0.21286743879318237,
+   "cos": 0.9733384251594543
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.23690268397331238,
+   "mean_abs": 0.2217177152633667,
+   "cos": 0.9715062379837036
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.2,
+ "n_slices": 7,
+ "seed": 0
+}

@@ -1,0 +1,90 @@
+{
+ "prompt": {
+  "id": 73,
+  "src_line": 782,
+  "prompt_en": "bakery shop",
+  "dimension": [
+   "background_consistency",
+   "scene"
+  ],
+  "text": "A cozy bakery shop interior with warm, inviting lighting. The space is filled with shelves displaying an array of freshly baked goods such as bread, pastries, and cakes. The counter is lined with cupcakes and cookies, while a glass case showcases artisanal bread loaves. A friendly baker in an apron is seen kneading dough at a large wooden table. Customers mill about, browsing and purchasing items. The walls are adorned with vintage posters and the scent of baking fills the air. Soft, ambient music plays in the background. Medium shot capturing the bustling atmosphere of the bakery."
+ },
+ "variant": {
+  "name": "d14_k1_r833_re_ff13re",
+  "kind": "d14",
+  "ctx": "C",
+  "t_star": 833,
+  "anchor": false,
+  "cache": "keep",
+  "ff14": "reencode",
+  "ff13": "reencode",
+  "polish": false,
+  "k14": 1,
+  "cache_t": 0,
+  "dec_draft": true,
+  "share_noise": false,
+  "h14": 0,
+  "t13_extra": [],
+  "tae": false,
+  "kv_reuse": false,
+  "exact_test": false
+ },
+ "slice_stats": [
+  {
+   "slice": 0,
+   "rel_l2": 0.6859895586967468,
+   "mean_abs": 0.33012816309928894,
+   "cos": 0.7661654949188232
+  },
+  {
+   "slice": 1,
+   "rel_l2": 0.6697606444358826,
+   "mean_abs": 0.39425626397132874,
+   "cos": 0.7753423452377319
+  },
+  {
+   "slice": 2,
+   "rel_l2": 0.6482177972793579,
+   "mean_abs": 0.3766016364097595,
+   "cos": 0.7931802868843079
+  },
+  {
+   "slice": 3,
+   "rel_l2": 0.6158144474029541,
+   "mean_abs": 0.3596097528934479,
+   "cos": 0.8122896552085876
+  },
+  {
+   "slice": 4,
+   "rel_l2": 0.5856788158416748,
+   "mean_abs": 0.3500719368457794,
+   "cos": 0.827283501625061
+  },
+  {
+   "slice": 5,
+   "rel_l2": 0.5700501799583435,
+   "mean_abs": 0.34580376744270325,
+   "cos": 0.8379231691360474
+  },
+  {
+   "slice": 6,
+   "rel_l2": 0.570207417011261,
+   "mean_abs": 0.3521975576877594,
+   "cos": 0.8382988572120667
+  }
+ ],
+ "forwards": {
+  "e13": {
+   "denoise": 14,
+   "prefill": 6
+  },
+  "e14": {
+   "denoise": 7,
+   "prefill": 6
+  }
+ },
+ "n_reencode": 10,
+ "sec": 40.1,
+ "n_slices": 7,
+ "seed": 0
+}
